@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-30",
+  "window": "2026-11-27 13:00 ET 半日收盘后（含周末）→ 2026-11-30 收盘及盘后",
+  "headline": "月末 AI 股反弹：谷歌涨 7.4%、Anthropic 涨 16%；但标普、纳指录得 2008 年以来最差 11 月",
+  "summary": "月末 AI 交易回暖：纳指 +1.45% 至 24,479.21，标普 +0.65% 至 7,344.73，道指 +0.10%，VIX 降至 22.0；谷歌 +7.35%（Morgan Stanley 列入“新资金买入清单”、马斯克称谷歌希望租用更多 SpaceX 算力），Anthropic 涨约 16% 至 $106.28、首次站上 100 美元（CEO Amodei 发表“为前沿 AI 设限”的立法原则，并宣布至少推迟六周预训练下一代模型），博通、台积电涨 3%–4%。全月看，标普 −3.1%、纳指 −3.8%，均为 2008 年以来最差的 11 月。英伟达在黄仁勋本周赴国会作证前宣布全面加强出口合规（海外云商强制使用其芯片追踪工具、新设首席合规官），并与合作伙伴宣布在以色列部署逾 20 万颗 GPU。亚马逊发布 AI 文档、表格、幻灯片应用直接挑战微软 Office，欧盟据报将把 AWS、Azure 列为《数字市场法》守门人，微软 −1.2%。消费端，Adobe 数据显示黑五线上销售 131 亿美元（+11.1%），超出预期，但 Bloomberg 报道耐克等品牌门店客流偏弱，必选消费 −1.6%。联储已进入 12 月会议前的静默期。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY +0.63%、QQQ +1.10%、IWM −0.07%，VIX −7.8% 至 22.0；TLT +0.30%（10 年期 4.92%）、GLD −0.67%、UUP +0.37%；WTI 约 82.5 美元，OPEC+ 周末会议未达成协议，Brent 约 96–97 美元。",
+      "events": [
+        {
+          "title": "标普、纳指录得 2008 年以来最差 11 月，月末反弹收复部分失地；联储进入静默期，周五非农是 12 月会议前最后关键数据",
+          "tickers": ["SPY", "QQQ", "IWM", "TLT"],
+          "importance": 3,
+          "view": "中性",
+          "facts": "11 月全月：标普 500 −3.1%、纳指 −3.8%、道指 −1.8%，标普和纳指均为 2008 年以来最差的 11 月；月内标普、道指一度进入调整区间，纳斯达克 100 一度触及熊市区间。11 月 30 日：标普 +0.65% 至 7,344.73，纳指 +1.45% 至 24,479.21，道指 +48.79 点至 50,823.73。美联储自 11 月 28 日起进入 12 月 8–9 日会议前的静默期；市场几乎完全定价 12 月加息 25bp。Reuters 报道美国银行在月末资金压力下从美联储常备回购工具借入 650 亿美元。OPEC+ 周末会议未达成协议。卖方观点：Morgan Stanley 首席策略师 Wilson 建议在联储风险消除前买入股票；CNBC 称技术分析师对本轮从调整中的反弹仍持怀疑态度。",
+          "impact_path": "AI 情绪修复带动指数从调整低点反弹，但驱动 11 月下跌的宏观因素（核心 PCE 3.3%、联储加息、全球央行同步收紧、新关税提议）仍在；银行月末大规模使用回购工具，提示货币市场流动性在高利率下趋紧，若持续，可能放大市场波动。",
+          "magnitude": "标普较 10 月高点仍低约 5%–6%；反弹力度取决于周五非农与 12 月 FOMC 的指引。回购工具使用规模属于月末季节性现象，但需观察是否在月初回落。",
+          "priced_in": "12 月加息已完全定价；市场对 2027 年加息路径的定价仍有分歧，非农数据可能引发重新定价。VIX 22 处于中等偏高水平。",
+          "guidance": "若 12 月 4 日非农显示就业增长放缓、工资增速回落，市场可能押注联储在 12 月后放缓加息，成长股与小盘股有望延续反弹；若就业与工资依旧强劲，联储点阵图可能偏鹰，需警惕反弹回吐。月末回购需求若在月初未明显回落，需关注货币市场流动性风险对银行与高杠杆资产的影响。",
+          "watch": "12 月 1 日 ISM 制造业；12 月 4 日 11 月非农；12 月 8–9 日 FOMC 与点阵图；美联储常备回购工具使用量。",
+          "sources": [
+            {"title": "Motley Fool：AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"},
+            {"title": "Babypips：Financial & Forex Market Recap: Nov. 30, 2026", "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-11-30"},
+            {"title": "Reuters：US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs", "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["GLD", "UUP"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK +1.06%、SMH +2.08%：GOOGL +7.35%、AVGO +3.83%、TSM +3.40%、ORCL +3.09%、AMZN +1.82%、NVDA +1.37%、AMD +0.76%、META +0.72%；AAPL −1.27%、MSFT −1.15%。苹果据报引入新闻出版商为 Siri AI 提供内容；中国出台新规，美方警告其给企业带来“更高风险”。",
+      "events": [
+        {
+          "title": "谷歌涨 7.4%、Anthropic 涨 16% 重回 100 美元上方；Amodei 提出前沿 AI 立法五原则，并推迟下一代模型预训练至少六周",
+          "tickers": ["GOOGL", "AMZN", "AVGO"],
+          "importance": 3,
+          "view": "利好",
+          "facts": "GOOGL 收涨 7.35% 至 $295.16。驱动因素：Morgan Stanley 将 Alphabet 加入“新资金买入清单”；马斯克称谷歌有意向 SpaceX 租用更多 AI 算力；有报道称谷歌搜索负责人 Liz Reid 10 月在内部路线图中提出到 2027 年把搜索演进为个人助理（非正式产品发布）。Anthropic（ANT）收于约 $106.28，单日涨约 16%，为上市后首次站上 100 美元（发行价 $83）。同日 Anthropic CEO Dario Amodei 发表《We Must Pace the Frontier, Part 2》，提出前沿 AI 立法五原则：风险评估、由政府或持牌第三方进行强制测试与审计、内嵌评估人员、对递归自我改进设定“速度上限”、控制前沿推进节奏；建议在更强模型被用于构建下一代前沿模型前设 60–90 天等待期，并表示 Anthropic 将至少推迟六周预训练其下一代模型；他还希望联邦立法不排除各州制定更严格的保护。Barron's 称博文中的一句话引发 Anthropic 大涨、同时导致软件股走弱。Morgan Stanley 把博通列为新的首选芯片股（替代英伟达），AVGO +3.83%。",
+          "impact_path": "（1）谷歌：多重利好叠加（券商推荐、外部算力需求、AI 搜索转型路线），市场重新把谷歌视为“AI 受益者”而非“被颠覆者”；作为 Anthropic 大股东，其持股市值也随 ANT 上涨增加；（2）Anthropic 与 AI 应用层：主动放缓前沿模型节奏、支持监管，被市场解读为降低政策风险、提高行业稳定性；但推迟预训练也意味着短期算力需求可能放缓，对 GPU 需求是边际负面；（3）亚马逊、博通：作为 Anthropic 的大股东与芯片供应商，估值随之受益。",
+          "magnitude": "谷歌单日增加约 2,500 亿美元市值，属于情绪与叙事修复，基本面变化有限（搜索路线图为内部报道）。Anthropic 推迟六周预训练对整体 AI 资本开支影响很小，但若行业接受“节奏限制”，长期可能降低前沿模型训练的算力需求增速。",
+          "priced_in": "谷歌单日 +7.4% 已充分反映利好；Anthropic 从发行价附近反弹约 28%，说明 AI 应用层估值重新获得支撑，但波动性极高（上市以来单日振幅常超 10%）。",
+          "guidance": "若 2027 年 2 月谷歌 Q4 财报显示搜索收入在 AI 改造中保持增长、云业务继续加速，可视为“AI 受益者”叙事的验证；若搜索变现指标（付费点击）继续走弱，需警惕本次反弹回吐。对 Anthropic，关注其首份季报与模型发布节奏；若“速度上限”被写入联邦立法，前沿 AI 公司的竞争格局可能固化，对头部企业（谷歌、Anthropic、OpenAI）相对有利。",
+          "watch": "Anthropic 上市后首份季报（预计 2027 年初）；国会 AI 立法动向（1 月新国会）；谷歌 2027 年 2 月 Q4 财报中的搜索与云业务；12 月 9 日博通财报。",
+          "sources": [
+            {"title": "Motley Fool：Alphabet Jumps 7.35% as Investors Rotate Back Into AI-Linked Mega-Caps", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"},
+            {"title": "CNBC：Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs", "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"},
+            {"title": "Quartz：Anthropic's Dario Amodei calls for AI speed limits, delays next model", "url": "https://qz.com/anthropic-amodei-ai-speed-limits-training-delay-113026"},
+            {"title": "Dario Amodei：We Must Pace the Frontier, Part 2", "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"},
+            {"title": "Benzinga：Anthropic Rallies 12%, Alphabet Jumps 6% as AI Rebound Rolls On", "url": "https://www.benzinga.com/markets/equities/26/11/63718705/stock-market-today-anthropic-alphabet-ai-rebound-cybersecurity"}
+          ]
+        },
+        {
+          "title": "黄仁勋本周赴国会前，英伟达全面加强出口合规：海外云商须使用芯片追踪工具、新设首席合规官；12 月 3 日参议院公开听证",
+          "tickers": ["NVDA", "AMD"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "英伟达 11 月 30 日宣布扩大国家安全与出口管制合规项目：要求非美国新型云服务商强制使用其 Fleet Intelligence 工具，以核实海外云商持有的芯片数量与位置并配合商务部审计；在全球执行美国新的远程访问规则；设立直接向 CEO 和董事会汇报的首席合规官等高级合规与国家安全岗位。日程：12 月 1 日黄仁勋与众议院相关委员会闭门会谈，12 月 2 日总法律顾问 Tim Teter 与同一批委员会会面，12 月 3 日 10:00 参议院银行委员会举行公开听证“保护美国的 AI 优势：美国出口管制监督”；众议院民主党人批评情报委员会领导层将其排除在黄仁勋会谈之外。报道称英伟达已作为证人收到司法部在 Megaspeed 出口案中的传票。同日英伟达宣布，Crusoe、Highrise AI、Nebius、SDS AI 将在以色列分阶段部署逾 20 万颗英伟达 GPU，至 2030 年陆续上线（报道称相关投资约 15 亿美元，英伟达未披露已下单数量）。NVDA 收涨 1.37% 至 $152.55。",
+          "impact_path": "主动加强合规 → 降低在国会听证中被认定“放任芯片流入中国”的政治风险，并为商务部审计提供工具 → 有助于缓解监管与治理折价；代价是海外云商采购门槛提高，部分涉及中国租户的需求将流失（已在 Q4 指引中假设中国数据中心收入为零）。以色列项目是“主权 AI”需求的又一例证，可部分抵消中国市场的缺失。AMD 面临同类合规审查压力（做空报告、国会关注），可能需要跟进类似措施。",
+          "magnitude": "合规措施对收入的直接影响有限（中国已不在指引内），主要影响估值与监管风险。20 万颗 GPU 分布至 2030 年，对单年收入贡献不大，但体现主权 AI 需求的持续性。听证结果（尤其是是否出现新的指控或立法动议）是短期最大变量。",
+          "priced_in": "股价仅小涨 1.4%，明显落后于芯片同业（AVGO +3.8%、TSM +3.4%），说明市场在听证前保持观望，治理与监管折价仍在。",
+          "guidance": "若 12 月 3 日听证中黄仁勋的说明获得两党基本认可、未出现新的违规证据，叠加主动合规措施，英伟达的监管折价有望收窄，估值有修复空间；若听证揭示新的芯片转运证据、或国会推动强制性的芯片出口审查立法（如 AI Overwatch Act 写入 NDAA），需准备承受新一轮下跌。同时关注 SEC 会计调查和标普评级观察的进展。",
+          "watch": "12 月 1–2 日众议院闭门会谈；12 月 3 日参议院银行委员会公开听证；12 月 10 日 Lutnick 听证；SEC 调查与标普评级决定；NDAA 最终文本中的芯片条款。",
+          "sources": [
+            {"title": "CBS News：Nvidia expands chip export controls and tracking as Jensen Huang faces lawmakers this week", "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"},
+            {"title": "Quartz：Nvidia is overhauling export controls before Jensen Huang testifies", "url": "https://qz.com/nvidia-export-controls-compliance-huang-congress-testimony-113026"},
+            {"title": "NVIDIA 新闻稿：NVIDIA and Partners Power Israel's AI Infrastructure Buildout", "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"},
+            {"title": "Times of Israel：Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030", "url": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/"}
+          ]
+        },
+        {
+          "title": "亚马逊发布 AI 文档、表格、幻灯片应用正面挑战微软 Office；欧盟据报将把 AWS、Azure 列为《数字市场法》守门人",
+          "tickers": ["MSFT", "AMZN"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "AWS 在 re:Invent 发布 Quick Docs、Quick Sheets、Quick Slides，对标微软 Word、Excel、PowerPoint：Quick Docs 12 月开始预览，Sheets、Slides 2027 年 1 月开始预览；企业可免费部署，但员工需拥有 AWS Quick 订阅；支持导入和导出微软格式。AWS 高管承认亚马逊内部仍在使用 Outlook 等微软产品。另据 Reuters 援引消息人士，欧盟委员会准备依据《数字市场法》将 AWS 和微软 Azure 认定为“守门人”（今年 6 月已作出初步认定），一旦认定，两家须在六个月内整改，包括与竞争对手互通、便利客户迁移数据，违规最高罚款为全球营收的 10%（重犯 20%）；最终决定尚未公布。MSFT 收跌 1.15% 至 $487.20，AMZN +1.82%。此前 Anthropic（Claude Sheets 等）和 OpenAI 也相继推出办公类 AI 产品。",
+          "impact_path": "（1）微软：Microsoft 365 是其利润最高、粘性最强的业务之一，亚马逊、Anthropic、OpenAI 相继以 AI 原生办公工具切入，可能在定价和席位增长上形成长期压力；（2）欧盟守门人认定将要求 Azure、AWS 降低迁移壁垒，可能削弱云业务的客户锁定，提高合规成本；对微软而言，云业务与办公业务两线同时受到挑战；（3）亚马逊：办公应用免费附带于 AWS Quick 订阅，意在扩大企业 AI 平台的使用场景，同时承受与微软相同的欧盟合规压力。",
+          "magnitude": "短期对收入影响可忽略：企业迁移办公套件成本高、周期长；欧盟整改有六个月宽限期。长期属于结构性竞争风险，影响微软的估值溢价而非近期盈利。",
+          "priced_in": "MSFT 近一个月已因 AI 办公竞品多次下跌，市场正在逐步定价其应用层护城河的削弱；当日 −1.2% 反应温和。",
+          "guidance": "若 2027 年 1 月微软财报显示 M365 商业席位与 Copilot 付费用户继续增长、Azure 增速保持，可视为竞争担忧被高估；若出现大型企业客户切换办公套件的案例，或欧盟最终认定附加严格的互操作要求，需下调对微软生产力与云业务的长期增速假设。",
+          "watch": "欧盟 DMA 守门人最终认定；AWS Quick 办公应用预览进展；微软 2027 年 1 月下旬财报；Anthropic、OpenAI 办公产品的企业采用情况。",
+          "sources": [
+            {"title": "CNBC：Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft", "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"},
+            {"title": "Quartz：Amazon is launching AI-powered word processing and spreadsheet apps to rival Microsoft", "url": "https://qz.com/amazon-aws-quick-ai-docs-sheets-microsoft-113026"},
+            {"title": "The Next Web：EU set to name AWS and Azure DMA gatekeepers", "url": "https://thenextweb.com/news/eu-set-to-name-aws-and-azure-dma-gatekeepers-in-november"}
+          ]
+        }
+      ],
+      "institutions": [
+        {"firm": "Morgan Stanley", "ticker": "GOOGL", "action": "将 Alphabet 加入“新资金买入清单”", "detail": "同时将博通列为新的首选芯片股，替代此前移出首选名单的英伟达。", "url": "https://www.fool.com/investing/2026/11/30/why-alphabet-stock-popped-today-and-why-it-could-win-out-in-an-ai-related-shakeout/"}
+      ],
+      "quiet": ["AAPL", "META", "TSM", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "overview": "XLP −1.59%、XLY +0.27%：TJX −3.49%、NKE −2.81%、WMT −2.33%、HD −1.89%、COST −1.65%、KO −1.50%、MCD −1.49%；资金从防御板块回流科技股。",
+      "events": [
+        {
+          "title": "Adobe：黑五美国线上销售 131 亿美元、同比 +11.1%，高于预期；但 Bloomberg 称耐克等品牌门店客流偏弱",
+          "tickers": ["WMT", "TGT", "NKE", "COST"],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "据 Reuters 援引 Adobe Analytics，11 月 27 日黑色星期五美国线上消费约 131 亿美元，同比 +11.1%，高于 Adobe 9 月预测的 129 亿美元（+9.2%），2025 年为 118 亿美元；Adobe 预计网络星期一线上消费 151 亿美元。11 月 1–22 日美国线上消费超过 825 亿美元，同比 +9.1%。Bloomberg 报道黑五消费增长主要由电子产品带动；另一篇报道称耐克、Lululemon 等因门店客流较弱成为黑五“输家”。Reuters 援引投资人称消费支出出现裂痕可能成为“联储的噩梦”。CNBC Investing Club 认为黑五数据预示假日季对其看好的零售股有利。当日消费股普跌：NKE −2.81%、WMT −2.33%、TJX −3.49%、TGT −0.57%。",
+          "impact_path": "线上消费增长约 11%（名义值，未剔除通胀），说明消费者在价格敏感的环境下集中在促销期采购，利好电商渠道（亚马逊、沃尔玛电商）；但门店客流偏弱、消费向折扣与必需品集中，对依赖门店和全价销售的品牌（耐克）不利。当日消费股下跌更多是资金从防御板块回流科技股的轮动，而非对黑五数据的负面解读。",
+          "magnitude": "黑五单日数据对全季业绩的代表性有限；假日季（11–12 月）整体表现要到 1 月才能完整评估。耐克门店客流偏弱与其 FY2028 前收入下滑的指引一致，属于已知压力。",
+          "priced_in": "零售股前一周因消费者信心改善已大幅上涨（塔吉特、耐克、TJX 均涨 3%–6%），当日回落属于获利了结与板块轮动；黑五线上超预期尚未体现在股价上。",
+          "guidance": "若网络星期一及 12 月的销售延续约 10% 的线上增长，且零售商在 12 月不需要额外降价，可维持对沃尔玛、塔吉特等全渠道份额赢家的偏好；若门店客流持续疲弱、促销加深，需警惕假日季毛利率下滑。耐克的转型短期内仍缺乏催化剂，且面临越南关税风险。",
+          "watch": "网络星期一（11 月 30 日）Adobe 数据；12 月中旬 11 月零售销售；1 月初零售商假日季销售更新；USTR 关税听证（1 月 25 日）。",
+          "sources": [
+            {"title": "Investing.com/Reuters：US Black Friday online sales to cross $13 billion, Adobe says", "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031"},
+            {"title": "MLQ：US Black Friday online sales reach $13.1 billion, up 11.1%, Adobe says", "url": "https://mlq.ai/news/black-friday-2026-adobe-tracks-825-billion-online-so-far-up-91/"},
+            {"title": "Bloomberg：Nike, Lululemon Among Black Friday Losers on Weaker Foot Traffic", "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFlFTWJiaGY0WlRwSnoxRkg3cmhnWnFBY2xqU0dSVU13Z0hQX21uSXRCY1k2dGx6alIwYTJsNnVCUE5veHdKRXZ4Rm9tVGFhSnVSWDZ0ZWFQLTlnaS05NU1scE5tYUZWYklHTmt2YkhsYXpoRFFidGx1Q2FiSXBYVGk5TXlRektQaV95dy1ka2tzZXFFejBrMmlmUnN0QkdIMzNXcHQ2dWFiRHJ4NW1Hc19HZ1Y?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["HD", "MCD", "KO", "PG", "SBUX", "TJX"]
+    },
+    {
+      "key": "financials",
+      "overview": "XLF −0.51%：GS +2.17%、C +1.32%；BRK-B −1.15%、WFC −1.08%、COIN −2.92%。",
+      "events": [],
+      "institutions": [
+        {"firm": "UBS", "ticker": "GS", "action": "上调至买入", "detail": "据 CNBC 报道；GS 当日收涨 2.17% 至 $830.53。", "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0FJdGxuY1VTLXUxc3g0UW10c2x6LXg0TXA5VGxubklCS1pfcHFWVkJBc0pTSll6S2ZpX2YzeU1iNmp6OXVUaEdKckp1d0ctQ1Itb0pqSXZfX1V4Z1otQTdmT0p2bGZOTUNGbFZfYjdfb3JuTUNwblJVaVJuUk5CdUROTWpuNVJoRlBNWGQxSDlKdGc2NXZIUWRDVjRDUFBBcUF2UnlaZw?oc=5"}
+      ],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW", "COIN"]
+    },
+    {
+      "key": "autonomy",
+      "events": [],
+      "institutions": [],
+      "quiet": ["TSLA", "GOOGL", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "NVDA：12 月 3 日参议院公开听证若出现新的芯片转运证据或强制审查立法动议，可能引发新一轮下跌；SEC 调查与评级观察仍未解决",
+    "MSFT：亚马逊、Anthropic、OpenAI 相继推出 AI 办公产品，叠加欧盟守门人认定，生产力与云业务的护城河承压",
+    "宏观：11 月非农若强劲，联储点阵图可能偏鹰；月末银行大额使用回购工具提示货币市场流动性偏紧",
+    "消费：门店客流偏弱、消费向折扣与电商集中，NKE 等品牌商面临压力，叠加越南关税风险",
+    "AI 应用层：Anthropic 单日振幅巨大，若行业接受“节奏限制”，前沿模型训练的算力需求增速可能放缓"
+  ],
+  "opportunities": [
+    "GOOGL：券商推荐、外部算力需求与 AI 搜索转型叙事叠加，若 Q4 财报验证搜索与云增长，具备重估空间",
+    "AVGO：Morgan Stanley 新首选芯片股，12 月 9 日财报若确认 AI 收入指引，回调后存在修复空间",
+    "NVDA：若听证顺利、主动合规获认可，监管折价有望收窄",
+    "电商渠道：黑五线上销售 +11%，亚马逊、沃尔玛电商在假日季受益"
+  ],
+  "calendar": [
+    {"date": "2026-12-01", "event": "11 月 ISM 制造业；黄仁勋与众议院委员会闭门会谈", "tickers": ["SPY", "NVDA"]},
+    {"date": "2026-12-03", "event": "参议院银行委员会公开听证：黄仁勋就 AI 芯片出口管制作证；特斯拉年度股东大会", "tickers": ["NVDA", "AMD", "TSLA"]},
+    {"date": "2026-12-04", "event": "11 月非农就业报告", "tickers": ["SPY", "TLT", "IWM"]},
+    {"date": "2026-12-09", "event": "美联储议息会议（12 月 8–9 日，含点阵图）；博通 FY26 Q4 财报", "tickers": ["TLT", "QQQ", "IWM", "AVGO"]},
+    {"date": "2026-12-10", "event": "参议院银行委员会听证：Lutnick 就英伟达对华芯片销售作证", "tickers": ["NVDA"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "覆盖 GOOGL、NVDA、MSFT、AMZN、AVGO 及消费股；RKLB（+6.7%）、TER（+6.1%）、AVAV（+4.7%）、TSLA（+3.4%）未找到公司层面新信息；中国出台人形机器人出口管制、小马智行获长沙测试许可、洛克希德获 18 亿美元海岸警卫队 MH-60 合同，影响较小，未单列。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "Morgan Stanley、UBS 的动作来自 Motley Fool、CNBC 报道，未直接查看原报告。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "窗口包括周末；黑五线上销售数据于 11 月 28 日发布，在窗口内；欧盟守门人认定为 Reuters 援引消息人士报道，尚未正式公布。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": "谷歌搜索路线图为内部报道而非正式发布，已注明；以色列项目投资额为单一来源，已注明。"}
+  ]
+}
