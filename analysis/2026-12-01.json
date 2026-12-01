@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-01",
+  "window": "2026-11-30 16:00 ET 收盘后 → 2026-12-01 收盘及盘后",
+  "headline": "黄仁勋在众议院闭门作证否认泄密，芯片股连涨三日；Waymo 选用 AMD 芯片，10 年期美债重上 5%",
+  "summary": "美股连涨三日：标普 +0.81% 至 7,404.20，纳指 +1.31% 至 24,800.05，道指 +0.22%，VIX 降至 19.3，为 11 月初以来最低。芯片股领涨（SMH +4.0%）：AMD +8.4%（Waymo 宣布在 Robotaxi 计算平台上采用 AMD 嵌入式处理器）、博通 +5.4%、台积电 +3.5%、英伟达 +2.7%；Cerebras 因与英伟达达成 AI 推理合作大涨 17%。黄仁勋宣誓后在众议院外交委员会和中国问题特别委员会闭门作证，否认向涉嫌间谍的 Alice Huang 透露敏感信息，称政府未事先警告他，公司也不认为受限芯片会流向中国；众议院情报委员会被排除在外引发民主党批评，周四参议院银行委员会将举行公开听证。宏观上，10 年期美债收益率升约 13bp 至 5.05%，WTI 涨 4.8% 至 86.3 美元，11 月 ISM 制造业 55.4 保持扩张；多家券商预计联储 2027 年仍会加息。微软 −2.4%，必选消费继续走弱。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY +0.84%、QQQ +1.80%、IWM +0.70%，VIX −12.3% 至 19.3；TLT −2.00%（10 年期 5.05%）、GLD −0.46%、UUP +0.27%；WTI +4.8% 至 86.3 美元。",
+      "events": [
+        {
+          "title": "10 年期美债收益率升约 13bp 重上 5.05%、油价涨近 5%；11 月 ISM 制造业 55.4 保持扩张，券商普遍预计联储 2027 年继续加息",
+          "tickers": ["TLT", "SPY", "IWM", "UUP"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "10 年期美债收益率从约 4.92% 升至约 5.05%，TLT 跌 2.0%；WTI 原油涨 4.8% 至 86.3 美元；美元连续第四天上涨。11 月 ISM 制造业指数为 55.4（10 月 55.5，预期约 54.9–55.0），连续第 11 个月扩张；标普全球制造业 PMI 终值 53.8，低于初值 54.9。Reuters 报道华尔街主要券商预计联储在 2027 年仍会加息；Janus Henderson 的 Bernstein 认为市场可能低估了 12 月加息 50bp 的风险。卖方观点：BofA 的 Subramanian 给出 2027 年标普 500 目标 7,800 点（为华尔街最低）；多家券商预计标普 500 在 2027 年继续上涨。欧元区通胀从三年高点回落，但欧洲央行加息预期仍在。MarketWatch 评论称收益率与油价同时上升，可能反映增长预期改善。",
+          "impact_path": "制造业保持扩张 + 油价上涨 → 通胀与增长预期同步上修 → 长端收益率重回 5% 以上 → 压制长久期资产（TLT、高估值成长股）与小盘股；股市当日仍上涨，说明市场暂时把收益率上升解读为“增长好”，而非“通胀失控”，但这种平衡对周五非农数据高度敏感。",
+          "magnitude": "10 年期单日上升约 13bp，属于较大波动，已回到 11 月 13 日附近的高位；若非农强劲，可能进一步上行，再度触发成长股回调。油价上涨会推高 12 月 CPI 中的能源分项。",
+          "priced_in": "股市对收益率上行的反应偏乐观（VIX 降至 19.3），对“联储可能加息 50bp 或 2027 年连续加息”的定价可能不足；债市已在重新定价。",
+          "guidance": "若 12 月 4 日非农强劲、工资增速偏高，叠加油价上行，应预期 10 年期在 5% 上方停留更久，降低对高估值成长股与小盘股的权重；若非农偏弱，收益率可能回落，本轮反弹有望延续。关注 12 月 9 日 FOMC 是否出现支持加息 50bp 的票。",
+          "watch": "12 月 3 日 ISM 服务业；12 月 4 日 11 月非农；12 月 8–9 日 FOMC 与点阵图；OPEC+ 产量政策与油价。",
+          "sources": [
+            {"title": "CNBC：S&P 500, Nasdaq climb as AI trade surges to begin December trading", "url": "https://cnbc.com/2026/11/30/stock-market-today-live-updates.html"},
+            {"title": "Reuters：Wall St brokerages expect Fed to raise rates in 2027 as inflation persists", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzhJdzhfNm5yMnlwNXd5UjA4TkpYSEtzX2d3YkxDdkgxaGRjdjkwLVRDejdkc3JEOTFQRHBSWHJHa1NVWkY1V1pRVVNGZUcxMWowUnJGT2tmenRxdG5GdzFmYm1JM2pSc2h5N0dnX0lIejBTdWNyOUY0cUFUczRnWFo0UG9Rbnd6VFBBaUZqU2tyRE4xTnlRX0dkY19GbDBlX2hoRTV5N2tkTktFNEV3Qk8zT1FHNzViWkE?oc=5"},
+            {"title": "MarketWatch：Treasury yields and oil prices are surging", "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5"},
+            {"title": "Motley Fool：Stocks Roar Back After a Brutal November", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"}
+          ]
+        }
+      ],
+      "institutions": [
+        {"firm": "BofA Securities", "ticker": "SPY", "action": "给出 2027 年底标普 500 目标 7,800 点（华尔街最低）", "detail": "策略师 Savita Subramanian 的目标低于多数同业，据 Bloomberg 报道。", "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUFRMdnhuQmJXbmc5RkxFeWllVWZSR0hlVVp4NFZNRGtlTmE4UkF3akdkNVYzWnlQWDMzem5FSGU5N2ZidDJkUlFON3JJVDhHbDFESy1BZ2ZUVDB1RFBqdThnNWtJVjRuTGpFOS1RZzZfcVBMMXI3dnA0V0xIODd3YXpFdG5aWVQzOVN5cy1zYmE0cGhNeWpqdWhoUHlVeThNc1llX1k2R2xYS3pIdVk2UmNyVjk?oc=5"}
+      ],
+      "quiet": ["QQQ", "GLD"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK +2.28%、SMH +3.99%：AMD +8.40%、AVGO +5.41%、TSM +3.54%、NVDA +2.70%、META +2.29%、GOOGL +1.63%、AMZN +1.45%；MSFT −2.41%（微软高管称 Outlook 故障可能造成近 5 亿美元收入损失）、ORCL −1.10%、AAPL −0.79%。亚马逊在 re:Invent 发布新的开源权重 AI 模型和更快的自研芯片；Marvell 盘后上调收入指引。",
+      "events": [
+        {
+          "title": "黄仁勋宣誓后在众议院闭门作证：否认泄露敏感信息、称政府未事先示警、公司不认为受限芯片会流向中国；英伟达涨 2.7%",
+          "tickers": ["NVDA", "AMD"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "12 月 1 日，黄仁勋在众议院外交委员会和中国问题特别委员会领导人面前宣誓后接受闭门问询（众议院共和党助手称）。据 NBC、NPR、MarketWatch 等报道：他表示不认为自己向被美国情报部门怀疑为中国间谍的 Alice Huang 透露过敏感信息；称美国政府没有事先就此人向他发出警告（CBC 报道他未收到相关情报简报）；表示英伟达不认为其受限芯片会流向中国；并为婚外情道歉，同时坚称他本人和公司均未故意违法。众议院情报委员会于 11 月 30 日被排除在问询之外，其领导人称此举“可能延迟查明真相”，民主党人批评共和党人不会彻底调查。英伟达总法律顾问 Tim Teter 12 月 2 日将会见同一批委员会，黄仁勋 12 月 3 日将在参议院银行委员会公开作证。同日 Cerebras 宣布与英伟达达成 AI 推理合作，股价涨约 17%；新型云厂商股价大涨。NVDA 收涨 2.70% 至 $156.67。",
+          "impact_path": "闭门作证未出现新的不利信息，且英伟达前一日已宣布加强出口合规 → 市场对“政治与监管风险进一步升级”的担忧有所缓解 → 治理折价小幅收窄。但关键证词（政府未警告、公司不知芯片流向中国）将在周四公开听证中接受更严格的审视，若与已知证据（Megaspeed、商务部调查）不符，风险可能重新上升。",
+          "magnitude": "听证结果主要影响估值折价，而非近期收入；若公开听证平稳，英伟达股价可能继续向复任当日水平（约 $165）修复；若出现新的违规证据或立法动议，可能回落至 $150 以下。",
+          "priced_in": "股价涨幅（+2.7%）落后于 AMD、博通，说明市场仍在等待周四的公开听证；SEC 会计调查与评级观察仍是未消除的风险。",
+          "guidance": "周四公开听证是短期最关键的节点：若两党议员未提出新的实质性指控、听证聚焦于出口管制政策而非个人违规，可视为治理风险阶段性见顶；若出现宣誓证词与事实不符的指控（可能引发伪证调查），或立法推进芯片出口审查，需准备承受新一轮折价。",
+          "watch": "12 月 2 日 Teter 会见众议院委员会；12 月 3 日参议院银行委员会公开听证；12 月 10 日 Lutnick 听证；SEC 调查进展；NDAA 芯片条款。",
+          "sources": [
+            {"title": "NPR：Nvidia CEO Huang tells Congress he didn't compromise national security", "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"},
+            {"title": "MarketWatch：Jensen Huang tells lawmakers Nvidia didn't believe it was selling chips that would go to China", "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"},
+            {"title": "ABC News (Australia)：House Intelligence Committee dropped from Nvidia boss Jensen Huang's Congress grilling", "url": "https://www.abc.net.au/news/2026-12-01/nvidia-jensen-huang-committee-hearing-latest/107447468"},
+            {"title": "CNBC：Cerebras stock soars 17% on Nvidia AI inference partnership", "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["AMD", "MSFT", "AAPL", "GOOGL", "AMZN", "META", "AVGO", "TSM", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "overview": "ITA +1.32%：PLTR +7.22%、RKLB +7.22%、AVAV +2.66%、GD +1.42%、BA +1.49%；LMT −1.87%。洛克希德获 18 亿美元海岸警卫队 MH-60 直升机合同；General Atomics、Anduril 的协同作战飞机完成首次实弹测试。",
+      "events": [],
+      "institutions": [
+        {"firm": "Bernstein", "ticker": "PLTR", "action": "认为 Palantir 有约 60% 上涨空间", "detail": "据 CNBC 报道；PLTR 当日收涨 7.22% 至 $180.55。", "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5acm5CM09STnBBNG8zRFVtajk4WGVmcXd6ZE95UkJOaFNZRmEtc2szV19rcTB4bkRndVV2OWYyd284a2RsUTNiZzRxbTZKbTZFT2FnOEdDRG1GVFNlNTRFaTZoMllFb3NOdTJfYmtzRUNTa000eHZJ?oc=5"}
+      ],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "events": [],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW", "COIN"]
+    },
+    {
+      "key": "autonomy",
+      "overview": "BOTZ +0.19%：MBLY +6.78%、TER +5.10%、SYM +3.68%、TSLA +2.59%。中国宣布限制部分人形机器人及相关技术出口；小鹏寻求通过 Robotaxi 合作变现自动驾驶技术。",
+      "events": [
+        {
+          "title": "Waymo 签署多年协议，在 Robotaxi 计算平台上采用 AMD 嵌入式处理器；AMD 涨 8.4%",
+          "tickers": ["AMD", "GOOGL"],
+          "importance": 3,
+          "view": "利好",
+          "facts": "Waymo 宣布与 AMD 达成多年合作，在其 Robotaxi 计算平台中采用 AMD x86 嵌入式处理器，用于车载感知、规划和车辆控制；双方未披露金额和期限。Waymo 表示其计算平台此前已使用 AMD 的嵌入式技术（包括高性能 x86 处理器核心）。报道指出，该业务属于 AMD 嵌入式部门（约占其销售额 8%），Waymo 自研芯片和英伟达硬件仍保留在车上，双方也未说明首先用于哪些车型。Waymo 目前在美国 15 个城市运营。AMD 收涨 8.40% 至 $463.70（盘中最高 +8.2% 至 $462.80 的报道为早盘数据）。",
+          "impact_path": "（1）AMD：获得自动驾驶领域头部客户的长期订单，提升嵌入式业务在汽车与物理 AI 领域的可见度，叠加数据中心 GPU 的反弹情绪；（2）Alphabet/Waymo：多供应商策略降低对单一芯片供应商的依赖、控制单车成本，有助于在加州高速禁令、召回等挫折后继续扩张车队（目标 2027 年 2 万辆）。",
+          "magnitude": "金额未披露；按 Waymo 车队规模（数千至两万辆量级）估算，对 AMD 收入的直接贡献很小，属于战略意义大于财务意义的合作。AMD 当日 +8.4% 中有相当部分来自芯片板块整体反弹（SMH +4.0%）。",
+          "priced_in": "相对于可能的收入贡献，AMD 当日涨幅偏大，反映市场对“AMD 作为英伟达替代者”的叙事仍很敏感；若后续没有更多大客户订单，存在回吐风险。",
+          "guidance": "若 AMD 在 2027 年初财报中披露嵌入式与汽车业务增长加速，或获得更多 Robotaxi/机器人客户，可上调其物理 AI 业务的长期预期；但其估值仍主要由数据中心 GPU（MI 系列）的订单决定，单一嵌入式合作不宜过度解读。对 Waymo，关注其恢复高速运营与 2027 年车队扩张进度。",
+          "watch": "AMD 2027 年 2 月初 Q4 财报；Waymo 恢复高速服务的时间；Waymo 车队规模与新城市扩张；AMD MI 系列新客户公告。",
+          "sources": [
+            {"title": "Drive Tesla Canada：Waymo Selects AMD Embedded Processors for Its Robotaxi Compute Platform", "url": "https://driveteslacanada.ca/news/waymo-amd-robotaxi-compute/"},
+            {"title": "Startup Fortune：Waymo signs multiyear deal for AMD embedded chips in its robotaxi driving system", "url": "https://startupfortune.com/waymo-signs-multiyear-deal-for-amd-embedded-chips-in-its-robotaxi-driving-system/"},
+            {"title": "TipRanks：AMD Stock Surges as Waymo Picks Its Chips to Power Robotaxi Expansion", "url": "https://www.tipranks.com/news/amd-stock-surges-as-waymo-picks-its-chips-to-power-robotaxi-expansion"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["TSLA", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "利率：10 年期重上 5.05%、油价走高，若非农强劲，联储点阵图可能偏鹰，成长股反弹面临回吐",
+    "NVDA：周四参议院公开听证若出现与闭门证词不符的指控或立法动议，治理折价可能再度扩大",
+    "AMD：单日涨幅相对于 Waymo 合作的实际收入贡献偏大，若无后续订单验证，存在回吐风险",
+    "MSFT：Outlook 故障损失、AI 办公竞品与欧盟守门人认定叠加，短期情绪偏弱",
+    "必选消费连续走弱，资金从防御板块回流科技股，若科技反弹失速，可能出现剧烈轮动"
+  ],
+  "opportunities": [
+    "芯片板块连涨三日、VIX 降至 19，若周四听证平稳、周五非农温和，AI 链条有望延续修复",
+    "AMD：在数据中心与物理 AI（Waymo）两条线上获得验证，长期叙事增强",
+    "PLTR：Bernstein 看多，国防软件与商业 AI 需求兼具"
+  ],
+  "calendar": [
+    {"date": "2026-12-02", "event": "英伟达总法律顾问 Teter 会见众议院委员会", "tickers": ["NVDA"]},
+    {"date": "2026-12-03", "event": "参议院银行委员会公开听证：黄仁勋就 AI 芯片出口管制作证；ISM 服务业；特斯拉年度股东大会", "tickers": ["NVDA", "AMD", "TSLA"]},
+    {"date": "2026-12-04", "event": "11 月非农就业报告", "tickers": ["SPY", "TLT", "IWM"]},
+    {"date": "2026-12-09", "event": "美联储议息会议（12 月 8–9 日，含点阵图）；博通 FY26 Q4 财报", "tickers": ["TLT", "QQQ", "IWM", "AVGO"]},
+    {"date": "2026-12-10", "event": "参议院银行委员会听证：Lutnick 就英伟达对华芯片销售作证", "tickers": ["NVDA"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "覆盖 NVDA、AMD、宏观利率；MSFT（−2.4%）、MCD（−2.4%）、NKE（−2.5%）、WMT（−2.1%）、KO（−2.0%）未找到重大公司层面新信息，判断为板块轮动；MBLY（+6.8%）、COIN（+5.5%）未找到公司层面新信息。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "BofA 目标与 Bernstein 对 PLTR 的观点来自 Bloomberg、CNBC 报道标题，未直接查看原报告。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "有报道称 SpaceX 失去 Golden Dome 卫星合同，但未能核实，未写入。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": "黄仁勋闭门证词内容来自媒体援引知情人士的报道，非官方记录；Waymo 合作对 AMD 收入贡献为推断。"}
+  ]
+}
