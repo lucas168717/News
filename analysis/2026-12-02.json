@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-02",
+  "window": "2026-12-01 16:00 ET 收盘后 → 2026-12-02 收盘及盘后",
+  "headline": "巴菲特辞世，伯克希尔股价平稳；议员称黄仁勋承认芯片流入中国，英伟达跌 3.2%",
+  "summary": "资金从科技股转向防御与价值板块：道指涨约 0.6%–0.7%、录得 2025 年 5 月以来最长的七连涨，标普基本持平，纳指 −0.4%；必选消费 +1.2%、金融 +0.9%，半导体 −1.9%。沃伦·巴菲特于 12 月 1 日辞世，享年 96 岁，伯克希尔 B 股盘后小幅下跌后收平；Greg Abel（CEO）与 Howard Buffett（董事长）领导公司，账面现金约 3,500 亿美元以上，市场关注其资本配置是否会转向分红或回购。英伟达 −3.2% 至 $151.74：两位众议员称黄仁勋在闭门作证中承认部分英伟达芯片被转运至中国，一位议员指其“故意视而不见”；Bloomberg 报道司法部在走私调查中以证人身份向英伟达发出传票；Reuters 报道腾讯、阿里、字节把 2027 年部分英伟达预算转向国产芯片。明天黄仁勋将在参议院公开作证。宏观上，ADP 11 月私营就业增加 7.6 万，接近预期，花旗把 2027 年 1 月加息加入预测，10 年期收益率维持在 5.07% 附近，日元跌破 160。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY +0.07%、QQQ −0.43%、IWM +0.49%，VIX 18.8；TLT 持平（10 年期 5.07%）、GLD +0.99%、UUP +0.17%；日元兑美元跌破 160，市场关注日本当局是否干预。",
+      "events": [
+        {
+          "title": "ADP 11 月私营就业 +7.6 万、基本符合预期；花旗新增 2027 年 1 月加息预测，Reuters 调查显示联储将在 12 月及明年初加息",
+          "tickers": ["TLT", "SPY", "IWM", "UUP"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "ADP：11 月私营部门就业增加 7.6 万（预期约 7.5 万–8 万），10 月下修至 6.7 万；教育与医疗 +4 万、休闲与酒店 +1.8 万、金融 +1.3 万领涨；在职员工基本工资同比 +3.3%。Reuters 调查预计周五 BLS 非农私营部门新增约 8.6 万。花旗在一系列偏鹰数据后，把 2027 年 1 月加息加入预测；Reuters 经济学家调查显示联储将在本月加息，并在明年初再次加息。10 年期美债收益率维持在约 5.07%；日元兑美元跌破 160，WSJ 称市场进入“干预观察”状态；欧洲央行首席经济学家支持 12 月加息。抵押贷款再融资申请骤降 13%。",
+          "impact_path": "就业温和增长、工资增速仍高于 3% → 联储没有暂停加息的理由，市场开始定价 2027 年初继续加息 → 长端收益率维持 5% 以上、美元走强 → 压制长久期成长股与小盘股，日元等货币承压可能引发外汇干预与跨境资金波动；房地产相关需求（再融资、成屋交易）继续受抑。",
+          "magnitude": "ADP 数据本身对市场影响有限，关键在周五非农；若 1 月加息成为共识，政策利率可能升至 4.50%–4.75%，对估值的压力将延续至 2027 年上半年。",
+          "priced_in": "12 月加息已完全定价，1 月加息的概率正在上升但尚未完全定价；股市当日的板块轮动（科技 → 防御、金融）显示投资者在为“高利率更久”调整仓位。",
+          "guidance": "若周五非农超过 10 万、平均时薪环比 +0.4% 以上，应预期联储点阵图显示 2027 年继续加息，维持对防御与现金流稳定资产的偏好；若非农明显低于 7 万，市场可能下调 1 月加息概率，长端利率回落，成长股有望重获支撑。日元若跌破 162 引发干预，可能造成全球风险资产短期波动。",
+          "watch": "12 月 3 日 ISM 服务业；12 月 4 日 11 月非农；12 月 8–9 日 FOMC 与点阵图；日本外汇干预与日本央行 12 月会议。",
+          "sources": [
+            {"title": "CNBC：Private companies added 76,000 jobs in November, close to expectations", "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"},
+            {"title": "Investing.com：U.S. private payrolls rise to 76,000 in November - ADP", "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672"},
+            {"title": "Reuters：Citigroup adds January Fed hike after run of hawkish data", "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdG5tX0JrWnJSR1ZON1Vha1RnQUhnTlE0N184WUprUmp6VlJ0VG82NnlVc1hWY0xCN21Xb2diSWs5ZkNTV19NYnQta0hJbzhUeDRfRVU1R0RrOVRZQkFlZDdvbDByUGVlaGpJdGxNQVJpeGJoUlhUZFlhRHlCb3BFRmFuM2hjdzRLZFdEZU9sczVIVWZhYVR6cDVvd21BQXd1?oc=5"},
+            {"title": "WSJ：Yen Crumbles Past 160, Putting Markets on Intervention Watch", "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["QQQ", "GLD"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK −0.73%、SMH −1.91%：NVDA −3.15%、GOOGL −2.33%、ORCL −2.08%、TSM −1.52%、AMD −0.70%；AAPL、AMZN、MSFT、AVGO 基本持平。Salesforce 盘后因第四季度指引令人失望下跌，MongoDB −19%，软件股继续承压。",
+      "events": [
+        {
+          "title": "议员称黄仁勋闭门作证时承认部分芯片流入中国，被指“故意视而不见”；司法部以证人身份发出传票，中国大厂据报削减 2027 年英伟达预算",
+          "tickers": ["NVDA", "AMD", "TSM"],
+          "importance": 4,
+          "view": "利空",
+          "facts": "据 CNBC 报道，参加 12 月 1 日闭门问询的议员称，黄仁勋承认部分英伟达 AI 芯片最终流入中国，这与公司此前的表态存在出入；一位共和党众议员称黄仁勋在芯片与国家安全问题上存在“故意视而不见”（willful blindness），委员会资深成员表示调查才刚刚开始。黄仁勋坚称公司遵守了所有适用的出口管制与国家安全法律。Bloomberg 报道司法部在刑事芯片走私调查中向英伟达发出传票，英伟达的身份是证人而非调查对象。Reuters 报道腾讯、阿里巴巴、字节跳动正把 2027 年部分英伟达预算转向国产芯片。WSJ 报道与黄仁勋有婚外关系的英伟达高管已休假。CNBC 报道商务部长 Lutnick 将在 12 月 10 日前就英伟达问题接受参议院银行委员会的“笔录问询”。黄仁勋在华盛顿 GTC 大会上调侃“离开英伟达大约两周”。当日为英伟达每股 0.25 美元季度股息的除息日（报道口径）。NVDA 收跌 3.15% 至 $151.74。",
+          "impact_path": "（1）政治与法律：若“承认芯片流入中国”与此前声明不一致的说法坐实，可能引发对公司披露（与 SEC 调查相关）甚至证词真实性的进一步审查，提高立法收紧出口管制的概率；（2）需求：中国头部互联网公司转向国产芯片，进一步确认中国市场的长期流失（Q4 指引已假设中国数据中心收入为零，财务影响主要在远期）；（3）AMD、台积电承受同类风险的情绪传导。",
+          "magnitude": "近期收入影响有限，风险集中在估值与监管：若出现伪证指控、SEC 调查扩大或出口管制立法（如芯片出口审查写入 NDAA），英伟达可能再度回到 $140 附近；若参议院公开听证平稳，折价有望稳定。",
+          "priced_in": "股价连涨三日后回落 3.2%，部分反映除息与获利了结；市场对“承认芯片流入中国”的法律后果定价尚不充分，周四公开听证将是关键。",
+          "guidance": "周四参议院银行委员会公开听证前，英伟达短期风险偏高，不宜追涨。若听证中黄仁勋对“芯片流入中国”给出清晰解释（例如属于第三方违规转运、公司已加强追踪），且无议员提出伪证指控，可视为风险阶段性见顶；若听证引发新的调查或立法动议，应假设治理与监管折价将延续至 2027 年。",
+          "watch": "12 月 3 日参议院银行委员会公开听证；Lutnick 笔录问询；司法部走私调查进展；SEC 调查；12 月 9 日博通财报（对 AI 链条情绪的影响）。",
+          "sources": [
+            {"title": "CNBC：Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say", "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"},
+            {"title": "CNBC：Jensen Huang had 'willful blindness' on chips and national security, GOP rep says", "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"},
+            {"title": "Benzinga：Why Is NVIDIA Stock Falling Wednesday?", "url": "https://www.benzinga.com/markets/tech/26/12/63781065/why-is-nvidia-stock-falling-wednesday"},
+            {"title": "CNBC：Lutnick will sit for 'transcribed interview' about Nvidia before Senate Banking", "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["MSFT", "AAPL", "GOOGL", "AMZN", "META", "AVGO", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "overview": "XLF +0.89%：MA +2.02%、V +1.77%、WFC +1.56%、MS +0.80%、BLK +0.71%、JPM +0.65%；BRK-B +0.02%。",
+      "events": [
+        {
+          "title": "沃伦·巴菲特 12 月 1 日辞世，享年 96 岁；伯克希尔股价基本未动，Abel 独立掌舵、手握逾 3,500 亿美元现金",
+          "tickers": ["BRK-B", "BAC", "AAPL"],
+          "importance": 3,
+          "view": "中性",
+          "facts": "伯克希尔·哈撒韦宣布沃伦·巴菲特于 12 月 1 日辞世，享年 96 岁，未披露死因。巴菲特已于 2026 年初卸任 CEO，由 Greg Abel 接任；目前公司由 Abel（CEO）和 Howard Buffett（董事长）领导。消息公布后 B 股盘后跌约 0.9%（$574.13 → $569.10），12 月 2 日收于 $573.84，基本持平；A 股大致持平。据 Yahoo Finance，巴菲特去世时持有约 18.2 万股 A 股和 1,162 股 B 股，价值约 1,566 亿美元，已安排用于慈善，家族将于 2034 年底前分配完毕。伯克希尔账面现金据报超过 3,500 亿美元。Reuters 援引分析师称，随着家族影响力减弱，投资者要求现金分红甚至重组的阻力会变小。三季度 13F 显示伯克希尔继续减持美国银行、增持达美航空与 Lennar（见 11 月 16 日报告）。MarketWatch 指出巴菲特本人曾认为其去世后伯克希尔股价会上涨（因市场预期回购）。",
+          "impact_path": "（1）资本配置：巴菲特时代形成的“不分红、谨慎回购、等待大象级收购”的文化可能逐步调整，若 Abel 推出分红或更积极的回购，将提升股东回报并可能缩小估值折价；（2）“巴菲特溢价”：部分投资者因信任巴菲特而持有，其离世可能使这部分溢价消退（Yahoo 文章观点）；（3）持仓：巴菲特持股将在数年内逐步转入慈善机构并可能被出售，但安排分散在 2034 年前，不太可能造成集中抛压；（4）对持仓公司（美国银行、苹果等）的影响取决于 Abel 团队的投资决策，短期不会改变。",
+          "magnitude": "伯克希尔的经营（保险、铁路、能源、制造）不受影响，属于治理与资本配置层面的长期变量。若推出年化 1%–2% 股息或加大回购，对股价是结构性支撑。",
+          "priced_in": "股价几乎没有反应，说明市场早已为“后巴菲特时代”做好准备（Abel 已执掌近一年）；关于分红、回购或重组的预期尚未计入。",
+          "guidance": "关注伯克希尔 2027 年 2 月年报与 Abel 首封独立撰写的股东信：若释放分红、回购或大额收购的信号，可视为估值重估的催化剂；若维持现金高企、不作调整，股价可能继续以稳定低波动为主。对于持有美国银行、苹果等伯克希尔重仓股的投资者，需关注其 13F 中的增减持变化，但不应仅因巴菲特离世而调整判断。",
+          "watch": "伯克希尔 2027 年 2 月下旬年报与股东信；股东大会（通常在 5 月）；后续季度 13F；分红或回购政策变化。",
+          "sources": [
+            {"title": "Fox Business：Warren Buffett dies at 96 as Berkshire Hathaway announces his death", "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"},
+            {"title": "Reuters/Yahoo：Analysis-Greg Abel on his own at Berkshire following Warren Buffett's death", "url": "https://ca.finance.yahoo.com/news/analysis-greg-abel-own-berkshire-213228485.html"},
+            {"title": "Yahoo Finance：Warren Buffett Dead at 96: Will the Berkshire Hathaway Premium Now Fade?", "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html"},
+            {"title": "Startup Fortune：Berkshire Hathaway shares barely move after Warren Buffett's death at 96", "url": "https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BLK", "V", "MA", "SCHW", "COIN"]
+    },
+    {
+      "key": "autonomy",
+      "overview": "BOTZ −0.61%：PONY −4.38%、AUR −3.95%、WRD −2.71%、TSLA −0.50%；UBER 持平。",
+      "events": [
+        {
+          "title": "现代旗下 Motional 在拉斯维加斯通过 Uber 推出全无人驾驶 Robotaxi；特斯拉宣布将在迈阿密推出 Cybercab",
+          "tickers": ["UBER", "TSLA", "GOOGL"],
+          "importance": 2,
+          "view": "利好",
+          "facts": "据 TechCrunch、Bloomberg、Electrek 等报道，现代汽车支持的 Motional 在拉斯维加斯撤除安全员，开始通过 Uber App 提供全无人驾驶 Robotaxi 服务，成为 Waymo 在拉斯维加斯的新竞争者（Waymo 正在多个城市转向自营 App）。此前 Uber 与 Nuro、Lucid 已在湾区启动无安全员测试（见 11 月 24 日报告）。IBD 报道特斯拉将在迈阿密推出 Cybercab，股价小幅下跌。UBER 收盘基本持平（+0.08%），TSLA −0.50%。",
+          "impact_path": "Uber 平台上的无人驾驶供给增加（Motional、Nuro/Lucid、May Mobility 等多家）→ 支撑“聚合平台”战略，降低被 Waymo 自营或特斯拉绕开的风险；对 Waymo 而言，拉斯维加斯等城市的竞争加剧；特斯拉 Cybercab 扩张至迈阿密，延续其城市扩张节奏。",
+          "magnitude": "Motional 车队规模有限，对 Uber 短期收入影响可忽略；属于验证多合作伙伴策略的里程碑。",
+          "priced_in": "UBER、TSLA 股价几乎无反应，市场尚未对此定价。",
+          "guidance": "若 2027 年 Uber 平台上的无人驾驶订单占比在多个城市持续提升，且合作方未出现重大安全事故，Uber 作为自动驾驶时代“需求入口”的估值逻辑会增强；若合作方运营受挫或监管收紧（参考 Waymo 在加州的遭遇），需重新评估时间表。",
+          "watch": "Motional 车队扩张与安全记录；Uber 2027 年 2 月财报中的自动驾驶订单数据；特斯拉 Cybercab 迈阿密上线时间；Waymo 恢复高速运营。",
+          "sources": [
+            {"title": "TechCrunch：Motional goes driverless in Las Vegas", "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGhjaWh6T1p1RDhZOWNPeXdMaUtGaUI2SkdBbklWU3A5TmJibVFVbmxNSXNhaVJKN0lMMUtGMHdydEdMMGNubzhpQzVFZXpEZjlTU0xfMzZUcTI5UnNQNDdiYzdTRUFRMUFKZHB3NUpWVkNDR3oyc0ZmbVZXb2VPOUlqS25CWThDa1BEUUM0SG9oVDVpemI4YkVtU2pQcFFoWGIyeTlNVQ?oc=5"},
+            {"title": "Bloomberg：Uber, Hyundai-Backed Motional Remove Safety Drivers from Vegas Robotaxis", "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT3h6TFdra01ob0JremJaTXVYdDU0anhCcVJPd2Y5NHJWVlF2MmVsR0ttMmYzWWh5aHZQQWtPZjczZlVwRTgtV3JYNzBwcUhNMjY5bG91YzJwSWcwSUYwelZVWUllbW9OclJmNjNiS1pDQm1UdFFRMGRMOW9idkx0S2J1LXN2UUtCS1d3X0hwakxRdHlKbmlvYkxDVkczcE5hX3V4ZzR3MkJ1TTE2al9EeXFXRGo0MXBLaTdUeVJJLThHZ1dK?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["NVDA", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "NVDA：议员称黄仁勋承认芯片流入中国，若周四公开听证引发伪证或违规指控，治理与监管折价可能大幅扩大",
+    "中国需求：腾讯、阿里、字节转向国产芯片，确认中国市场长期流失，并可能波及 AMD",
+    "利率：花旗等预测 2027 年 1 月继续加息，10 年期维持 5% 以上，成长股与小盘股承压",
+    "外汇：日元跌破 160，日本当局干预可能引发全球风险资产短期波动",
+    "软件：Salesforce 指引疲弱、MongoDB 暴跌，AI 对软件商业模式的冲击仍在发酵"
+  ],
+  "opportunities": [
+    "BRK-B：后巴菲特时代若转向分红或加大回购，存在估值重估空间",
+    "防御与金融板块在科技股波动中受资金青睐，Visa、万事达等支付股走强",
+    "UBER：无人驾驶合作伙伴陆续在多个城市上线，聚合平台逻辑逐步验证"
+  ],
+  "calendar": [
+    {"date": "2026-12-03", "event": "参议院银行委员会公开听证：黄仁勋就 AI 芯片出口管制作证；ISM 服务业；特斯拉年度股东大会", "tickers": ["NVDA", "AMD", "TSLA"]},
+    {"date": "2026-12-04", "event": "11 月非农就业报告", "tickers": ["SPY", "TLT", "IWM"]},
+    {"date": "2026-12-09", "event": "美联储议息会议（12 月 8–9 日，含点阵图）；博通 FY26 Q4 财报", "tickers": ["TLT", "QQQ", "IWM", "AVGO"]},
+    {"date": "2026-12-10", "event": "Lutnick 就英伟达对华芯片销售接受参议院银行委员会问询", "tickers": ["NVDA"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "覆盖 NVDA、BRK-B、宏观与自动驾驶；GOOGL（−2.3%）、ORCL（−2.1%）、PONY（−4.4%）、AUR（−4.0%）未找到公司层面新信息；国防股普涨（NOC +2.0%、LDOS +2.3%）未找到单一催化剂。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "当日未收录覆盖个股的评级变动；花旗对联储路径的预测标注为卖方观点。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "巴菲特于 12 月 1 日辞世，消息于 12 月 1 日盘后公布，在窗口内。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": false, "note": "指数收盘数据各来源存在差异（道指 +0.6% 至 +0.7%、标普 −0.04% 至 +0.08%），已在摘要中以区间表述；黄仁勋闭门证词内容为议员转述，非官方记录。"}
+  ]
+}
