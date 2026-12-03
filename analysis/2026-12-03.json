@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-03",
+  "window": "2026-12-02 16:00 ET 收盘后 → 2026-12-03 收盘及盘后",
+  "headline": "黄仁勋参议院公开听证未出新爆点，英伟达 −0.8%，AMD +7.1% 承接轮动；NSA 加密警告令比特币跌约 12%，COIN −9.9%",
+  "summary": "指数小幅分化：标普 +0.06%、纳指 +0.34%，道指 −0.20% 终结七连涨（Salesforce 指引疲弱拖累）。黄仁勋在参议院银行委员会接受近三个半小时质询，两党议员措辞严厉，但未出现新的重大披露；会后委员会以口头表决授权传唤商务部长 Lutnick（若其不出席 12 月 17 日听证）。英伟达收跌 0.76%，AMD 因资金轮动叠加 2027 年营收增长逾 80% 的指引大涨 7.1%，SMH +3.0%。NSA 等机构与多家科技公司联合呼吁加快迁移到后量子密码，比特币一度跌破 5.1 万美元，加密与银行股承压，网络安全与量子股大涨，黄金 +2.2%。ISM 服务业 55.8 好于预期，初请失业金人数继续下降，12 月 9 日加息几成定局。特斯拉股东大会上，马斯克称 Optimus 长期将占特斯拉收入约 80%，股价持平；Bloomberg 报道 Waymo 正洽谈以约 1,400 亿美元估值进行员工股出售。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY +0.04%、QQQ +0.89%、IWM −0.09%，VIX 18.5；10 年期收益率持平于 5.08%，TLT +0.09%；美元指数 +0.21%（UUP +0.27%）；GLD +2.21%（金价约 $3,763）；WTI −3.1% 至 $84.3；比特币 −8.6%（日内一度跌约 12%）。",
+      "events": [
+        {
+          "title": "ISM 服务业升至 55.8、新订单跳升，初请失业金继续下降；12 月 9 日加息几成定局，特朗普称与联储主席 Warsh 通话",
+          "tickers": ["TLT", "UUP", "SPY", "IWM", "GLD"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "ISM 11 月服务业 PMI 为 55.8（10 月 54.5，预期约 54.6），连续 29 个月扩张：商业活动升至 59.4，新订单升至 61.9；就业分项降至 48.9，重回收缩区间；价格分项降至 68.5，五个月来首次低于 70。WSJ 报道上周初请失业金人数意外继续下降。Reuters 调查及 Yahoo Finance 报道显示，市场普遍预期 12 月 9 日加息，2027 年初可能再加一次。特朗普表示联储会议前接到联储主席 Warsh 的电话，两人谈及“强劲的美国经济”。美元因加息预期与避险需求走强；黄金因加密资产恐慌涨近 3%。",
+          "impact_path": "服务业需求强、裁员少 → 联储继续加息的理由充分 → 短端利率与美元维持高位 → 压制小盘股和长久期资产；价格分项回落是唯一偏鸽的信号，如果持续，2027 年加息次数可能少于目前定价。黄金在加息预期下仍上涨，说明避险需求（加密资产与网络安全担忧）暂时盖过了实际利率压力。",
+          "magnitude": "数据进一步巩固 12 月加息；周五非农是决定 2027 年 1 月是否继续加息的关键。",
+          "priced_in": "12 月加息已完全定价；10 年期收益率持平，说明市场对这些数据的反应有限，焦点在周五非农。",
+          "guidance": "周五非农若超过 10 万、时薪环比 +0.4% 或更高，1 月加息概率将上升，应继续控制小盘股和长久期资产的仓位；若非农偏弱、且 ISM 价格分项回落得到其他通胀数据印证，长端利率可能回落，成长股有望喘息。特朗普与 Warsh 的接触可能引发对联储独立性的讨论，需关注会后表态。",
+          "watch": "12 月 4 日 11 月非农；12 月 8–9 日 FOMC 与点阵图；12 月 CPI。",
+          "sources": [
+            {"title": "PR Newswire：Services PMI at 55.8%; November 2026 ISM Services PMI Report", "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"},
+            {"title": "WSJ：U.S. Jobless Claims Unexpectedly Keep Falling", "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPci00enFjWjlMRDQtYU5hTHFTZ0xLc3luVUh1cEJPSnh2VzVVQmJWOTctOThrbURJZGU0YmVIZG1razE4UjVwdjJ3eU1ta19Bb2N1RjktTHdpN3pUZC1kTTkxWjZKcU9DWFlxZmVSS2U2QnBpWGJPdjRmLTRLbzBwUTB0bGxWZkUwVndaeDVZSQ?oc=5"},
+            {"title": "CNBC：Trump says he received phone call from Warsh ahead of Fed meeting", "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"},
+            {"title": "Reuters：Dollar climbs on Fed rate hike expectations, safe-haven boost", "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5"},
+            {"title": "CNBC：Gold jumps almost 3% as bitcoin slides on latest encryption panic", "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["QQQ"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK +1.84%、SMH +3.02%：AMD +7.14%、TSM +1.47%、AVGO +1.09%、ORCL +0.47%；NVDA −0.76%、META −2.91%、MSFT −1.98%、AMZN −1.41%、AAPL −1.17%。网络安全股（Palo Alto、CrowdStrike、Zscaler 盘中涨 8%–10%）因加密警告大涨；软件股受 Salesforce 指引拖累。据 Investing.com，微软此前披露 11 月 Outlook 宕机将造成约 5 亿美元营收损失，股价跌破 200 日均线。",
+      "events": [
+        {
+          "title": "黄仁勋参议院公开听证：两党严厉质询但未出现新的重大披露，英伟达仅跌 0.8%；资金轮动至 AMD（+7.1%）",
+          "tickers": ["NVDA", "AMD", "TSM"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "黄仁勋作为唯一证人出席参议院银行委员会“保护美国 AI 优势：出口管制监督”公开听证，时长近三个半小时。他在书面证词中表示，“英伟达没有向任何它认为正在或将把芯片转运至中国的客户出售受限芯片”，并称自己不认为 Megaspeed 在向中国转运芯片；听证中他承认相信英伟达芯片正被走私进入中国，同时称合规团队已对 Megaspeed 实施禁运。议员质询涉及出口管制合规、他与疑似中国间谍的婚外关系以及公司缺乏继任计划；参议员 Gallego 称“你为了维持股价出卖了我们”，参议员 Britt 认为其失误源于“傲慢”。会后委员会口头表决，授权在 Lutnick 不出席 12 月 17 日听证时对其发出传票；此前司法部的 Blanche 表示英伟达并非非法芯片销售调查的对象。NVDA 收跌 0.76% 至 $150.57，盘中一度低至约 $147.7。AMD 收涨 7.14% 至 $490.43：除承接资金轮动外，其 CFO 在 12 月 1 日瑞银会议上预计 2027 年营收增长超过 80%，并与 HPE 扩大合作。",
+          "impact_path": "（1）英伟达：公开听证是本轮政治风险的关键节点之一，没有出现伪证指控或新的违规证据，短期“事件风险”有所释放；但调查重心转向商务部（Lutnick 12 月 17 日听证、Megaspeed 记录保全），出口管制立法和执法收紧的可能性仍在。（2）AMD：在英伟达治理折价期间，被视为替代性 AI 算力敞口，叠加强劲指引，估值重估加速。（3）台积电、博通同步受益于 AI 资本开支的整体需求。",
+          "magnitude": "英伟达短期下行风险较听证前降低，但治理与监管折价尚难完全消除；AMD 单日大涨 7%，市场对其 2027 年指引兑现的要求随之抬高。",
+          "priced_in": "英伟达股价反应温和，说明市场已提前消化大部分听证风险；AMD 的涨幅部分反映资金轮动，若英伟达风险进一步缓解，可能出现回吐。",
+          "guidance": "英伟达：听证后焦点转向商务部（12 月 17 日 Lutnick 听证）和 SEC 调查；若此后数周没有新的执法行动，股价有望回到以基本面（Q4 收入指引 1,300 亿美元）为主导的定价；若出现出口管制立法或针对公司的执法，需重新评估。AMD：上涨逻辑除轮动外还有自身增长指引支撑，但应关注 2027 年 MI 系列出货与毛利率能否兑现 80% 以上的增长；追高前宜等待博通 12 月 9 日财报验证 AI 需求。",
+          "watch": "12 月 9 日博通财报；12 月 17 日 Lutnick 公开听证；SEC 与司法部调查进展；出口管制立法动向；AMD 2027 年产品出货节奏。",
+          "sources": [
+            {"title": "CNBC：Nvidia CEO Jensen Huang Senate testimony recap", "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"},
+            {"title": "CNBC：'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing", "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"},
+            {"title": "CBS News：Senate Banking Committee authorizes subpoena to Commerce Secretary Howard Lutnick", "url": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/"},
+            {"title": "Investing.com：Why is Advanced Micro Devices stock rallying today?", "url": "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5064933"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["MSFT", "AAPL", "GOOGL", "AMZN", "META", "AVGO", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "overview": "ITA +1.42%：LDOS +6.71%、AVAV +4.77%、NOC +3.54%、RKLB +2.68%、KTOS +2.62%、LMT +1.92%；PLTR −1.13%。NOC 的上涨未找到单一公司层面的催化剂。",
+      "events": [
+        {
+          "title": "洛克希德推出成本最多减半的地面发射 JASSM ACE 巡航导弹，计划在欧洲联合生产；Leidos 获五角大楼磁导航原型合同，股价 +6.7%",
+          "tickers": ["LMT", "RTX", "LDOS"],
+          "importance": 2,
+          "view": "利好",
+          "facts": "洛克希德·马丁 12 月 3 日发布 JASSM ACE GL（地面发射型），采用更便宜的导引头和发动机，成本最多为 JASSM-ER 的一半；射程超过 900 公里，搭载 450 公斤弹头，可由 HIMARS FLEX 发射。公司计划与欧洲政府和企业合作，在欧洲生产 JASSM ACE GL 与 PAC-3 ACE（低成本爱国者拦截弹）等多种型号，并表示爱国者拦截弹的产量高于此前预期，目标是在七年期协议下把 PAC-3 MSE 年产量从约 600 枚提高到 2,000 枚。LMT 收涨 1.92%。另外，Leidos 获得国防创新单元（DIU）GAUSS 项目原型合同，金额最高 2,480 万美元，用无人机绘制地磁场图谱，以支持在 GPS 被干扰的环境中导航；LDOS 收涨 6.71% 至 $140.83。",
+          "impact_path": "（1）洛克希德：用“降本 + 欧洲本地化生产”应对弹药库存消耗和欧洲自主采购的要求，有望扩大欧洲订单份额、缓解“买欧洲货”政策的排挤风险，但低价型号可能稀释单位利润率；（2）RTX：爱国者系统扩产对雷达与发射系统有带动作用，同时在欧洲导弹市场面临竞争；（3）Leidos：合同金额小，但切入抗干扰导航这一高优先级领域，市场对其从政府 IT 向任务系统转型的认可度提升。",
+          "magnitude": "短期财务影响有限：Leidos 合同不足年收入的 0.2%；洛克希德的欧洲生产属于中长期订单与产能布局，尚无具体合同金额。",
+          "priced_in": "LDOS 的单日涨幅远超合同规模，包含对后续量产订单的预期；LMT 涨幅温和。",
+          "guidance": "洛克希德：关注欧洲国家是否在 2027 年预算中落实 JASSM ACE GL 或 PAC-3 ACE 订单，以及欧洲工厂的合作方和利润分成；若订单落地，可抵消 F-35 和机密项目的利润率压力。Leidos：短期涨幅更多是情绪反应，评估时应看 2027 年指引和任务系统业务的订单增长，而非单个原型合同。",
+          "watch": "欧洲国家导弹采购公告；NDAA 与 2027 财年拨款进度；Leidos 后续量产合同；洛克希德 1 月下旬财报中的订单与指引。",
+          "sources": [
+            {"title": "CNBC：Lockheed Martin unveils cheaper long-range JASSM missile", "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"},
+            {"title": "Defence Industry Europe：Lockheed Martin takes JASSM to the ground, offering Europe a HIMARS-launched cruise missile at up to half the cost", "url": "https://defence-industry.eu/lockheed-martin-takes-jassm-to-the-ground-offering-europe-a-himars-launched-cruise-missile-at-up-to-half-the-cost/"},
+            {"title": "Leidos：Leidos to boost Pentagon's GPS-denied navigation by mapping Earth's magnetic field", "url": "https://www.leidos.com/insights/leidos-boost-pentagons-gps-denied-navigation-mapping-earths-magnetic-field"},
+            {"title": "Investing.com：Leidos wins $24.8M DIU contract for magnetic navigation mapping", "url": "https://www.investing.com/news/company-news/leidos-wins-248m-diu-contract-for-magnetic-navigation-mapping-93CH-5064691"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["NOC", "GD", "BA", "LHX", "HII", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "overview": "XLF −1.07%：COIN −9.92%、BAC −2.08%、SCHW −1.98%、C −1.30%、JPM −1.29%、WFC −0.98%、MA −0.80%、BLK −0.79%、V −0.64%；BRK-B −0.26%。花旗把 2027 年底标普 500 目标定为 8,300 点。",
+      "events": [
+        {
+          "title": "NSA 等机构与科技公司联合呼吁加快迁移到后量子密码，比特币一度跌约 12%，Coinbase −9.9%，银行股同步承压",
+          "tickers": ["COIN", "BAC", "JPM", "SCHW"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "此前 Anthropic 于 11 月 30 日发表四篇关于格密码（lattice cryptography）的理论论文，表示对现实密钥长度而言，相关方法仍远慢于现有方法。12 月 2 日，NSA 发布公告，要求国家安全系统的所有者、运营方和供应商加快迁移到后量子密码，并表示相关进展“不构成即时且广泛的威胁”；OpenAI、Anthropic、谷歌、微软、苹果、亚马逊、甲骨文、Cloudflare 等联合发表声明，称相关发现“影响当前使用的部分密码的安全性”。12 月 3 日，比特币一度跌至约 $50,727（2024 年 8 月以来最低），收盘约 $53,800；COIN 收跌 9.92% 至 $97.38。Bloomberg 报道网络安全股大涨，而加密与银行股下挫；美国银行 CEO 表示网络安全是首要任务。目前没有证据表明比特币或银行系统使用的加密已被攻破，Reuters 称该发现与 RSA-2048 无关。",
+          "impact_path": "（1）加密资产：比特币依赖椭圆曲线签名，市场担心密码学进展的时间表提前，风险溢价上升 → 交易量与资产价格下跌 → Coinbase 的交易收入与托管收入承压；（2）银行与券商：市场开始为加密系统升级的成本和潜在安全风险定价，但实际影响主要是 IT 支出增加，而非资产损失；（3）网络安全、量子计算企业受益于迁移需求。",
+          "magnitude": "COIN 对比特币价格的敏感度很高（约 1.2–1.5 倍）；银行股的下跌更多是情绪性的，基本面影响有限。若出现后续“实际可用”的攻击证据，影响将显著扩大，但目前官方与学界均否认存在即时威胁。",
+          "priced_in": "比特币和 COIN 已大幅反映恐慌情绪；银行股跌幅温和，市场仍将其视为情绪冲击。",
+          "guidance": "COIN：在恐慌中不宜仓促抄底，可等待两个信号：（1）密码学界（如新成立的 Cryptography Incident Review Group）给出明确评估；（2）比特币社区提出可信的后量子迁移路线。若两者出现，当前下跌可能是阶段性底部；若出现针对现网系统的实际攻击证据，则应大幅降低敞口。银行股：若没有后续实际安全事件，跌幅大概率会收复；在财报中关注 IT 与网络安全支出的增加。",
+          "watch": "密码学界对相关论文的独立评估；比特币开发者对后量子签名迁移的讨论；监管机构（OCC、SEC）是否发布指引；银行 2027 年 IT 预算。",
+          "sources": [
+            {"title": "CNBC：Bitcoin drops 12% as quantum security worries grow", "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"},
+            {"title": "Bloomberg：Cyber Stocks Soar as Encryption Fears Sink Crypto, Bank Shares", "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEl6NjRPRTNVbnF2Tkh4R1hidmVKQXd0MUZfcXdDODZBVEJSODZJeVdlbGJBb2NvbVVmcWVOTmIxd2ZWa0FfNURJUGpTcGhFZEptZWtqdUZVMmgwcldua2J3ck40WVNicllDbDVDbWQtenFYYWlmZUxwOVA3aElpR3dMcTg0UlRlMzMyVHdBbWwxZGkxU1IxRDQtVDJCbmIxdmp4OGkwMVNpX3FLMVdlVHdn?oc=5"},
+            {"title": "NBC News：Tech giants issue urgent call to advance encryption over AI advances", "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"},
+            {"title": "Fortune：Elon Musk helped spread a rumor that an AI lab had cracked online banking's encryption. Then Anthropic warned about the locks meant to replace it", "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA"]
+    },
+    {
+      "key": "autonomy",
+      "overview": "BOTZ +0.87%：TER +5.78%、MBLY +3.92%、WRD +3.68%；SYM −4.58%、AUR −1.24%、UBER −1.19%；TSLA +0.04%。Zoox 宣布其 Robotaxi 将覆盖旧金山几乎全城；Waymo 向另外 6 个城市的青少年开放服务。",
+      "events": [
+        {
+          "title": "特斯拉股东大会：马斯克称 Optimus 长期将占收入约 80%、计划停产 Cybertruck；Bloomberg 报道 Waymo 洽谈以约 1,400 亿美元估值出售员工股",
+          "tickers": ["TSLA", "GOOGL", "UBER"],
+          "importance": 3,
+          "view": "中性",
+          "facts": "特斯拉 2026 年股东大会于 12 月 3 日在得州超级工厂举行，股东就马斯克、Denholm、Straubel 等董事连任投票，SpaceX 合并讨论是背景议题（马斯克 10 月 20 日称董事会正在研究合并，此后股价累计上涨约 14%）。马斯克表示 Optimus 可能占特斯拉长期收入的约 80%，Fremont 产线正在爬坡、远期目标年产 100 万台，并称“大约一年后”可向公众提供；他以 Cybercab 利润约为 Cybertruck 的 10 倍为由，为停产 Cybertruck 辩护，但在股东反对后表示仍有保留的可能。TSLA 收涨 0.04% 至 $424.76。另据 Bloomberg，Waymo 正就员工股要约收购进行早期洽谈，估值约 1,400 亿美元（2 月融资时为 1,260 亿美元），规模约 5 亿美元，Blackstone 与 Sequoia 可能共同牵头；GOOGL 收涨 0.03%。",
+          "impact_path": "（1）特斯拉：估值逻辑进一步向 Optimus 与 Robotaxi 倾斜，汽车业务的战略地位下降（停产 Cybertruck）；与 SpaceX 合并的可能性加大了公司治理与估值的不确定性。（2）Alphabet：Waymo 估值上调 11%，为“其他业务”提供了更高的价值锚点，市场可能更多地为 Waymo 的分拆或独立估值定价。（3）Uber：Zoox 扩大旧金山覆盖、Waymo 扩张，加剧了直营 Robotaxi 对聚合平台的竞争。",
+          "magnitude": "特斯拉的 Optimus 收入目标属于长期愿景，当前尚无 Optimus 收入，短期财务影响为零；Waymo 1,400 亿美元估值约占 Alphabet 市值的 4%。",
+          "priced_in": "TSLA 当日持平，说明股东大会内容基本符合预期，合并预期已在 10 月以来的涨幅中部分反映；Waymo 估值消息对 GOOGL 几乎没有影响。",
+          "guidance": "特斯拉：评估应聚焦可验证的里程碑，如 Optimus 在 Fremont 的实际产量、Cybercab 量产时间与 Robotaxi 无安全员城市数量，而非长期收入占比的表述；SpaceX 合并若正式宣布，需重新评估换股比例与治理结构。Alphabet：Waymo 的估值抬升有利于分部估值，但只有在出现外部融资或分拆计划时才会真正体现在股价上。",
+          "watch": "特斯拉与 SpaceX 合并进展；Optimus 量产节奏；12 月 15 日欧盟 FSD 投票；Waymo 员工股出售落地；Zoox 与 Waymo 在旧金山的竞争。",
+          "sources": [
+            {"title": "Electrek：Musk leaves door open to saving Tesla Cybertruck after pushback", "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/"},
+            {"title": "Humanoids Daily：Musk: Optimus Will Be 80% of Tesla's Revenue, Useful at Scale by Q4 2027", "url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026"},
+            {"title": "TT News：Waymo share sale could value it at about $140 billion", "url": "https://www.ttnews.com/articles/waymo-share-sale-140b-value"},
+            {"title": "CBS News：Zoox robotaxis will service nearly all of San Francisco, company announces", "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2FaRDk0RUt0LUI0c2FpdDdrNDJmTFRsaWZCWWd0T1pPeUZOVW92bkdMZ2tXT1I4Q3BQM3FKZ213N1dQU1hBdGFxZ0JTQjgwaFRHNnhtZ3ltMUgyZEdZUlRYWEJxQUpacGx0dTRKOUZtVkdvanN2S3QzZ3lPc2FfaEJFd0x1RlBPRVl6Q1UtV1pVQXJWSG1mWWhOZTZsTWc0QTMtdHcyajJoeXF0VGJ2amdJN1NZaFdW?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["NVDA", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "NVDA：调查焦点转向商务部（12 月 17 日 Lutnick 听证），出口管制立法或执法收紧的风险仍在",
+    "加密与银行：后量子密码担忧若出现实际攻击证据，COIN 与金融股可能进一步重挫",
+    "利率：ISM 服务业强劲、初请失业金继续下降，周五非农若偏强，2027 年 1 月加息概率上升",
+    "软件：Salesforce 指引疲弱、微软宕机损失，软件股估值继续承压",
+    "TSLA：与 SpaceX 合并可能带来治理与换股比例的不确定性"
+  ],
+  "opportunities": [
+    "AMD：英伟达治理折价期间承接 AI 算力资金，且有 2027 年增长超过 80% 的指引支撑",
+    "国防：洛克希德的低成本导弹与欧洲本地化生产有望打开欧洲订单空间",
+    "GLD：在加息预期下仍受避险需求支撑，可作为对冲加密与科技波动的工具"
+  ],
+  "calendar": [
+    {"date": "2026-12-04", "event": "11 月非农就业报告", "tickers": ["SPY", "TLT", "IWM", "UUP"]},
+    {"date": "2026-12-09", "event": "美联储议息会议（12 月 8–9 日，含点阵图）；博通 FY26 Q4 财报", "tickers": ["TLT", "QQQ", "IWM", "AVGO", "NVDA", "AMD"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]},
+    {"date": "2026-12-17", "event": "Lutnick 就英伟达对华芯片销售出席参议院银行委员会公开听证", "tickers": ["NVDA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "AMD（+7.1%）、LDOS（+6.7%）、COIN（−9.9%）已收录；META（−2.9%）与 MSFT（−2.0%）只找到板块性和情绪性原因，未单列事件；NOC（+3.5%）、TER（+5.8%）、SYM（−4.6%）未找到公司层面催化剂。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "当日未收录覆盖个股的评级变动；花旗 2027 年标普目标仅在板块概览中提及。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "NSA 公告与科技公司联合声明发布于 12 月 2 日（窗口前后交界），市场反应发生在 12 月 3 日，作为背景引用；Anthropic 论文发表于 11 月 30 日，仅作背景。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": false, "note": "初请失业金具体数值未能从两个独立来源核实，只引用 WSJ“意外继续下降”的表述；比特币与 COIN 的日内跌幅各来源不一，采用收盘数据。"}
+  ]
+}
