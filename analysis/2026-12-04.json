@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-04",
+  "window": "2026-12-03 16:00 ET 收盘后 → 2026-12-04 收盘及盘后",
+  "headline": "WSJ 称 OpenAI 收入较内部目标低约 20%，AI 链条重挫：甲骨文 −9.4%、英伟达/博通/AMD 跌约 8%；11 月非农意外减少 6,000 人",
+  "summary": "AI 投资逻辑遭遇当季最大冲击：WSJ 报道 OpenAI 11 月末年化收入约 500 亿美元，较其第四季度内部目标低约 20%，甲骨文跌 9.4% 至三年多低点，英伟达 −7.8%、博通 −7.8%、AMD −8.0%、台积电 −4.7%、微软 −3.7%，SMH −6.1%，纳指 −2.37%、标普 −1.47%，VIX 升至 21.7。11 月非农减少 6,000 人（预期增加约 8 万–9 万），9、10 月合计下修 7.8 万，失业率因参与率下降降至 4.0%，时薪环比 +0.2%；10 年期收益率回落至约 5.02%，但市场仍预计联储下周加息。资金流向必选消费（XLP +1.0%）与黄金（+1.3%）。比特币续跌至 5 万美元以下，COIN −6.2%。消费端，密歇根消费者信心升至 55.7、创 10 个月新高；穆迪把耐克评级下调至 A3。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY −1.50%、QQQ −2.64%、IWM −0.33%，VIX +17% 至 21.67；TLT +0.80%（10 年期约 5.02%）、GLD +1.19%（金价约 $3,820）、UUP −0.10%；WTI −1.5%。CCC 级垃圾债收益率突破 18%，OECD 警告 AI 抛售可能拖累全球增长。",
+      "events": [
+        {
+          "title": "11 月非农意外减少 6,000 人、前两月下修 7.8 万，时薪仅 +0.2%；美债收益率回落，但市场仍预计联储下周加息",
+          "tickers": ["TLT", "SPY", "IWM", "UUP", "GLD"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "BLS：11 月非农就业减少 6,000 人，市场预期增加约 8 万–9 万（各机构口径不同）；9 月和 10 月合计下修 7.8 万。失业率由 4.1% 降至 4.0%，主要因劳动参与率由 61.9% 降至 61.8%。平均时薪环比 +0.2% 至 $38.10，同比约 +3%。运输仓储减少 1.3 万个岗位，建筑与制造业相对稳健。10 年期美债收益率回落约 3 个基点至约 5.02%–5.05%，2 年期降至约 4.83%。Reuters 调查显示，经济学家预计联储下周加息，并在 2027 年再加息两次；市场对 12 月加息 25 个基点的定价仍在 95% 以上。密歇根大学 12 月初值消费者信心 55.7（预期 52.5），创 10 个月新高。",
+          "impact_path": "就业降温、工资增速放缓 → 削弱联储持续加息的理由 → 长端收益率回落，对长久期资产是边际利好；但联储大概率仍会在 12 月加息，“就业疲弱 + 利率上行”的组合加大经济放缓风险 → 利空周期股与高杠杆企业（CCC 级债券收益率已超过 18%）；消费者信心改善部分抵消了对消费的担忧。",
+          "magnitude": "这是 2026 年以来最弱的就业数据之一。若 12 月 CPI 同步回落，市场可能把 2027 年加息预期从两次降至一次或零次，10 年期收益率有望下探 4.8%。",
+          "priced_in": "债市已部分反映（10 年期 −3 个基点），但幅度有限，说明市场仍不确定联储的反应函数；股市当日下跌主要由 AI 事件驱动，而非就业数据。",
+          "guidance": "下周 FOMC 的关键不在于是否加息，而在点阵图与声明是否承认就业降温：若暗示 12 月是本轮最后一次加息，长久期国债（TLT）和小盘股可能迎来反弹；若坚持 2027 年继续加息，需警惕“滞胀式”下行风险，此时黄金和必选消费的防御价值更高。",
+          "watch": "12 月 8–9 日 FOMC 与点阵图；下周 CPI；12 月中旬可能的政府停摆；首次申领失业金人数能否保持低位。",
+          "sources": [
+            {"title": "CNBC：Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed", "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"},
+            {"title": "CNBC：10-year Treasury yield slides after unexpected November decline in jobs", "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"},
+            {"title": "Reuters：Fed rate hike seen next week, with two on tap in 2027", "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5"},
+            {"title": "Morningstar：November US Jobs Report: 6,000 Fall in Payrolls, Sharply Below Forecasts", "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["QQQ"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK −3.76%、SMH −6.05%：ORCL −9.44%、AMD −8.01%、AVGO −7.82%、NVDA −7.81%、TSM −4.69%、MSFT −3.66%、GOOGL −2.17%、AMZN −1.65%；AAPL、META 小幅下跌。CoreWeave 等“新云”公司跌幅更大。",
+      "events": [
+        {
+          "title": "WSJ：OpenAI 年化收入约 500 亿美元、较第四季度内部目标低约 20%；AI 基础设施股集体重挫，甲骨文跌至三年多低点",
+          "tickers": ["ORCL", "NVDA", "AVGO", "AMD", "TSM", "MSFT"],
+          "importance": 5,
+          "view": "利空",
+          "facts": "WSJ 12 月 3 日盘后援引知情人士报道，OpenAI 11 月末的年化收入约为 500 亿美元，比其第四季度内部目标低约 20%；OpenAI 此前表示 9 月末年化收入约为 500 亿美元，意味着两个月几乎没有增长（市场此前流传的数字为 680 亿美元）。12 月 4 日 ORCL 收跌 9.44% 至 $97.52（三年多低点），Barron's 认为甲骨文与 CoreWeave 风险敞口最大——甲骨文为承接 OpenAI 订单而举债扩建数据中心，债务已超过 1,250 亿美元。NVDA −7.81% 至 $138.81（市值蒸发约 3,000 亿美元），AVGO −7.82%，AMD −8.01%（回吐前一日涨幅），TSM −4.69%，MSFT −3.66%。同日，CNBC 报道众议院情报委员会将于 12 月 10 日就英伟达问题对黄仁勋进行闭门问询；台积电宣布在亚利桑那州追加 1,000 亿美元投资。",
+          "impact_path": "OpenAI 是这一轮 AI 资本开支的核心需求方（甲骨文 Stargate、微软 Azure、英伟达/AMD 芯片、博通定制芯片）→ 收入增长低于预期会削弱其支付巨额算力合同的能力 → 市场重新审视 AI 基础设施订单的可兑现性与融资可持续性 → 杠杆最高、客户最集中的公司（甲骨文、新云）首当其冲，芯片供应链跟随下跌。微软作为 OpenAI 的主要股东与云伙伴同样受到影响。",
+          "magnitude": "对 2026 年 Q4 和 2027 年 H1 的业绩影响有限（订单已锁定、交付延续），但如果 OpenAI 被迫放缓扩张或重新谈判合同，2027 年下半年起受影响的将是甲骨文的 RPO 转化、英伟达与 AMD 的出货量以及博通定制芯片的放量节奏。",
+          "priced_in": "单日跌幅已反映相当一部分“增速放缓”的担忧，但尚未计入“合同违约或重新谈判”的情形；英伟达同时叠加国会调查的治理折价。",
+          "guidance": "区分“需求方分散度”：英伟达、台积电客户分散（云厂商、主权 AI、企业），受单一客户影响较小，若博通 12 月财报和云厂商资本开支指引维持强劲，可视为过度反应；甲骨文客户集中、负债高，在 OpenAI 披露更多财务信息或甲骨文下一次财报说明 RPO 质量之前，风险仍偏高；AMD 与 OpenAI 存在大额合作协议，敏感度高于英伟达。可跟踪三个信号：（1）OpenAI 下一轮融资或收入数据；（2）甲骨文财报中的 RPO 与资本开支；（3）微软、谷歌、亚马逊、Meta 对 2027 年资本开支的表态。",
+          "watch": "博通 FY26 Q4 财报（12 月中旬）；甲骨文 FY26 Q2 财报（12 月中旬）；12 月 10 日黄仁勋众议院情报委员会闭门问询；OpenAI 融资动态；CoreWeave 等新云的信用利差。",
+          "sources": [
+            {"title": "CNBC：Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness", "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"},
+            {"title": "Barron's：Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries", "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5"},
+            {"title": "Investing.com：Global AI chip stocks fall on report OpenAI revenue missed internal target", "url": "https://www.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5066719"},
+            {"title": "CNBC：Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says", "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"},
+            {"title": "CNBC：TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech", "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["AAPL", "GOOGL", "AMZN", "META"]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "overview": "XLP +1.00%、XLY −0.68%：MCD +1.30%、TJX +0.95%、KO +0.92%、COST +0.89%、WMT +0.57%；NKE −3.69%。资金从科技股流向防御性消费股；密歇根消费者信心 55.7，创 10 个月新高。",
+      "events": [
+        {
+          "title": "穆迪把耐克评级从 A2 下调至 A3、展望负面，称转型期延长、大中华区销售连续九个季度下滑",
+          "tickers": ["NKE"],
+          "importance": 2,
+          "view": "利空",
+          "facts": "穆迪把耐克高级无担保评级由 A2 下调至 A3，商业票据评级由 Prime-1 下调至 Prime-2，展望维持负面（意味着未来 12–18 个月仍有下调可能）。穆迪预计耐克 2027 和 2028 财年收入与利润将下降：公司正在重塑产品线、重置大中华区数字业务，同时面临较高的折扣和成本；大中华区销售已连续九个季度下滑，预计到 2031 年大致持平。穆迪也指出，耐克拥有 85 亿美元现金与短期投资及 30 亿美元循环信贷额度，流动性充足。耐克未予置评，有分析师认为不影响股息。NKE 收跌 3.69% 至 $34.74。",
+          "impact_path": "评级下调本身对融资成本影响有限（仍为投资级），但穆迪对 2027–2028 财年收入和利润下降的预测，与市场对“转型在 2026 年底见效”的预期相反 → 压低盈利预期与估值；负面展望保留进一步下调的空间，削弱股息安全感。",
+          "magnitude": "评级行动属于信号层面；核心是穆迪预测的 2027–2028 财年业绩下滑若成为共识，每股收益预期可能再下调 10% 以上。",
+          "priced_in": "NKE 已处于多年低位，评级下调导致的跌幅温和，说明市场已对转型困难有较多预期。",
+          "guidance": "耐克的拐点信号仍需等待：北美批发渠道订单、库存与折扣率、大中华区销售是否止跌。在下一次财报（12 月下旬）显示毛利率企稳之前，不宜以“估值便宜”为主要理由抄底；若财报指引低于穆迪的悲观预期，可能出现进一步下跌。",
+          "watch": "耐克 FY27 Q2 财报（12 月下旬）；大中华区销售趋势；毛利率与库存；标普、惠誉是否跟进下调。",
+          "sources": [
+            {"title": "Reuters：Moody's downgrades Nike as China sales tumble, reinforcing pressure on CEO Hill", "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1NIRDdZVnRmRFIxcUhwc3AtVzhSNVc0ck41LTNJSExIcTQ2LUtTaGZlLXk0MlZVTVU3LVdOcERtdURsR2Fpem9mZ3BsUklEcjA4cjRsTW9SMTNyUFRIblVtX3BDTXRXN3liV0hjY3pjc05WRDdoYk96azMtUF9JN1gwZWxhT09EVmFJX25CZExBbGU2SzcxOElvMk1TNkQ3RDVCZ2lPa2FBeFd1RzBodnIyMmVJQVVfQk5oT3JLN29hLXJNbDM3OTlR?oc=5"},
+            {"title": "TradingView：Nike's Credit Rating Is Downgraded As Business Deteriorates", "url": "https://www.tradingview.com/news/baystreet:34aef1cc6094b:0-nike-s-credit-rating-is-downgraded-as-business-deteriorates/"},
+            {"title": "CNBC：Consumer sentiment in December comes in at 55.7 vs. 52.5 estimates", "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSEFjZEEyQkNjajJBMGh4VmVTeU5HNllHN1hvSGkyeVQydzlWWHhUQ29fWTAzNXVYZjFkUFZIWDRoUUE2T3ZBQWZjaVNPQXZ5OVVyaWswTkJwdUpQaFBtTkVBMGJ6RTFZbzZpbWFmUFlUTDVCV0pSSW15bVVKbC1NTERzQUMtMmYyX3dHRVE5N01WLXlNMm1BTWxzM3o5WllJSk52UTE4eFU2eVdkT0g1Sm5WeDcwb3FjRjI4OQ?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "overview": "XLF −0.27%：GS −2.74%、MS −2.20%、BAC −1.45%、BLK −1.18%、JPM −0.95%；BRK-B +1.30%（避险）、V +0.15%、MA +0.18%。UBS 在 AI 抛售后建议买入高盛。",
+      "events": [
+        {
+          "title": "比特币加密恐慌延续、跌破 5 万美元，两日累计跌约 15% 以上；COIN 再跌 6.2%",
+          "tickers": ["COIN"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "继 12 月 3 日因 NSA 加密警告大跌后，比特币 12 月 4 日继续下挫，自 2024 年以来首次跌破 5 万美元；报道称其一度跌破 4.8 万美元，加密市场清算规模超过 10 亿美元，Reuters 称两日累计跌约 15%（行情数据显示美东晚间约 $43,700，较前一日下跌约 17%，各来源时点不同）。市场担忧扩大到中本聪早期地址中使用旧式签名的比特币是否可能被量子/AI 方法破解。Coinbase 首席安全官 Jeff Lunglhofer 对 CNBC 表示“没有迹象表明任何东西被灾难性地攻破”。COIN 收跌 6.22% 至 $91.32，两日累计跌约 15%。",
+          "impact_path": "比特币价格与交易活跃度下降 → Coinbase 交易收入、USDC 利息之外的托管和质押收入下降；若恐慌引发的去杠杆持续，加密信贷与做市商可能出现连锁风险；对传统银行的影响有限（敞口小）。",
+          "magnitude": "COIN 收入对比特币价格高度敏感；若比特币维持在 4.5 万–5 万美元，2027 年一季度交易收入可能较三季度下降三成以上（分析推断）。",
+          "priced_in": "COIN 两日跌约 15%，与比特币跌幅大致相当，已反映价格下跌，但尚未反映可能的长期“信任折价”。",
+          "guidance": "继续沿用前一日的判断框架：在密码学界独立评估、比特币社区后量子迁移路线明确之前，不宜抄底；同时关注清算是否接近尾声（资金费率转负、期货持仓量大幅下降），这通常是短期底部的技术信号。",
+          "watch": "Cryptography Incident Review Group 的评估；比特币开发者对后量子签名的提案；加密 ETF 资金流；Coinbase 交易量数据。",
+          "sources": [
+            {"title": "CNBC：Coinbase's Jeff Lunglhofer on encryption warnings: No indication anything is catastrophically broken", "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOelNTTU1JcXoxRy1rMnBkVG56d3VwRUsyYV9YQ290YmNoNXNEal9CeVV3MXpLZ3BtNG1HQ250cFV1STk0MWR5a2h6cGppZzhETGlwTXJtYzJjamFuN2FfRjlraEdpTnFHcEswSThIT3lsY1U5bThBcDVHaHFGMkw2a3JNM2ZLMlYxRzhDaGo5SDJ4aGF4dGFfU2toSktYcnRiaEpEZFdTeUFiWUpFYV9FNGdubG5oeUZLcXh6TUlwcndETXhXdVJrNkN3aGFxT0UzLThBeFh3Tnk?oc=5"},
+            {"title": "Yahoo Finance：Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto's Coins", "url": "https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-down-today-price-105700097.html"},
+            {"title": "Crypto Briefing：Bitcoin loses $1 trillion market cap as quantum fears deepen crypto selloff", "url": "https://cryptobriefing.com/quantum-computing-fears-create-market-turbulence/"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW"]
+    },
+    {
+      "key": "autonomy",
+      "overview": "BOTZ −3.34%：MBLY −9.13%、TER −7.58%、WRD −5.92%、TSLA −3.32%、SYM −3.18%、PONY −2.50%；AUR +0.50%。主要随 AI 与半导体板块下跌。",
+      "events": [
+        {
+          "title": "马斯克承认约 400 万辆 HW3 车辆的芯片存在缺陷、无法实现无监督 FSD，仅承诺换车折扣；特斯拉扩大奥斯汀 Robotaxi 范围、筹备中国 FSD 上线",
+          "tickers": ["TSLA"],
+          "importance": 2,
+          "view": "利空",
+          "facts": "据 Electrek 报道，马斯克在 12 月 3 日股东大会上称，HW3 芯片的有效内存带宽只有 AI4 的约八分之一，并将其归咎于第三方 IP 的缺陷；Electrek 认为这相当于承认约 400 万辆 HW3 车辆存在缺陷。马斯克在 4 月已表示 HW3 无法支持无监督 FSD；此次被问及是否允许 HW3 车主把 FSD 转移到 HW4 新车并享受折扣时，他回答“是”，但未公布折扣金额、开始时间或资格条件，部分媒体估计涉及约 30 万名已购买 FSD 的车主。另据 Teslarati，特斯拉把奥斯汀 Robotaxi 服务范围扩大到主要郊区；IBD 报道特斯拉正准备在中国推出 FSD。TSLA 收跌 3.32% 至 $410.65（同日科技股普跌）。",
+          "impact_path": "（1）法律与财务：HW3 车主此前为 FSD 支付了最高 1.5 万美元，“缺陷”定性可能加剧集体诉讼与监管关注，潜在的补偿或升级成本可能达数十亿美元；（2）品牌：削弱特斯拉“所有车都具备完全自动驾驶硬件”的历史承诺；（3）正面：奥斯汀扩张与中国 FSD 上线推进 Robotaxi 与软件收入。",
+          "magnitude": "若按约 30 万名 FSD 车主、每人数千美元的补偿估算，一次性成本约为 10 亿–30 亿美元（分析推断），相对于特斯拉的现金储备可控，但法律风险难以量化。",
+          "priced_in": "TSLA 当日下跌主要跟随科技板块，HW3 问题此前已多次讨论，市场反应有限。",
+          "guidance": "关注特斯拉是否公布 HW3 补偿方案的具体条款与财务计提；若诉讼进展或监管调查加速，可能形成持续的负面新闻流。另一方面，Robotaxi 扩张城市数量、中国 FSD 获批进度是更重要的估值驱动因素，应优先跟踪。",
+          "watch": "HW3 补偿方案细节与集体诉讼；中国 FSD 上线时间；12 月 15 日欧盟 FSD 投票；奥斯汀与其他城市的无安全员运营进展。",
+          "sources": [
+            {"title": "Electrek：Musk admits millions of Tesla HW3 cars shipped with a defective chip", "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"},
+            {"title": "Teslarati：Tesla FSD HW3 owners got the Elon Musk answer they've waited for", "url": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/"},
+            {"title": "Teslarati：Tesla expands Austin Robotaxi geofence to include major suburbs", "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDBVLWxuN3F0N0xlZXVOTHZIaWJKeUQ2SDZSaUR2UjVuRGJoZlJsU2l3c09KelRQX2xXT3FjMU9SdWhqdmdFaWkzcTkzdDVkdFU1VTJNQW5NQWplbmhCN3ZnbzJXOUViZ1daZ1pXbWtBMS04V2F0bWV4S0FfS0dVOTNFa2xOdTc0cEU5VnJwT3JIQU5F?oc=5"},
+            {"title": "Investor's Business Daily：Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap", "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHN2bTQ4dWZScDZmRTVxZTZjMmZyQnJJUzVhRUZja2xFVmdBOEJVblNlRUh5RWpKZEdSb3NQWnhoczlGbmRFbjlvSk5DaWhuSmlRNjJjMV9pM2lwYlZCZlB5Z1YwYzRtZGltNUdtdzR1LWpxVVZTbTRNTWRMR1NwSVI1ZEdFMUw5WEQ3ZlVNV3RJdldkeUx5VzMxdlFUZENCZ24zSjV3?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["GOOGL", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "AI 资本开支：OpenAI 收入低于目标，若引发合同重新谈判，甲骨文、新云及芯片链 2027 年订单可兑现性存疑",
+    "ORCL：客户集中、负债超过 1,250 亿美元，信用风险上升",
+    "就业：非农转负叠加联储继续加息，经济放缓风险上升；CCC 级债券收益率超过 18%",
+    "NVDA：12 月 10 日众议院情报委员会闭门问询，治理折价叠加需求担忧",
+    "加密：比特币跌破 5 万美元，恐慌去杠杆可能延续",
+    "政府停摆：12 月中旬可能的政府停摆"
+  ],
+  "opportunities": [
+    "TLT：就业转弱、收益率见顶迹象，若 FOMC 暗示本轮加息接近尾声，长端国债有望反弹",
+    "必选消费（KO、COST、WMT、MCD）：资金从科技股流向防御性板块",
+    "NVDA、TSM：客户分散度高，若博通财报与云厂商资本开支指引维持强劲，当前下跌可能属于过度反应"
+  ],
+  "calendar": [
+    {"date": "2026-12-09", "event": "美联储议息会议（12 月 8–9 日，含点阵图）", "tickers": ["TLT", "SPY", "IWM", "UUP"]},
+    {"date": "2026-12-10", "event": "黄仁勋出席众议院情报委员会闭门问询", "tickers": ["NVDA"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]},
+    {"date": "2026-12-17", "event": "Lutnick 就英伟达对华芯片销售出席参议院银行委员会公开听证", "tickers": ["NVDA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "ORCL、NVDA、AVGO、AMD、TSM、MSFT、COIN、NKE、TSLA 已收录；RKLB（−7.0%）、MBLY（−9.1%）、TER（−7.6%）未找到公司层面消息，判断为随科技与 AI 板块下跌。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "当日未收录覆盖个股的卖方评级变动（UBS 建议买入高盛仅在概览提及）；穆迪评级行动有多个来源印证。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "WSJ 报道于 12 月 3 日盘后发布，在窗口内；HW3 相关言论发生在 12 月 3 日股东大会（盘后），报道于 12 月 4 日。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": false, "note": "比特币价格各来源时点差异较大（$43,700–$49,600），已标注；COIN 收入敏感度与 HW3 补偿成本为分析推断，已标注；博通与甲骨文财报日期未逐一核实，写为“12 月中旬”。"}
+  ]
+}
