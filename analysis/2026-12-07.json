@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-07",
+  "window": "2026-12-04 16:00 ET 收盘后 → 2026-12-07 收盘及盘后（含周末）",
+  "headline": "英伟达延迟提交 10-Q、披露内控重大缺陷，股价再跌 5.7%；特斯拉与 SpaceX 终止合并谈判，TSLA −10.4%",
+  "summary": "周五盘后英伟达提交 NT 10-Q，称董事会对黄仁勋的独立调查发现财务报告内控存在“重大缺陷”，此前关于内控有效的声明“不应再被依赖”，10-Q 最迟须于 12 月 9 日提交；司法部长 Blanche 周末表示没有证据显示黄仁勋或英伟达犯罪，但调查仍在继续。周一 NVDA −5.72% 至 $130.87，TSM −4.91%、AMD −4.98%（其对华业务也受到关注）、SMH −3.96%；Bernstein 以 DRAM 价格见顶为由下调美光评级。特斯拉与 SpaceX 宣布因估值等条款分歧终止合并谈判，TSLA 跌 10.36% 至 $368.12。比特币周末一度跌破 4.1 万美元后反弹，贝莱德、Coinbase、富达等支持比特币后量子签名升级，COIN 反弹 7.9%。标普 −1.02%、纳指 −1.49%、罗素 2000 −1.72%，VIX 升至 23.3；微软、Meta、苹果逆势上涨。周三联储议息，市场普遍预期加息，特朗普周末要求联储“大幅降息”。",
+  "sectors": [
+    {
+      "key": "macro",
+      "events": [],
+      "institutions": [],
+      "quiet": ["SPY", "QQQ", "IWM", "TLT", "GLD", "UUP"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK −2.23%、SMH −3.96%：NVDA −5.72%、AMD −4.98%、TSM −4.91%、ORCL −2.79%（Cantor 下调目标价，创 52 周新低）、AVGO −2.19%；META +3.98%、MSFT +1.90%、AAPL +1.04%、GOOGL +0.83%、AMZN +0.29%。资金从半导体流向软件与平台型大型科技股。",
+      "events": [
+        {
+          "title": "英伟达延迟提交 10-Q，披露与黄仁勋调查相关的内控“重大缺陷”，此前内控有效的声明“不应再被依赖”；司法部长称暂无犯罪证据",
+          "tickers": ["NVDA", "AMD", "TSM"],
+          "importance": 5,
+          "view": "利空",
+          "facts": "英伟达于 12 月 4 日（周五）美东 16:45 左右向 SEC 提交 NT 10-Q，表示无法按期提交截至 10 月 25 日季度的 10-Q：董事会独立成员自 11 月 8 日起对黄仁勋与 Megaspeed 前高管的关系、其他关系政策问题及潜在出口管制违规进行调查，调查发现公司财务报告内部控制存在重大缺陷——高级管理层“未能树立恰当的高层基调”，且未按利益冲突规定申报相关关系。公司表示，此前年报和季报中关于内控有效的结论“不应再被依赖”，但这些缺陷未导致已发布财报的错报；按 12b-25 规则，10-Q 最迟须于 12 月 9 日提交。这是英伟达自 2006 年以来首次延迟提交季报（2002 年和 2006 年的延迟最终都以财务重述告终）。Semafor 周五盘中已报道将延迟提交，叠加 OpenAI 收入不及预期，NVDA 周五跌 7.8%。12 月 6 日，司法部长 Todd Blanche 表示没有证据显示黄仁勋或英伟达犯罪，但调查仍在继续。12 月 7 日 NVDA 再跌 5.72% 至 $130.87；UBS 将目标价下调至 $170 并维持买入评级。另据 CNBC，AMD 的对华业务也受到审视（Hunterbrook 报道），但 AMD 称其约 22% 的 2025 年收入来自开票地在中国大陆或香港的客户，主要是 PC 和游戏机厂商，近两个季度对华数据中心 GPU 销售“不重大”；AMD 收跌 4.98%。Bernstein 以 DRAM 价格见顶为由下调美光评级，进一步拖累半导体板块。",
+          "impact_path": "（1）治理与会计：内控重大缺陷意味着审计师需要重新评估内控意见，若 10-Q 无法在 12 月 9 日前提交，可能触发纳斯达克上市规则通知及债务契约中的报告义务问题；投资者对管理层诚信的折价上升。（2）资金面：部分对治理有严格要求的机构（ESG、养老金）可能被动减持；指数中权重最大的个股持续下跌，拖累整体市场。（3）传导：AMD 被市场担心存在同类对华风险，台积电作为核心代工方跟随下跌。",
+          "magnitude": "周五与周一合计跌约 13%，市值蒸发超过 4,000 亿美元。若 10-Q 按期提交且没有财务重述，事件风险将大幅缓解；若需要重述或再次延期，下行风险显著扩大。",
+          "priced_in": "股价已大幅反映内控缺陷和延迟提交的影响，但尚未反映“财务重述”或“交易所违规通知”的情形。",
+          "guidance": "12 月 9 日是关键：若英伟达如期提交 10-Q、确认无重述、审计师（普华永道）意见没有超出预期的保留，可视为本轮治理危机的阶段性底部，基本面（Q4 收入指引 1,300 亿美元）将重新主导定价；若延期或宣布重述，应假设治理折价延续到 2027 年年报，此时降低仓位比抄底更稳妥。AMD 的对华风险结构与英伟达不同（以 PC 与游戏机为主），若因连带下跌明显，可视为相对价值机会，但需留意国会是否扩大调查范围。",
+          "watch": "12 月 9 日英伟达 10-Q 提交情况与审计师意见；12 月 10 日黄仁勋众议院情报委员会闭门问询；博通财报；12 月 17 日 Lutnick 听证；纳斯达克是否发出违规通知。",
+          "sources": [
+            {"title": "CFO Dive：Nvidia discloses material weaknesses, delays 10-Q", "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/"},
+            {"title": "Yahoo Finance：Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management's 'Tone at the Top'", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html"},
+            {"title": "CNBC：No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says", "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"},
+            {"title": "Yahoo Finance：Nvidia retains 'buy' rating as UBS cuts price target to $170 after filing delay", "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHZCREhuc1p1MlNESHJBNEd4dmh4cHA2ZzJoZXdTd1F0SVB4NXgzajZIRXphMENWcm9KVUU4X0lVeXpkTWxhZ3dOZEhQU2JFclRUMGowMGlORmdJWnM5VTZta2pZbGtMdlJNeURRVHQ3V2M4YVg5MW9UVFBhV2p2Wnlxc1hiRWltbzZHeXJpQnpzTmwtV3pLMzBR?oc=5"},
+            {"title": "CNBC：AMD is under scrutiny over China, but analysts say it's not another Nvidia", "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"}
+          ]
+        }
+      ],
+      "institutions": [
+        {"firm": "UBS", "action": "下调目标价", "detail": "NVDA 目标价下调至 $170，维持买入评级（延迟提交 10-Q 后）", "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHZCREhuc1p1MlNESHJBNEd4dmh4cHA2ZzJoZXdTd1F0SVB4NXgzajZIRXphMENWcm9KVUU4X0lVeXpkTWxhZ3dOZEhQU2JFclRUMGowMGlORmdJWnM5VTZta2pZbGtMdlJNeURRVHQ3V2M4YVg5MW9UVFBhV2p2Wnlxc1hiRWltbzZHeXJpQnpzTmwtV3pLMzBR?oc=5"}
+      ],
+      "quiet": ["MSFT", "AAPL", "GOOGL", "AMZN", "META", "AVGO", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "overview": "XLF −0.35%：COIN +7.92%、SCHW +1.46%、MA +0.97%、V +0.60%；GS −2.20%、MS −1.54%、C −1.16%。JPMorgan 任命前众议院议长 Paul Ryan 为董事。",
+      "events": [
+        {
+          "title": "比特币周末跌破 4.1 万美元后反弹；贝莱德、Coinbase、富达等组成联盟支持后量子签名升级，开发者目标 2027 年 1 月底前提交草案，COIN 反弹 7.9%",
+          "tickers": ["COIN", "BLK"],
+          "importance": 2,
+          "view": "利好",
+          "facts": "受 AI 加密破解担忧影响，比特币 12 月 5 日一度跌破 4.1 万美元，一个月内几乎腰斩；CNBC 称其波动率已超过 FTX 崩盘期间。12 月 7 日，由贝莱德、Coinbase、富达数字资产、Strategy 等组成的比特币安全联盟承诺资助、审查和测试抗量子签名方案，同时尊重比特币开源开发流程的独立性；九名比特币开发者承诺在 2027 年 1 月底前提交草案，内容包括抗量子签名方案、与 Bitcoin Script 的集成以及至少一种新的输出类型。Binance 表示将把代客户持有的比特币转移到公钥从未公开过的新地址。比特币周一上涨约 3% 至约 $47,700；COIN 收涨 7.92% 至 $98.55，BLK −0.93%。",
+          "impact_path": "主要机构参与者为后量子迁移背书 → 市场对“比特币无法应对密码学威胁”的担忧下降 → 风险溢价回落、价格企稳 → Coinbase 交易与托管收入预期回升；但升级需要社区共识与软分叉，耗时以年计，中短期仍可能反复。",
+          "magnitude": "属于情绪修复，基本面影响有限；COIN 仍较 12 月 2 日下跌约 13%。",
+          "priced_in": "比特币和 COIN 已部分反弹；联盟未披露资金规模，具体方案仍待 1 月草案。",
+          "guidance": "这是上周提出的两个企稳信号之一（可信的后量子迁移路线）已初步出现；另一个信号是密码学界对相关论文的独立评估。若 1 月草案获得核心开发者广泛支持，且没有新的攻击证据，COIN 有望继续修复；但比特币波动率仍处于极端水平，仓位宜小、分批。",
+          "watch": "2027 年 1 月底后量子签名草案；密码学界独立评估；比特币 ETF 资金流；Coinbase 12 月交易量。",
+          "sources": [
+            {"title": "Bloomberg：Coinbase, BlackRock Back Push to Fortify Bitcoin's Tech Defense", "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3d2c01saVAwOTY0SzVGdnhfSnVTVE1YY3d4emNFT01Qa2ZoSTZtWXJtT3psVGlheXJtbTlkZGFCeFBRcEdHby1jYnhmbTBUUlBaZVlJVGRsS3U4UDZiQzNKQlF1WEV1bnFNbTJyZ09Hd0otLVNfWGZycWVZVUdmMGRwZ01FVHdIS21LVEMtM1BDTTlNZlBQMWNGZXVuaW9COC1tYXlFbFRvS3gzanU4blJwWQ?oc=5"},
+            {"title": "The Block：BlackRock, Coinbase and Strategy back Bitcoin developers' quantum security push", "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"},
+            {"title": "Fortune：Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity", "url": "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/"},
+            {"title": "CNBC：Bitcoin trades below $41,000, cut in half in one month from AI encryption fears", "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "V", "MA", "SCHW"]
+    },
+    {
+      "key": "autonomy",
+      "overview": "BOTZ −2.04%：TSLA −10.36%、MBLY −7.64%、AUR −6.00%、SYM −5.98%、TER −5.85%、PONY −4.17%；WRD +0.31%。WSJ 报道 Waymo 的 Robotaxi 推广势头放缓；Electrek 称特斯拉 FSD 在中国上线后“因负面原因”走红。",
+      "events": [
+        {
+          "title": "特斯拉与 SpaceX 因估值和控制权分歧终止合并谈判，双方特别委员会解散；TSLA 跌 10.4%",
+          "tickers": ["TSLA"],
+          "importance": 4,
+          "view": "利空",
+          "facts": "特斯拉与 SpaceX 分别在 12 月 7 日提交的监管文件中表示，双方特别委员会未能就估值等条款达成一致，已终止合并讨论，特斯拉解散特别委员会并终止顾问聘用。据 Semafor，分歧还包括马斯克在合并后公司中的控制权水平；有分析称 SpaceX 方面不愿以较其约 1.6 万亿美元估值溢价 20% 的条件让出约一半的合并公司股权（单一来源，未证实）。马斯克曾在 SpaceX 10 月 20 日财报电话会上表示自己是利益冲突方、不参与特别委员会讨论；他表示两家公司都在大力投入 AI，未来可能重启谈判，双方在 TERAFAB 等项目上的合作继续。TSLA 收跌 10.36% 至 $368.12，是其历史上市值单日损失最大的交易日之一；SpaceX 盘前上涨约 3%。自 10 月 20 日合并消息传出至股东大会前，TSLA 累计上涨约 14%。",
+          "impact_path": "合并预期曾为 TSLA 提供“通过换股获得 SpaceX（星链、星舰、xAI 相关业务）敞口”的溢价 → 谈判破裂后溢价回吐 → 估值重新回到汽车、能源、Robotaxi 与 Optimus 的独立叙事；同时市场重新评估马斯克的精力分配与关联交易风险。",
+          "magnitude": "单日跌幅基本抹去了 10 月以来合并预期带来的涨幅；若市场进一步质疑 Optimus 与 Robotaxi 的时间表（如 HW3 缺陷、FSD 中国上线反响），可能出现进一步估值压缩。",
+          "priced_in": "合并溢价已基本回吐；马斯克“可能重启谈判”的表态为股价保留了期权价值。",
+          "guidance": "合并逻辑破灭后，特斯拉的定价应回到可验证的经营里程碑：Robotaxi 无安全员城市数量与里程、Cybercab 量产、Optimus Fremont 产线产量、FSD 在中国与欧洲的获批进度。在这些里程碑出现明确进展之前，不宜以“合并可能重启”为理由抄底；同时留意 SpaceX 股价波动对特斯拉相关持股或合作项目的影响。",
+          "watch": "12 月 15 日欧盟 FSD 投票；FSD 中国上线的用户反馈与监管反应；HW3 补偿方案；Q4 交付数据（1 月初）；合并谈判是否重启。",
+          "sources": [
+            {"title": "CNBC：SpaceX and Tesla terminate merger talks after valuation clash", "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"},
+            {"title": "CBS News：Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says", "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"},
+            {"title": "Yahoo Finance：Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality", "url": "https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html"},
+            {"title": "Electrek：Tesla's 'Full Self-Driving' goes viral in China after launch but for the wrong reasons", "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVlSVzA0YnQ1dVl0VXcxekZZcGVUNnBwTEJnR3FCRUgzRWkwOWhjenpnVEpyR0ppMU02THRWWUt5ZzhxWkMtdDA0TGRZWEFTT1VuT2ZUbGIwaF90R0VRSzE2V3NVNWlRbk50ZGs4MEJvUEFxLVR5My1VWGw0Ynh5NzBsR3BQR1k?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["GOOGL", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "NVDA：若 12 月 9 日无法提交 10-Q 或宣布财务重述，治理危机将显著升级",
+    "半导体：英伟达治理问题、OpenAI 收入不及预期、美光评级下调叠加，AI 链条情绪脆弱",
+    "TSLA：合并溢价回吐后，估值更依赖 Robotaxi 与 Optimus 的兑现",
+    "利率：联储 12 月 9 日大概率加息，若点阵图偏鹰，小盘股与成长股继续承压；特朗普公开施压联储",
+    "加密：比特币波动率超过 FTX 时期，反弹可能反复"
+  ],
+  "opportunities": [
+    "META、MSFT、AAPL：资金从半导体转向平台型大型科技股",
+    "COIN：后量子迁移路线初步明确，情绪有修复空间",
+    "AMD：若对华风险被证实与英伟达性质不同，连带下跌可能提供相对价值"
+  ],
+  "calendar": [
+    {"date": "2026-12-09", "event": "美联储议息会议（12 月 8–9 日，含点阵图）；英伟达 10-Q 延期截止日", "tickers": ["TLT", "SPY", "IWM", "UUP", "NVDA"]},
+    {"date": "2026-12-10", "event": "黄仁勋出席众议院情报委员会闭门问询", "tickers": ["NVDA"]},
+    {"date": "2026-12-14", "event": "甲骨文 FY26 Q2 财报（盘后，据单一来源）", "tickers": ["ORCL"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]},
+    {"date": "2026-12-17", "event": "Lutnick 就英伟达对华芯片销售出席参议院银行委员会公开听证", "tickers": ["NVDA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "NVDA、TSLA、AMD、TSM、COIN 已收录；META（+4.0%）、MBLY（−7.6%）、AUR（−6.0%）未找到公司层面催化剂；国防股普跌，中国天基拦截试验的报道主要在 12 月 1–5 日，且试验发生在 10 月，未单列。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "UBS 下调英伟达目标价有来源；Citi 下调至 $190 仅见单一来源，未收录。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": false, "note": "NT 10-Q 于周五 16:45 提交（窗口内），但 Semafor 周五盘中已提前报道，周五 7.8% 的跌幅部分反映了该消息，与上期报告存在交叉。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": "SpaceX 1.6 万亿美元估值与 20% 溢价为单一来源，已注明未证实；甲骨文财报日期为单一来源。"}
+  ]
+}
