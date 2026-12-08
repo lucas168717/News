@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-08",
+  "window": "2026-12-07 16:00 ET 收盘后 → 2026-12-08 收盘及盘后",
+  "headline": "议息前科技股反弹，微软 +4%；司法部起诉为 Megaspeed 转运英伟达芯片的中国高管；AeroVironment 业绩超预期、上调指引，盘后大涨",
+  "summary": "联储议息首日，美股在三连跌后反弹：标普 +0.48%、纳指 +0.84%、道指 +0.63%，罗素 2000 −0.32%，VIX 回落至 21.8。微软因 AI 安全立法倡议与目标价上调涨 3.99%，软件与网络安全股领涨；半导体持平（SMH −0.10%）。司法部公布替代起诉书，指控中国高管 Shuwei Shao 为 Megaspeed 融资购买并转运含英伟达芯片的服务器至中国，其中一家接收方与中国军方有关，这是美国当局首次正式把 Megaspeed 与走私指控联系起来；起诉未指向英伟达或黄仁勋，NVDA −0.77%。CNBC 指出，英伟达的信用评级可能成为下一个受害者（S&P 自 11 月 25 日起将其 AA 评级列入负面观察）。AeroVironment 盘后公布 FY27 Q2 业绩：营收 5.50 亿美元、调整后 EPS $0.89，订单 12 亿美元、在手订单 20 亿美元，全年指引上调，盘后涨约 10%–15%。市场普遍预期联储周三加息 25 个基点。",
+  "sectors": [
+    {
+      "key": "macro",
+      "events": [],
+      "institutions": [],
+      "quiet": ["SPY", "QQQ", "IWM", "TLT", "GLD", "UUP"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK +1.48%、SMH −0.10%：MSFT +3.99%（提出 AI 安全立法框架、Tigress 上调目标价至 $710）、ORCL +2.51%、AMZN +1.63%、META +1.54%、AAPL +1.31%、AVGO +0.59%；AMD −2.27%、GOOGL −1.11%、TSM −0.93%、NVDA −0.77%。Anthropic 宣布限制 Claude 模型被用于破解密码。",
+      "events": [
+        {
+          "title": "司法部起诉为 Megaspeed 转运英伟达芯片的中国高管，首次将 Megaspeed 正式与走私指控挂钩；起诉未涉及英伟达与黄仁勋，但信用评级风险受关注",
+          "tickers": ["NVDA", "AMD"],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "司法部 12 月 8 日公布替代起诉书，新增被告中国高管 Shuwei \"Sam\" Shao，指控其为 Megaspeed 融资购买含英伟达芯片的服务器并安排运往中国，其中一家接收芯片的公司与中国军方有关；该案是对 3 月起诉超微（Super Micro）联合创始人 Wally Liaw 等人案件的扩展，Liaw 否认指控。Fortune 称这似乎是美国当局首次正式把新加坡公司 Megaspeed 与芯片走私指控联系起来；起诉书没有指控英伟达或黄仁勋直接参与，司法部此前表示没有证据显示黄仁勋违法。英伟达约在 2025 年 6 月把 Megaspeed 列入禁售名单。英伟达律师此前作证称，他记得最早的对华转运担忧可能涉及超微。CNBC 报道，英伟达芯片经销商因对华限制转而偏好美国数据中心交易；另一篇 CNBC 文章指出，英伟达的信用评级可能成为黄仁勋丑闻的下一个受害者——S&P 自 11 月 25 日起将其 AA 评级列入负面观察（可能下调一档至 AA-，90 天内完成评估），穆迪维持 Aa1、展望稳定。NVDA 收跌 0.77% 至 $129.86。",
+          "impact_path": "（1）法律层面：起诉对象是第三方，客观上支持了英伟达“芯片被第三方违规转运”的说法，降低了公司本身被刑事追诉的概率；（2）监管与声誉层面：芯片流入与中国军方有关的企业，强化了国会收紧出口管制、加强最终用户核查的动力，英伟达合规成本上升；（3）信用层面：若 S&P 下调评级，英伟达及其通过担保或投资支持的合作伙伴（据报约 1,180 亿美元）融资成本可能上升。",
+          "magnitude": "起诉本身对英伟达财务影响有限；一档评级下调（AA→AA-）对融资成本影响较小，但具有信号意义。关键仍在 12 月 9 日能否如期提交 10-Q。",
+          "priced_in": "股价仅小幅下跌，市场已将走私问题视为已知风险；评级下调尚未发生，部分已体现在债券利差扩大上。",
+          "guidance": "本周关键节点依次为：12 月 9 日 10-Q 提交（核心）、12 月 10 日众议院情报委员会闭门问询、S&P 评级结论。若 10-Q 按期提交且无重述，加上起诉显示责任在第三方，英伟达的“治理折价”有望逐步收窄；若出现新的涉及公司员工的指控，或 S&P 下调评级且措辞严厉，需预期新一轮下跌。AMD 因对华业务受到连带关注，但结构不同，可继续观察。",
+          "watch": "12 月 9 日英伟达 10-Q；12 月 10 日黄仁勋众议院情报委员会闭门问询；S&P 评级结论；Megaspeed 案后续起诉；出口管制立法。",
+          "sources": [
+            {"title": "Fortune：DOJ charges three tech executives in Nvidia chip smuggling scheme involving Megaspeed", "url": "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/"},
+            {"title": "CNBC：Chinese CEO charged with conspiracy to divert Nvidia tech to China", "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"},
+            {"title": "Axios：DOJ alleges new Megaspeed ties to Nvidia chip smuggling scheme", "url": "https://www.axios.com/2026/12/08/nvidia-megaspeed-doj-jensen-huang-charges"},
+            {"title": "CNBC：Nvidia's credit rating could be next casualty of Jensen Huang scandal", "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"},
+            {"title": "CNBC：Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC", "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["MSFT", "AAPL", "GOOGL", "AMZN", "META", "AVGO", "TSM", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "overview": "ITA +0.78%：AVAV +5.07%（财报前）、RKLB +4.86%、PLTR +3.86%、LDOS +3.25%、KTOS +2.73%、GD +1.18%；LHX −0.81%、BA −0.65%。众议院拨款委员会提出的临时拨款法案包含为国防部网络与 AI 增加 20 亿美元。",
+      "events": [
+        {
+          "title": "AeroVironment FY27 Q2 营收与利润超预期，订单 12 亿美元、在手订单达 20 亿美元，全年指引全面上调，盘后涨约 10%–15%",
+          "tickers": ["AVAV", "KTOS", "LHX"],
+          "importance": 3,
+          "view": "利好",
+          "facts": "AeroVironment 12 月 8 日盘后公布截至 10 月 31 日的 FY27 Q2 业绩：营收 5.495 亿美元，同比 +16%，高于市场预期约 5.11 亿美元；调整后 EPS $0.89（上年同期 $0.44，预期约 $0.42），GAAP 净利润 1,280 万美元（每股 $0.25）。当季订单 12 亿美元，订单出货比 2.2；截至 10 月 31 日已获资金支持的在手订单为 20 亿美元（4 月 30 日为 12 亿美元），接近一年的销售额。公司全面上调 FY27 指引：营收 21.75 亿–22.75 亿美元，调整后 EPS $3.50–$3.82（此前 $3.02–$3.34，市场预期约 $3.25）。自主系统部门营收 3.952 亿美元。股价盘后涨约 10%–15%（各来源时点不同）。另外，L3Harris 获得洛克希德·马丁价值 5.44 亿美元的 Viper Shield 电子战系统合同。",
+          "impact_path": "无人机与巡飞弹需求（美军与盟国补充库存、乌克兰战场经验）持续转化为订单 → 在手订单大幅增加提升了未来 4–6 个季度的收入可见度 → 利润率改善（EPS 翻倍）缓解市场对 BlueHalo 整合与利润率的担忧 → 估值有望从“题材股”转向“业绩兑现股”；对 Kratos 等无人系统同业形成情绪提振。",
+          "magnitude": "指引中值上调约 14%，在手订单翻倍以上，属于实质性超预期。",
+          "priced_in": "财报前股价已因 Air Force 新合同小幅上涨；盘后 10%–15% 的涨幅反映了业绩与指引，但在手订单的长期价值可能尚未完全定价。",
+          "guidance": "AeroVironment 的业绩证明无人系统需求已进入订单兑现阶段：后续应跟踪在手订单的转化率、毛利率能否维持，以及 FY28 指引；盘后大涨后，次日开盘可能出现波动，追高宜分批。对无人系统板块（KTOS 等），可把 AVAV 的订单出货比（2.2）作为行业需求景气度的参照。",
+          "watch": "AeroVironment 业绩电话会细节与 FY28 展望；国防临时拨款与 FY27 拨款进度；无人机相关合同公告；Kratos 下一次财报。",
+          "sources": [
+            {"title": "AeroVironment：AeroVironment Announces Fiscal 2027 Second Quarter Results", "url": "https://investor.avinc.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results"},
+            {"title": "Benzinga：AeroVironment Shares Climb on Record Q2 Revenue and Backlog", "url": "https://www.benzinga.com/markets/earnings/26/12/63979273/avav-q2-27-earnings"},
+            {"title": "CNBC：Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more", "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"},
+            {"title": "Yahoo Finance：L3Harris Secures $544M Lockheed Martin Contract For Viper Shield Electronic Warfare Systems", "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON1hWblhhQ3I2QlU2cG5mZnJtMDdfLUNYa21GTjZjS2l1VENVZ2JKZ296TmdjUWZxY1gwclNsNkIwN2lObXdRbnp3SVRrSFVVRGNkQUpWZzlmeGE2ejBlWUl2Xy0zd2JkTFlsMVJsOGZQdkRYZXRvdEwtdmhHdmxBOGt1dEJrbkI2RWh0T1BoS3B1TU55RmlFUFBaLUxJcGlzQmJqMA?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "HII", "LDOS", "PLTR", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "events": [],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW", "COIN"]
+    },
+    {
+      "key": "autonomy",
+      "events": [],
+      "institutions": [],
+      "quiet": ["TSLA", "GOOGL", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "NVDA：12 月 9 日 10-Q 若无法提交或宣布重述，治理危机升级；S&P 可能下调评级",
+    "利率：联储 12 月 9 日加息后，若点阵图显示 2027 年春季继续加息，成长股与小盘股承压",
+    "出口管制：Megaspeed 案指向中国军方相关企业，国会收紧出口管制的动力增强"
+  ],
+  "opportunities": [
+    "AVAV 及无人系统板块：订单兑现与指引上调验证行业景气度",
+    "MSFT：在 AI 链条回调中相对抗跌，AI 安全立法倡议有助于巩固其政策话语权"
+  ],
+  "calendar": [
+    {"date": "2026-12-09", "event": "美联储利率决议与点阵图；英伟达 10-Q 延期截止日", "tickers": ["TLT", "SPY", "IWM", "UUP", "NVDA"]},
+    {"date": "2026-12-10", "event": "黄仁勋出席众议院情报委员会闭门问询", "tickers": ["NVDA"]},
+    {"date": "2026-12-14", "event": "甲骨文 FY26 Q2 财报（盘后，据单一来源）", "tickers": ["ORCL"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]},
+    {"date": "2026-12-17", "event": "Lutnick 就英伟达对华芯片销售出席参议院银行委员会公开听证", "tickers": ["NVDA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "NVDA、AVAV 已收录；MSFT（+4.0%）原因为 AI 安全立法倡议与目标价上调，仅在概览中说明；SCHW（+3.3%）、TGT（−2.8%）、UBER（−2.3%）未找到公司层面催化剂；JPM 数据泄露传闻（公司称未发现证据）与花旗继续受监管同意令约束属于常规信息，未单列。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "Tigress 上调微软目标价来自 MarketBeat，仅在概览中提及。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "S&P 负面观察发生于 11 月 25 日，作为背景引用；特斯拉 Cybercab 定价为 11 月中旬旧闻，未收录。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": "AeroVironment 盘后涨幅各来源不一，以区间表述。"}
+  ]
+}
