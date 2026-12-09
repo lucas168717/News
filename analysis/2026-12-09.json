@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-09",
+  "window": "2026-12-08 16:00 ET 收盘后 → 2026-12-09 收盘及盘后",
+  "headline": "联储加息 25 个基点至 4.00%–4.25%，点阵图暗示 2027 年再加两次；英伟达按期提交 10-Q、无需重述；博通 AI 收入增 245%、指引超预期",
+  "summary": "联储以 12 比 0 加息 25 个基点至 4.00%–4.25%（年内第二次），点阵图显示 2027 年再加息两次，2027 年底利率中值从 4.1% 上调至约 4.6%；Warsh 称“我们走在正确轨道上”，特朗普指责联储试图“扼杀”经济，其助手此前曾致信联储理事要求降息。标普持平（+0.01%）、纳指 +0.16%、罗素 2000 +0.68%，10 年期收益率反降至约 4.94%，黄金 +1.6%。英伟达在截止日提交 10-Q：重大缺陷未导致财务重述，但此前审计师关于内控的结论不再可靠，并披露 SEC、司法部、商务部及多个州正在调查，NVDA +2.3%；国防授权法案草案加入 AI 芯片出口管制条款。博通盘后公布 FY26 Q4：营收 354 亿美元（+97%），AI 芯片收入 223 亿美元（+245%），Q1 指引 387 亿美元，并宣布 200 亿美元回购，盘后小幅上涨。微软因欧盟将 Azure 认定为“守门人”及 Copilot 变现疑虑跌 3.98%。谷歌量子 AI 论文缓解量子破解担忧，比特币重回 5 万美元，COIN +8.8%。AeroVironment 业绩公布后大涨 33.8%。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY +0.05%、QQQ +0.61%、IWM +0.72%，VIX 回落至 20.7；TLT +0.86%（10 年期约 4.94%）、GLD +2.35%（金价约 $3,859）、UUP −0.10%。11 月成屋销售骤降近 15%。",
+      "events": [
+        {
+          "title": "联储加息 25 个基点至 4.00%–4.25%，点阵图显示 2027 年再加息两次；特朗普指责联储“扼杀”经济",
+          "tickers": ["TLT", "SPY", "IWM", "UUP", "GLD"],
+          "importance": 5,
+          "view": "利空",
+          "facts": "FOMC 12 月 9 日以 12 比 0 决定加息 25 个基点至 4.00%–4.25%，为 2026 年第二次加息、年内最后一次会议。声明称加息将有助于通胀及时回到 2% 目标。点阵图显示多数官员预计 2027 年再加息两到三次，2027 年底利率中值从 9 月的 4.1% 上调至约 4.6%（各来源对点位分布的描述不一）；仅一位官员预计降息，一位官员（可能是主席 Warsh）未提交预测。经济增长与核心通胀预测均上调。Warsh 在记者会上表示“我们走在正确的轨道上”，劳动力市场接近充分就业，并暗示明年点阵图的做法可能改变；他表示未收到特朗普助手的电子邮件（此前 CNBC 报道白宫助手 Natalie Harp 致信联储理事要求降息）。特朗普在决议后指责联储试图“扼杀”美国经济。市场反应：短端收益率上升后回落，10 年期收益率降至约 4.94%，股市尾盘收复跌幅，标普收平；黄金涨约 1.6%。",
+          "impact_path": "政策利率继续上行且 2027 年还有加息空间 → 短端利率维持高位，融资成本（信用卡、浮动利率贷款、杠杆收购）继续上升 → 压制小盘股、房地产（11 月成屋销售骤降近 15%）与高杠杆企业；长端收益率反而下降、收益率曲线趋平，说明市场开始押注“加息导致增长放缓”。政治层面，特朗普与联储的冲突加剧，可能抬升长期通胀预期与期限溢价，利好黄金。",
+          "magnitude": "2027 年两次加息将使政策利率升至 4.50%–4.75%，较目前再高 50 个基点；这是本轮紧缩周期的最强信号之一。",
+          "priced_in": "12 月加息已完全定价；点阵图偏鹰（中值升至 4.6%）略超预期，但股市收复跌幅，说明市场认为“加息末段”临近，且对 Warsh 改变点阵图做法存在不同解读。",
+          "guidance": "政策路径的关键变量是 2027 年 1–3 月的 CPI 与 PCE：若核心通胀未见回落，两次加息将兑现，应继续对小盘股、房地产与高杠杆公司保持谨慎；若通胀回落、就业继续疲软（11 月非农为负），市场可能提前押注加息结束，长久期国债（TLT）和成长股受益。黄金在“加息 + 政治干预”的组合中表现强势，可继续作为对冲工具。",
+          "watch": "12 月 CPI 与 PCE；1 月下旬 FOMC；特朗普对联储人事或独立性的进一步动作；政府停摆风险；收益率曲线形态。",
+          "sources": [
+            {"title": "CNBC：Fed raises rates, signals two more hikes coming in 2027 despite Trump's protests", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"},
+            {"title": "Fox Business：December FOMC: Fed hikes interest rates amid stubborn inflation", "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"},
+            {"title": "WSJ：Fed Signals a Longer Inflation Fight With Another Rate Hike", "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTFZRHNSWEVhZlh1MUxkN3g0bGFBVG5EZHB3eHNYSFRUd1R5N1k1SnpfdDZIaDV0RlAzMno4Wi1qNTh5ZTRiemp2RW80M1dlRUZoNldTNS1VVTNuZHRvb2g1eTA5aWo2Vmk4bmt6RkJqN09DNjBkdW5CZDB4NnQ3c0tYakpOV2RMYk15d2dsX2IxYkhrMGoyTFpLZi14VVZlbEhhU1NjOA?oc=5"},
+            {"title": "CNBC：Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts", "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["QQQ"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK +0.83%、SMH +3.04%：AMD +4.51%、NVDA +2.28%、ORCL +2.23%、AVGO +1.39%、TSM +1.12%；MSFT −3.98%、META −1.43%、AMZN −0.72%、GOOGL −0.71%、AAPL −0.50%。软件股普遍下跌；Canaccord 推荐买入英伟达。",
+      "events": [
+        {
+          "title": "英伟达在截止日提交 10-Q：内控缺陷不需要财务重述，但此前审计师内控结论不再可靠；披露 SEC、司法部、商务部及多个州正在调查；国防授权法案草案加入 AI 芯片出口管制",
+          "tickers": ["NVDA", "AMD"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "英伟达于 12 月 9 日（12b-25 延期截止日）提交截至 10 月 25 日季度的 10-Q。公司表示，此前披露的财务报告内控重大缺陷没有导致财务数据重述，但投资者不能再依赖审计师在年报中关于内控有效性的结论。10-Q 披露，SEC、司法部和商务部正在调查客户关系、出口管制合规以及与 CEO 相关的事项，SEC 和多个州的监管机构也在调查“与 Megaspeed 相关的事项”；MarketWatch 称公司警示股价波动与投资者诉讼风险。同日 CNBC 报道，国会正在推进的年度国防授权法案（NDAA）的众参两院草案加入了 AI 芯片出口管制条款，包括《芯片安全法案》和《远程访问安全法案》的内容，可能禁止顶级芯片厂商向中国销售芯片。NVDA 收涨 2.28% 至 $132.82，AMD +4.51%。",
+          "impact_path": "（1）按期提交且无重述 → 消除了“交易所违规通知”与“财报不可信”的尾部风险，治理危机的最坏情形没有出现；（2）但多机构调查（SEC、司法部、商务部、州监管）意味着罚款、和解与诉讼风险将持续数个季度；（3）NDAA 若写入出口管制条款，英伟达与 AMD 对华销售的法律限制将从行政规则升级为法律，未来放宽的可能性更低（英伟达 Q4 指引已假设中国数据中心收入为零，财务影响主要在远期）。",
+          "magnitude": "无重述去除了最大的不确定性之一；调查结果与潜在罚款难以量化，但参照以往出口管制案件，可能在数亿至数十亿美元区间（分析推断）。",
+          "priced_in": "股价小幅反弹，说明市场对“无重述”已有一定预期；NDAA 条款与多机构调查的长期影响尚未充分定价。",
+          "guidance": "10-Q 按期提交是本轮治理危机的重要节点，股价可能逐步从“事件驱动”回到“基本面驱动”（博通财报显示 AI 需求依然强劲）。但应持续跟踪：12 月 10 日众议院情报委员会闭门问询、S&P 评级结论、NDAA 最终文本，以及调查是否发展为针对公司的执法行动。若上述节点平稳度过，当前估值（较 10 月高点下跌约 45%）为中长期布局提供空间；若出现执法行动或评级下调，可能再次承压。",
+          "watch": "12 月 10 日黄仁勋众议院情报委员会闭门问询；NDAA 投票与出口管制条款最终文本；S&P 评级结论；12 月 17 日 Lutnick 听证；投资者集体诉讼。",
+          "sources": [
+            {"title": "CNBC：Nvidia files delayed 10-Q after Jensen Huang return", "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"},
+            {"title": "SEC：NVIDIA Form 10-Q for the quarter ended October 25, 2026", "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"},
+            {"title": "MarketWatch：Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q", "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdmxwZ1N3VktrcllGOUtFdkt4bVpLNk5LeE5pTm45dExRaTJjNlpTVHlpVnN3em5CQW1WNkh2a2RqYk9CaExnMmFVLWVXa0VSN1JuTTJEdWxYOWVhUkVjV3Vja2t6cE80V3Nmb3pGWnFIUTVjM2w4THpETGxDMTJCa0VEM2JWdEdWWllTNm94aXVRVXBnS2dVb0NhT2N2UDlXaDRRSU5PMTd6N2NsdG9FRnhuSFZHMDZWVHU0aXBBdDNUZHF0?oc=5"},
+            {"title": "CNBC：AI chip export controls added to defense bill with days before possible shutdown", "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"}
+          ]
+        },
+        {
+          "title": "博通 FY26 Q4：营收 354 亿美元（+97%），AI 芯片收入 223 亿美元（+245%），Q1 指引 387 亿美元、AI 收入 260 亿美元，宣布 200 亿美元回购",
+          "tickers": ["AVGO", "TSM", "GOOGL", "META"],
+          "importance": 4,
+          "view": "利好",
+          "facts": "博通 12 月 9 日盘后公布截至 11 月初的 FY26 Q4 业绩：营收 354.4 亿美元，同比 +97%，高于预期 348.8 亿美元；调整后 EPS $3.91，高于 LSEG 预期 $3.81；AI 芯片收入 223 亿美元，同比 +245%，高于 StreetAccount 预期 213 亿美元及公司此前 217 亿美元的指引。公司预计 FY27 Q1 营收约 387 亿美元（同比约 +100%，市场预期约 372 亿美元），AI 半导体收入约 260 亿美元；CNBC 报道公司将 FY27 AI 收入目标从 1,150 亿美元上调至 1,250 亿美元（其他来源仍引用 1,150 亿美元，存在差异）。董事会批准至 2027 年底最高 200 亿美元的股票回购。AVGO 常规交易收涨 1.39% 至 $316.37，盘后上涨约 0.4%–2.9%（各来源时点不同）。",
+          "impact_path": "博通的 AI 收入主要来自谷歌 TPU、Meta 等超大规模云厂商的定制芯片和网络芯片 → 业绩与指引说明云厂商的 AI 资本开支没有因 OpenAI 收入不及预期而放缓 → 缓解了上周“AI 需求见顶”的担忧，对台积电（代工）及网络、存储链条形成支撑；同时显示定制 ASIC 正在快速分走 GPU 份额，对英伟达是长期竞争压力。",
+          "magnitude": "Q1 AI 收入指引 260 亿美元，环比增长约 17%；全年 1,250 亿美元目标若属实，意味着 FY27 AI 收入较 FY26 大幅增长。",
+          "priced_in": "财报前市场预期偏谨慎（有预测称盘后会下跌 6%–10%），实际盘后小幅上涨，显示市场对超预期结果反应克制，AI 链条情绪仍偏谨慎。",
+          "guidance": "博通财报是检验 AI 资本开支的关键数据点，结论偏正面：需求方是现金流充沛的云厂商，而非依赖融资的 OpenAI 和新云。配置上，可区分客户质量：客户为大型云厂商（博通、台积电）的公司风险低于高度依赖 OpenAI 的甲骨文和新云。下一步关注甲骨文财报（RPO 质量）和美光财报（存储价格是否见顶）。",
+          "watch": "博通业绩电话会对 2027 年客户结构与毛利率的说明；甲骨文 FY26 Q2 财报；美光财报；云厂商 2027 年资本开支指引。",
+          "sources": [
+            {"title": "CNBC：Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%", "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"},
+            {"title": "Benzinga：Broadcom Posts Q4 Double Beat, Strong Outlook as AI Revenue Soars", "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"},
+            {"title": "WSJ：Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue", "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5"}
+          ]
+        },
+        {
+          "title": "微软跌近 4%、创 6 月以来最大单日跌幅：欧盟将 Azure 认定为《数字市场法》“守门人”，叠加 Copilot 变现疑虑与 AI 网络安全担忧",
+          "tickers": ["MSFT"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "欧盟委员会依据《数字市场法》（DMA）将微软 Azure 认定为“守门人”，给予微软六个月时间整改，否则可能面临罚款；有基金经理认为这会让客户更容易更换云服务商。Cleveland Research 发布报告，指出 Copilot 和 Microsoft 365 的变现进展有限。此外，在微软总裁 Brad Smith 前一日呼吁 AI 安全立法、提到 AI 驱动的网络攻击激增后，市场对 AI 网络安全风险的担忧上升。MSFT 收跌 3.98% 至 $457.89，基本抹去前一日 3.99% 的涨幅，较 11 月 4 日收盘纪录低约 18%。Davidson 的 Gil Luria 认为，企业可能因此购买更多微软安全产品。",
+          "impact_path": "（1）DMA：Azure 需在互操作性、数据可携带和捆绑销售方面作出调整，降低客户迁移成本，长期可能压低欧洲云业务的定价能力与份额；（2）Copilot：AI 应用层变现慢于预期，削弱“AI 投资回报”逻辑，在 AI 资本开支持续高企的背景下压低估值；（3）网络安全：既是风险（声誉与责任），也是潜在机会（安全产品需求）。",
+          "magnitude": "DMA 合规的财务影响在 2027 年下半年后逐步显现，短期主要是估值压力。",
+          "priced_in": "股价较 11 月高点已下跌约 18%，市场对 Copilot 变现的怀疑已部分反映；DMA 认定的长期影响尚未充分定价。",
+          "guidance": "微软的核心观察点是 1 月下旬财报中的 Azure 增速与 Copilot 付费席位数：若 Azure 增速维持且 Copilot 出现明确的收入拐点，当前回调可视为布局机会；若 Azure 放缓叠加 DMA 整改，估值可能进一步向软件同行靠拢。",
+          "watch": "微软 FY26 Q2 财报（1 月下旬）；DMA 整改方案；Copilot 定价与采用数据；欧洲云市场份额变化。",
+          "sources": [
+            {"title": "MarketWatch：Microsoft's stock just had its worst day since June. Here's why.", "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories"},
+            {"title": "Stock Analysis：Microsoft sinks 4% on cybersecurity fears and new EU cloud rules", "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/"},
+            {"title": "GuruFocus：Why Is Microsoft (MSFT) Stock Down Today? Analyst Warnings, Software Selloff", "url": "https://www.gurufocus.com/news/9248447/why-is-microsoft-msft-stock-down-today-analyst-warnings-software-selloff"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["AAPL", "AMZN", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "overview": "ITA +2.07%：AVAV +33.84%、KTOS +7.52%、PLTR +2.16%、RKLB +1.61%、RTX +1.00%；BA −0.93%。五角大楼审计长称需要 450 亿美元新增导弹资金；美方称洛克希德尚未完成 F-35 关键软件升级。",
+      "events": [
+        {
+          "title": "AeroVironment 业绩公布后大涨 33.8% 至 $140.05，带动 Kratos 涨 7.5%；五角大楼称需要 450 亿美元新增导弹资金",
+          "tickers": ["AVAV", "KTOS", "LMT", "RTX"],
+          "importance": 3,
+          "view": "利好",
+          "facts": "AeroVironment 12 月 8 日盘后公布 FY27 Q2 业绩（营收 5.495 亿美元、订单 12 亿美元、在手订单 20 亿美元，全年指引上调，详见前一日报告），12 月 9 日常规交易收涨 33.84% 至 $140.05，涨幅远超盘后的 10%–15%；无人系统同业 Kratos 收涨 7.52%。同日，五角大楼审计长表示需要 450 亿美元新增导弹资金；Bloomberg 报道五角大楼警告，若 1.5 万亿美元的预算请求被拒，将带来经济影响。另据 Bloomberg，美方称洛克希德·马丁尚未完成 F-35 的关键软件升级；LMT 收跌 0.19%。",
+          "impact_path": "AeroVironment 的业绩证明无人系统与巡飞弹已进入订单和利润兑现阶段 → 资金涌入整个无人系统板块；五角大楼明确的导弹资金缺口（450 亿美元）为洛克希德（PAC-3、JASSM）、RTX（爱国者、标准导弹）提供了中期订单支撑，但前提是国会批准相关拨款。",
+          "magnitude": "AVAV 单日上涨约三分之一；导弹资金若获批，将是多年期的订单增量。",
+          "priced_in": "AVAV 估值在单日大涨后已显著抬升，继续上涨需要后续订单持续兑现；导弹资金需求尚未转化为合同。",
+          "guidance": "AVAV 单日涨幅较大，短期追高风险上升，可等待回调或更多订单公告后再评估；Kratos 等同业的上涨部分是情绪传导，需看各自的订单与利润率。洛克希德和 RTX 的导弹业务是更确定的中期受益者，关注 FY27 拨款与临时拨款中导弹资金的落实情况；F-35 软件延误仍是洛克希德的利润率风险。",
+          "watch": "FY27 国防拨款与临时拨款进度；导弹多年期采购合同；AeroVironment 后续订单；F-35 TR-3/Block 4 升级进展。",
+          "sources": [
+            {"title": "Breaking Defense：The Pentagon needs $45B in new missile money, comptroller says", "url": "https://breakingdefense.com/2026/12/the-pentagon-needs-45b-in-new-missile-money-comptroller-says/"},
+            {"title": "AeroVironment：AeroVironment Announces Fiscal 2027 Second Quarter Results", "url": "https://investor.avinc.com/news-releases/news-release-details/aerovironment-announces-fiscal-2027-second-quarter-results"},
+            {"title": "Benzinga：AeroVironment Shares Climb on Record Q2 Revenue and Backlog", "url": "https://www.benzinga.com/markets/earnings/26/12/63979273/avav-q2-27-earnings"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "overview": "XLF −0.30%：COIN +8.84%、GS +1.24%、V +0.51%、BLK +0.39%、JPM +0.37%；BRK-B −1.02%、SCHW −0.81%、C −0.71%。摩根大通 CFO 预计 2027 年支出最高达 1,170 亿美元；富国银行 CEO 称美国消费者依然强劲。",
+      "events": [
+        {
+          "title": "谷歌量子 AI 论文称破解比特币私钥需要 13 台尚不存在的量子计算机，量子担忧缓解，比特币重回 5 万美元，COIN 涨 8.8%",
+          "tickers": ["COIN"],
+          "importance": 3,
+          "view": "利好",
+          "facts": "谷歌量子 AI 与瑞典皇家理工学院（KTH）的研究人员发表论文，估计需要 13 台互联的量子计算机才能在约 21 秒内推算出比特币私钥（若采用经典网络连接则需要 37 台），而这些高速量子计算机目前尚未建成。比特币因此上涨约 6.5%，重回 5 万美元上方（周六一度跌破 4.1 万美元，为 2024 年 1 月以来最低）；Strategy、Strive 分别上涨约 9% 和 11%，COIN 收涨 8.84% 至 $107.39。Grayscale Research 估计约三分之一的比特币流通量可能暴露于量子攻击风险；比特币开发者已分享一种新的抗量子地址格式设计，正式提案预计在 2027 年 1 月底前提出。同日，Coinbase 推出以股票作为奖励的信用卡。",
+          "impact_path": "权威研究给出量子攻击的现实门槛（硬件尚不存在）→ 市场对“近期被破解”的担忧下降 → 风险溢价回落、比特币与加密股反弹；与 12 月 7 日机构联盟支持后量子升级的消息共同构成企稳信号。",
+          "magnitude": "COIN 两日累计反弹约 18%，已收复 12 月 3 日以来的大部分跌幅。",
+          "priced_in": "短期反弹已反映大部分情绪修复；长期仍取决于后量子迁移的进度。",
+          "guidance": "此前提出的两个企稳信号（可信的后量子迁移路线、权威机构的独立评估）都已出现，COIN 的恐慌性下跌阶段可能已经过去。后续走势将回到比特币价格、交易量与监管等常规驱动因素；需注意加息环境对风险资产的压制，以及 1 月底后量子提案能否获得社区共识。",
+          "watch": "1 月底后量子签名提案；比特币 ETF 资金流；Coinbase 12 月交易量；加密监管立法进展。",
+          "sources": [
+            {"title": "CNBC：Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000", "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UYUZCUmI2QXJmOS1DZnpyekNSNzA2ZG9penYwZ05nTmtROHJBbmZDcjZ4V0R0X25rdmEyOVZhM1BoblVMT3U4ZDJSQnVsQTNMMEJrVHFsTDYyYUZxeGFIcVBad0hscEHSAWxBVV95cUxQa2YzX2lOODhpMGR1YjhkaThUWkNvMERndkRFZThucEMtSkoyMVVkNHRiVGl4ajZYU3hBMnV1cmxxR0cyZTVhbXVnSl9wN1g2NmhQSWZTcW9RYlJkcnRKNVFYYlh4SXBpUGdZZmU?oc=5"},
+            {"title": "Stock Analysis：Bitcoin tops $50,000 and crypto stocks jump as Google quantum paper eases fears", "url": "https://stockanalysis.com/news/bitcoin-tops-50000-google-quantum-paper/"},
+            {"title": "Crypto Briefing：Crypto stocks rally as Google report eases quantum computing fears", "url": "https://cryptobriefing.com/crypto-stocks-rally-as-google-report-eases-quantum-computing-fears/"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW"]
+    },
+    {
+      "key": "autonomy",
+      "events": [],
+      "institutions": [],
+      "quiet": ["TSLA", "GOOGL", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "利率：点阵图显示 2027 年再加息两次，小盘股、房地产与高杠杆企业承压；11 月成屋销售骤降近 15%",
+    "政治：特朗普与联储冲突加剧，可能抬升期限溢价",
+    "NVDA：多机构调查持续，NDAA 可能把对华芯片禁令写入法律",
+    "MSFT：欧盟 DMA 认定 Azure 为守门人，Copilot 变现进展慢",
+    "政府停摆：临时拨款到期在即"
+  ],
+  "opportunities": [
+    "AVGO、TSM：博通业绩证明云厂商 AI 资本开支依然强劲",
+    "NVDA：按期提交 10-Q、无重述，最坏情形未出现，估值较高点已下跌约 45%",
+    "GLD：加息叠加政治干预，黄金表现强势",
+    "无人系统（AVAV、KTOS）：订单兑现验证行业景气度，但短期涨幅较大"
+  ],
+  "calendar": [
+    {"date": "2026-12-10", "event": "黄仁勋出席众议院情报委员会闭门问询", "tickers": ["NVDA"]},
+    {"date": "2026-12-14", "event": "甲骨文 FY26 Q2 财报（盘后，据单一来源）", "tickers": ["ORCL"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]},
+    {"date": "2026-12-17", "event": "Lutnick 就英伟达对华芯片销售出席参议院银行委员会公开听证", "tickers": ["NVDA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "NVDA、AVGO、MSFT、AVAV、COIN 已收录；TSLA（−4.3%）未找到当日明确原因（12 月 8 日有电池生产负责人离职的报道，合并谈判破裂后券商下调评级），未单列；Rivian 推出供 Uber 使用的 D2 Robotaxi（2028 年）不在覆盖清单，UBER −1.3%，未单列。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "当日未收录覆盖个股的评级变动。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "AeroVironment 业绩发布于 12 月 8 日盘后（前一日已收录），本期收录的是 12 月 9 日常规交易的反应。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": false, "note": "点阵图点位分布各来源描述不一（9/8、10/8 等），只引用中值；博通 FY27 AI 收入目标存在 1,150 亿与 1,250 亿美元两种说法；出口管制罚款区间为分析推断。"}
+  ]
+}
