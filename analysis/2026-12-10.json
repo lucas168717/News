@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-10",
+  "window": "2026-12-09 16:00 ET 收盘后 → 2026-12-10 收盘及盘后",
+  "headline": "道指暴跌 1,587 点（−3.1%）：CPI 同比 3.7% 叠加加息后续担忧，Nscale 暂停为 Anthropic 建设数据中心再引 AI 融资恐慌，英伟达逼近年内新低",
+  "summary": "美股遭遇 11 月 5 日以来最差一天：道指 −3.13% 至 49,148.59，标普 −2.91%，纳指 −3.03%，罗素 2000 −2.99%，标普成分股 94% 下跌，VIX 升至 26.2。11 月 CPI 环比 −0.1%、同比 3.7%，核心 CPI 环比 +0.2%、同比 2.9%（较 9 月的 2.6% 上升），市场继续押注 1 月加息；美元指数升至 20 个月高点（+1.0%），黄金跌 2.5%，比特币跌 6.7%。AI 链条再受打击：英伟达支持的 Nscale 因融资困难暂停为 Anthropic 建设的西弗吉尼亚数据中心（首期合同 446 亿美元），NVDA −5.46% 逼近 2026 年新低，AMD −6.94%，TSM −5.03%。黄仁勋出席众议院情报委员会闭门问询后遭两党议员批评；含芯片出口管制条款的国防授权法案程序性投票在众议院失败。银行股全线下跌（XLF −2.72%），大型银行股逼近熊市，尽管监管机构当日最终确定了降低大银行资本要求的 Basel III 规则。Costco 盘后公布 Q1 业绩：可比销售 +11.0%（剔除油价与汇率 +7.7%），股价盘后小幅下跌。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY −2.93%、QQQ −3.23%、IWM −3.05%，VIX +26.5% 至 26.23；TLT +0.59%（10 年期约 4.93%）、UUP +1.17%（美元指数 105.7，20 个月高点）、GLD −4.13%（金价 −2.5%）；WTI −0.8%。11 月联邦预算赤字同比扩大 28%，主要因利息支出增加。",
+      "events": [
+        {
+          "title": "11 月 CPI 同比 3.7%、核心 CPI 同比升至 2.9%，市场押注 1 月继续加息；美元升至 20 个月高点，美股全面重挫",
+          "tickers": [
+            "SPY",
+            "QQQ",
+            "IWM",
+            "TLT",
+            "UUP",
+            "GLD"
+          ],
+          "importance": 4,
+          "view": "利空",
+          "facts": "BLS：11 月 CPI 环比 −0.1%（汽油环比 −8.6%），同比 3.7%（与预期 3.7%–3.8% 大致相符）；核心 CPI 环比 +0.2%（此前连续三个月在 0.3% 或以上），同比 2.9%，高于 9 月的 2.6%，符合预期。（因 2025 年政府停摆，10 月未公布同比数据。）前亚特兰大联储主席 Bostic 表示“这个经济体存在通胀问题”。数据公布后，市场继续押注 1 月加息，美元指数升至 20 个月高点；10 年期收益率基本持平于约 4.93%，2 年期走高。股市全面下跌：道指 −1,586.58 点（−3.13%），标普 −2.91%，纳指 −3.03%，为 11 月 5 日以来最差的一天，标普成分股中 94% 下跌。黄金跌 2.5%、比特币跌 6.7%。JPMorgan 的 Dubravko Lakos 称联储政策失误的风险正在上升；MarketWatch 指出 AI 债务与高风险信贷出现裂痕。",
+          "impact_path": "通胀同比仍接近 4%、核心通胀回升 → 联储点阵图中的 2027 年两次加息被市场视为可信，甚至可能更多 → 美元走强、实际利率上升 → 压制所有风险资产（股票、黄金、比特币）；与此同时就业转弱（11 月非农为负）、AI 融资出现裂痕，市场开始担心“加息过度”导致经济硬着陆，收益率曲线趋平。",
+          "magnitude": "单日蒸发约 1.6 万亿美元市值（估算）；如果 1 月 CPI 继续显示核心通胀上行，1 月加息概率将进一步上升。",
+          "priced_in": "市场已开始为 1 月加息定价；当前的抛售同时反映了通胀、加息和 AI 融资三重担忧，尚难区分各自权重。",
+          "guidance": "在“通胀顽固 + 加息未止 + 就业转弱”的组合下，宜降低整体股票风险敞口、提高现金与短久期债券比例；长久期国债（TLT）的反弹取决于市场何时开始交易“加息导致衰退”。美元走强对跨国公司利润与黄金构成压力。关注 12 月 PCE 和 1 月 CPI：若核心通胀环比回落至 0.2% 或以下并持续，市场有望逐步摆脱“继续加息”的担忧。",
+          "watch": "12 月下旬 PCE；1 月 CPI；1 月下旬 FOMC；政府停摆（周五午夜到期）；信用利差与高收益债市场。",
+          "sources": [
+            {
+              "title": "CNBC：CPI inflation report November 2026",
+              "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+            },
+            {
+              "title": "Morningstar：November CPI Report Shows Inflation at a 3.7% Annual Rate",
+              "url": "https://www.morningstar.com/economy/november-cpi-report-shows-inflation-37-annual-rate"
+            },
+            {
+              "title": "CNBC：Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
+              "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+            },
+            {
+              "title": "Bloomberg：Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTFtbTFQSlZBQUlSTmhPbU9kQTNOUUNveEttOFVoY0thYXFLZGlZdjNLNjM3YzBMbW9Sc2VlSnNKS1FTa2k2bGc0cTVaZHVTS180OURzSFY4dkdsS1hLUHBweDk3QUZFSVdCM0tEbVlidW1ib0ptak1STy1VUVJFdTNGSDZtSmgweTA1a2hHano0WE1YSVk3d3RxVFJ3ZXZBRThIRHNkYlZLTkRTc2FNM1pB?oc=5"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": []
+    },
+    {
+      "key": "tech",
+      "overview": "XLK −4.15%、SMH −5.11%：AMD −6.94%、NVDA −5.46%、TSM −5.03%、GOOGL −3.74%、MSFT −3.56%、AAPL −3.08%、AMZN −2.97%、ORCL −2.61%、META −0.28%；AVGO +1.99%（财报后上涨，但美银以 2028 年 AI 支出担忧下调目标价）。台积电 11 月销售额大增。",
+      "events": [
+        {
+          "title": "英伟达支持的 Nscale 因融资困难暂停为 Anthropic 建设的数据中心（首期合同 446 亿美元），AI 基础设施融资担忧再起；英伟达逼近 2026 年新低",
+          "tickers": [
+            "NVDA",
+            "AMD",
+            "TSM",
+            "ORCL",
+            "MSFT"
+          ],
+          "importance": 4,
+          "view": "利空",
+          "facts": "据 Bloomberg，AI 基础设施提供商 Nscale 正在暂停西弗吉尼亚 Monarch Compute Campus 的建设，该园区用于为 Anthropic 提供算力；Nscale 在 S-1 中披露与 Anthropic 的首期协议为 446 亿美元（六年）。Bloomberg 称这反映 Nscale 现金紧张加剧：公司在落实与英伟达的关键信贷支持方面遇到延误，并推迟了 IPO。Nscale 称工程将以“有序减速”方式进行，预计 2027 年一季度完成融资后恢复。S-1 显示，若 Nscale 未能在约定期限内交付某一批次，Anthropic 可无责终止该批次。消息拖累新云股票（Nebius 跌近 10%）。NVDA 收跌 5.46% 至 $125.57，逼近 2026 年新低；AMD −6.94%，TSM −5.03%。CNBC 称英伟达领跌“七巨头”，市场对 AI 基础设施融资的担忧加剧。相比之下，博通（客户为大型云厂商）收涨 1.99%，但美银以 2028 年 AI 支出担忧为由下调其目标价。",
+          "impact_path": "AI 数据中心建设高度依赖融资（新云、债务、供应商信贷支持）→ 在利率上行与 OpenAI 收入不及预期之后，融资窗口收窄 → 项目延期或取消 → 英伟达、AMD 的 GPU 订单与交付节奏面临不确定性（英伟达同时是 Nscale 的支持方和信贷支持提供方，存在直接敞口）；台积电作为上游代工跟随下跌。对比之下，客户为现金流充沛的大型云厂商的博通相对抗跌，凸显“需求方质量”成为 AI 股分化的关键。",
+          "magnitude": "单个项目对英伟达收入影响有限，但如果更多新云因融资困难推迟项目，2027 年的 GPU 需求预测可能被下调；新云约占英伟达数据中心收入的一成以上（据市场估算）。",
+          "priced_in": "英伟达已逼近年内新低，市场对治理与需求的双重担忧已大量反映；但“AI 融资链条收缩”仍在演进中，尚未见底。",
+          "guidance": "区分 AI 需求方：大型云厂商（谷歌、Meta、微软、亚马逊）资本开支由自有现金流支撑，相对稳健；OpenAI、Anthropic 及新云依赖外部融资，在加息环境中风险最高。配置上可相对偏好客户为大型云厂商的博通与台积电，回避对新云和 OpenAI 敞口大的公司（甲骨文、CoreWeave 等）；英伟达需同时观察治理事件与融资链条两条线索。下周甲骨文财报中的 RPO 质量与资本开支融资是关键验证。",
+          "watch": "甲骨文 FY26 Q2 财报；美光财报；Nscale 融资进展；其他新云的融资与项目进度；云厂商 2027 年资本开支指引。",
+          "sources": [
+            {
+              "title": "Quartz：Nscale is pausing work on its $45 billion Anthropic data center",
+              "url": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+            },
+            {
+              "title": "MarketWatch：A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+              "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+            },
+            {
+              "title": "CNBC：Nvidia leads Mag 7 selloff as concerns mount over AI infrastructure financing",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeV85YVNOVWplcVo1VzlsZERMaGxYM0sxelFIelFKc2Q3YkxpTlJNLUQtbFM0bDFoZjlvUVFiYm1OdGkxdHUwS1RvRndHNnJzWEhHVG1yX2FzVUNvbXZfd0p3UW5KZWVEN1RNNHctbkxHeVlEMnctU293aDBjUXVuZzR4ZGZyX2dyMHlVUDZBQnhGNVAxNmtxX0V0NWdoQUhuUWx4UlY5WVVRVS1sLV9heW9fZFdxMFAwbjRLQw?oc=5"
+            },
+            {
+              "title": "Yahoo Finance：Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV2UzZzdJNXZOdEx6U0sxMUFSa1J1dTlyWVFaYVBTNmhRVnAycl9Bb1hsejZDZHhmcG5mcEYxN3QtbnktZ2tETW5sMkZpRE5BU1JCNjloVUZGbzMwdWlkUEpZR09FODd3RDN5eWhRMnV2NXN2VFRVSi03M2JjTGpfcldzamVha2RSQ1d3bkJiLWtVUVg3bTYxLUtuLUFiYS1GbG5OTU9QcDJJdS1Pd1dyQ29HVDdROFBuek8yYmJkM1IwYzZOdWJxUkdfVFYtbEczUjRJcUJpUXM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "黄仁勋众议院情报委员会闭门问询后遭两党批评（“重大反间谍失败”）；含芯片出口管制条款的国防授权法案程序性投票在众议院失败",
+          "tickers": [
+            "NVDA",
+            "AMD"
+          ],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "黄仁勋 12 月 10 日出席众议院情报委员会的机密闭门问询，按其准备的开场陈述，他向议员说明了公司为防止芯片被转运至中国而采取的措施（MarketWatch 称其提出了阻止走私的新计划）。会后多名议员表示对他的回答不满：委员会首席民主党人 Jim Himes 称此事是“重大的反间谍失败”，主席 Rick Crawford 虽称问询成功但也表达了不满。同日，含有《芯片安全法案》等三项芯片出口管制法案内容的 FY2027 国防授权法案在众议院程序性投票（规则投票）中以 197 比 224 失败，14 名共和党人投反对票；CNBC 称这降低了今年通过带出口管制条款的 NDAA 的希望，但参议院仍可推进自己的版本。",
+          "impact_path": "（1）问询：议员持续施压意味着英伟达在华盛顿的政治风险短期不会消退，可能推动更严格的立法或执法；（2）NDAA 受挫：出口管制写入法律的进程被推迟，短期对英伟达、AMD 偏正面，但立法动力仍在，可能在 2027 年以单独法案或参议院版本推进。",
+          "magnitude": "对英伟达的直接财务影响有限（Q4 指引已假设中国数据中心收入为零）；风险主要体现在政策不确定性与估值折价。",
+          "priced_in": "NDAA 受挫的正面影响被当日的宏观与 AI 融资抛售所掩盖；国会批评属于已知风险。",
+          "guidance": "立法层面的风险被推迟而非消除，应关注参议院 NDAA 进展以及 12 月 17 日 Lutnick 听证；若出口管制在 2027 年以更严格的形式回归，将进一步压缩英伟达和 AMD 的长期中国市场空间。",
+          "watch": "参议院 NDAA；12 月 17 日 Lutnick 公开听证；S&P 评级结论；国会是否公布问询记录。",
+          "sources": [
+            {
+              "title": "CNBC：Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+              "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+            },
+            {
+              "title": "MarketWatch：Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+              "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
+            },
+            {
+              "title": "CNBC：Defense act containing chip export controls fails to advance in House vote",
+              "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "AAPL",
+        "GOOGL",
+        "AMZN",
+        "META",
+        "AVGO"
+      ]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": [
+        "LMT",
+        "RTX",
+        "NOC",
+        "GD",
+        "BA",
+        "LHX",
+        "HII",
+        "LDOS",
+        "PLTR",
+        "AVAV",
+        "KTOS",
+        "RKLB"
+      ]
+    },
+    {
+      "key": "consumer",
+      "overview": "XLY −2.01%、XLP −1.62%：TGT −3.95%、SBUX −3.60%、TJX −3.34%、NKE −3.29%、PG −1.59%、HD −1.56%、COST −1.38%、WMT −1.27%；MCD +0.36%。CNBC/NRF 零售监测显示零售销售增速降至 18 个月低点，但节日消费仍在进行。",
+      "events": [
+        {
+          "title": "Costco FY27 Q1：净销售额 743.6 亿美元（+12.7%），可比销售 +11.0%（剔除油价与汇率 +7.7%），EPS $5.66；会员费略低于预期，盘后小幅下跌",
+          "tickers": [
+            "COST",
+            "WMT"
+          ],
+          "importance": 2,
+          "view": "中性",
+          "facts": "Costco 12 月 10 日盘后公布截至 11 月 22 日的 FY27 Q1（12 周）业绩：净销售额 743.6 亿美元，同比 +12.7%（总收入 757.7 亿美元）；整体可比销售 +11.0%（美国 +12.2%、加拿大 +5.9%、其他国际 +9.9%），剔除汽油价格与汇率影响后为 +7.7%（美国 +8.3%），客流 +4.5%；净利润 25.14 亿美元，每股 $5.66，Yahoo 称盈利超预期，部分受益于汽油销售。会员费收入 14.12 亿美元（上年同期 13.29 亿美元），略低于 GuruFocus 引用的约 14.2 亿美元预期。COST 常规交易收跌 1.38%，盘后小幅下跌。",
+          "impact_path": "客流与剔除油价后的可比销售保持稳健 → 说明中高收入会员的消费依然健康，Costco 在高利率环境中仍获得份额；会员费略低于预期，市场对其高估值（市盈率约 50 倍）的容错空间较小，导致股价反应平淡。",
+          "magnitude": "业绩基本面稳健，但不足以推动高估值进一步扩张。",
+          "priced_in": "月度销售数据已提前公布，主要看点为会员费与利润率，市场反应平淡。",
+          "guidance": "Costco 仍是消费板块中基本面最稳健的公司之一，但当前估值已充分反映其确定性，在大盘下跌时也难以独善其身；更适合在估值回调时分批配置，而非追高。可将其客流增速作为观察中高收入消费者健康度的指标。",
+          "watch": "12 月月度销售数据（1 月初）；会员续费率；节日季零售数据；关税与汽油价格变化。",
+          "sources": [
+            {
+              "title": "Costco：Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-corporation-reports-first-211500332.html"
+            },
+            {
+              "title": "GuruFocus：Costco (COST) Q1 Sales Rise 12.6% to $75.8B as Comparable Sales Beat Estimates",
+              "url": "https://www.gurufocus.com/news/9251139/costco-cost-q1-sales-rise-126-to-758b-as-comparable-sales-beat-estimates"
+            },
+            {
+              "title": "Yahoo Finance：Costco earnings beat expectations, boosted by gas sales",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTEowMHNYa1BuUXZWdi1zRVFBYXZnOWV6TU9WR0tFaXBhUlB2WlZWaGotZEViRi1WbWYySi1TRUc2aXN3elIwMUNsaU9NNXYwMlpuelpXQVFva19xZ05SMTJHd0U4TjdkQzBINnJZYzJKbjZpMDNHWGF1M01FRDJncEJkeGFDS1FoNTBrX2gyelB6WFNaa05tV3c5cjVSaVhZQ3QtRS1jREwySG1xaVZaSA?oc=5"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "HD",
+        "MCD",
+        "KO",
+        "PG",
+        "NKE",
+        "SBUX",
+        "TGT",
+        "TJX"
+      ]
+    },
+    {
+      "key": "financials",
+      "overview": "XLF −2.72%：COIN −6.33%、BLK −4.25%、MS −3.60%、WFC −3.23%、C −3.16%、GS −3.13%、JPM −3.04%、BAC −2.41%、V −2.09%、MA −1.97%、BRK-B −1.39%、SCHW −1.02%。Bloomberg 称大型银行股在 CPI 与加息后正逼近熊市。",
+      "events": [
+        {
+          "title": "监管机构以 4 比 3 最终确定 Basel III 资本规则，大型银行资本要求降低约 4.1%（全系统约 820 亿美元）；但银行股因加息与经济担忧全线下跌、逼近熊市",
+          "tickers": [
+            "JPM",
+            "BAC",
+            "GS",
+            "MS",
+            "WFC",
+            "C"
+          ],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "美联储理事会 12 月 10 日以 4 比 3 批准最终版 Basel III 资本规则与 G-SIB 附加资本修订，三名民主党任命的理事反对，Michael Barr 称这是对最大银行资本要求“不必要且不明智的削减”。多数报道称最大银行的资本要求降低约 4.1%（主要来自 G-SIB 附加资本下调 3.9%），较小银行降低约 7.9%；有估算称全系统资本要求合计减少约 820 亿美元。监管副主席 Bowman 表示规则“现代化”了监管框架。生效时间各来源说法不一。银行股当日仍全线下跌：JPM −3.04%、GS −3.13%、C −3.16%、WFC −3.23%、MS −3.60%、BAC −2.41%；Bloomberg 报道大型银行股在 CPI 与加息后正逼近熊市（较高点下跌 20%）。",
+          "impact_path": "（1）资本释放：资本要求下降 → 释放可用于回购、分红与放贷的资本，提升 ROE，中长期利好大型银行估值；（2）宏观逆风：利率继续上行、收益率曲线趋平、就业转弱 → 市场担心信贷质量恶化（信用卡、商业地产、杠杆贷款）及净息差压力，短期盖过了监管利好。",
+          "magnitude": "约 820 亿美元的资本释放相当于大型银行数个季度的回购规模（分析推断），但实际释放节奏取决于生效时间与压力测试结果。",
+          "priced_in": "规则方向此前已有预期；当日宏观抛售主导，监管利好未被定价。",
+          "guidance": "监管放松为大型银行提供了中长期的资本回报支撑，若宏观担忧缓解，银行股有望在估值修复中领先；但在“加息 + 就业转弱”的阶段，应优先关注信贷质量指标（信用卡逾期、拨备）。可等待 1 月中旬四季度财报中的拨备与 2027 年净利息收入指引，再判断是否逢低布局；投行业务占比高的高盛、摩根士丹利对市场波动更敏感。",
+          "watch": "1 月中旬银行四季度财报（拨备、净利息收入指引、回购计划）；规则生效时间；2027 年压力测试情景；信用利差。",
+          "sources": [
+            {
+              "title": "Banking Dive：Fed finalizes Basel, G-SIB surcharge rules",
+              "url": "https://www.bankingdive.com/news/fed-basel-gsib-surcharge-capital-requirements-bowman-barr-cook-jefferson-bank/876984/"
+            },
+            {
+              "title": "Barron's：Federal Regulators Finalize Basel Bank Capital Rules, Easing Requirements for Big U.S. Banks",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZHhRUU1nUlM1VEowbmFadU1zalUwZTlHZWRRc0dVZ2NqMzFKZW5hcXBuOF9Eb05lMmFjYWNQbHhqa0dsbUtaWThGdGlqT2VpcFF0a1FYZlVNYnVUYjdVeHBNdEVMLWpCZ3NnUTZlN1BvbFdWRkROSWUtdlpiQnVocVdxTmZLb2Ewd0dLRnFWbFRHTVBOQkQxUExrWDE0Z095cnRwc1ZfTU4zNk1WNW1fT1NCWk93TjNQelE5bQ?oc=5"
+            },
+            {
+              "title": "Bloomberg：Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "BRK-B",
+        "BLK",
+        "V",
+        "MA",
+        "SCHW",
+        "COIN"
+      ]
+    },
+    {
+      "key": "autonomy",
+      "events": [],
+      "institutions": [],
+      "quiet": [
+        "TSLA",
+        "GOOGL",
+        "NVDA",
+        "UBER",
+        "MBLY",
+        "AUR",
+        "PONY",
+        "WRD",
+        "TER",
+        "SYM"
+      ]
+    }
+  ],
+  "risks": [
+    "通胀与加息：核心 CPI 同比回升至 2.9%，市场押注 1 月继续加息，美元走强",
+    "AI 融资：Nscale 暂停项目，新云与依赖外部融资的 AI 项目面临延期或取消",
+    "NVDA：逼近年内新低，国会持续施压；出口管制立法延后但未消除",
+    "银行：大型银行股逼近熊市，信贷质量担忧上升",
+    "政府停摆：临时拨款周五午夜到期"
+  ],
+  "opportunities": [
+    "AVGO、TSM：客户为现金流充沛的大型云厂商，在 AI 融资担忧中相对抗跌",
+    "大型银行：Basel III 资本要求下调，若宏观担忧缓解，资本回报有提升空间",
+    "TLT：若市场开始交易“加息过度”，长端国债可能受益"
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-11",
+      "event": "政府临时拨款到期（午夜）",
+      "tickers": [
+        "SPY",
+        "TLT"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "event": "甲骨文 FY26 Q2 财报（盘后，据单一来源）",
+      "tickers": [
+        "ORCL"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "event": "欧盟就特斯拉 FSD（监督版）召开投票会议",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Lutnick 就英伟达对华芯片销售出席参议院银行委员会公开听证",
+      "tickers": [
+        "NVDA"
+      ]
+    }
+  ],
+  "self_check": [
+    {
+      "item": "是否逐一核查覆盖清单中每只股票？",
+      "ok": true,
+      "note": "60 只股票均已对照当日涨跌和新闻线索核查。"
+    },
+    {
+      "item": "是否覆盖当日市值较大或波动显著的公司？",
+      "ok": true,
+      "note": "NVDA、AMD、TSM、COST 与大型银行已收录；SYM（−10.2%）、TER（−7.5%，同日起诉 Dobot 专利侵权）、AUR（−7.0%）、COIN（−6.3%）、PLTR（−4.0%）未找到公司层面催化剂，判断为随大盘与 AI 板块下跌。"
+    },
+    {
+      "item": "机构观点是否引用权威来源？",
+      "ok": true,
+      "note": "美银下调博通目标价仅在概览提及，未找到具体数值。"
+    },
+    {
+      "item": "是否严格限定在报告时间窗口内？",
+      "ok": true,
+      "note": "Nscale 消息由 Bloomberg 于 12 月 9 日晚间（窗口内）首发。"
+    },
+    {
+      "item": "是否把事实与分析判断清楚分开？",
+      "ok": false,
+      "note": "单日市值蒸发规模、新云占英伟达收入比例、Basel 资本释放相当于回购规模均为估算；Basel 规则生效日期各来源不一；黄仁勋问询内容未公开，只引用议员的会后表态。"
+    }
+  ]
+}
