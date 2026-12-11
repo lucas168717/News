@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-11",
+  "window": "2026-12-10 16:00 ET 收盘后 → 2026-12-11 收盘及盘后",
+  "headline": "暴跌后分化反弹：伊朗战争降温预期令油价跌 6%，芯片股反弹，英伟达海外改为租赁模式，Uber 一周三遭下调",
+  "summary": "美股在周四暴跌后分化：纳指 +1.09%、标普 +0.28%，道指 −0.31%（埃克森、雪佛龙跌超 5% 拖累），罗素 2000 −0.26%，VIX 回落至 23.3；标普全周仍跌约 3.2%。主线是能源：以色列议会信任投票由 Eisenkot 取代内塔尼亚胡，美国众议院以 213 比 208 通过要求结束对伊朗军事行动的（不具约束力的）决议，WTI 跌 6.06% 至 $76.95，10 年期美债收益率降至约 4.88%。芯片股反弹（SMH +3.27%），博通 +8.72%、Meta +5.85% 领涨；英伟达宣布对海外云厂商改为只租不卖，以加强对芯片去向的控制，市场开始评估对收入确认的影响。自动驾驶方面，富国银行以 Waymo 和特斯拉 Robotaxi 冲击为由下调 Uber 评级，这是本周第三家下调的机构。国会参议院以 85 比 14 推进临时拨款法案，政府停摆风险基本解除。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY +0.25%、QQQ +1.26%、IWM −0.33%、TLT +0.28%（10 年期 4.883%）、GLD +0.78%、UUP −0.33%；VIX −11.4%。WTI −6.06% 至 $76.95，比特币基本持平（$46,791）。多位联储官员（Goolsbee 称通胀“至多是停滞”）继续释放鹰派信号；JPMorgan 的 Phil Camporeale 预计 1 月再加息一次。",
+      "events": [
+        {
+          "title": "内塔尼亚胡下台、众议院通过伊朗战争权力决议，油价跌 6% 至 8 月以来低点；参议院 85 比 14 推进临时拨款，停摆风险基本解除",
+          "tickers": ["SPY", "TLT", "IWM", "UUP"],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "以色列议会 12 月 10 日以 58 比 50（11 人弃权）通过信任投票，前军队总参谋长 Gadi Eisenkot 出任总理，取代内塔尼亚胡；新政府是少数派政府，内塔尼亚胡誓言强烈反对。美国众议院 12 月 11 日以 213 比 208 通过 Thomas Massie 提出的伊朗战争权力决议，要求总统在国会未授权的情况下结束对伊朗的军事行动；这是一项不具法律约束力的共同决议，没有撤军日期或拨款限制，白宫反对，下一步交参议院。报道称这两件事削弱了自 3 月以来支撑油价的地缘风险溢价；IEA 同日表示 2027 年全球石油过剩将小于此前预期。WTI 收跌 6.06% 至 $76.95，Brent 跌至 8 月以来最低。CNBC 同时报道，美国对伊朗的海上封锁可能在德黑兰石油收入枯竭时引发升级。参议院 12 月 11 日以 85 比 14 推进众议院通过的临时拨款法案（为大部分联邦机构提供资金至 2027 年 3 月 19 日），Axios 称这几乎确保国会将在当晚午夜截止前避免停摆；截至撰写时未见最终投票与签署的确认报道。",
+          "impact_path": "油价下跌 → 降低整体通胀与通胀预期（12 月 10 日 CPI 中汽油已环比 −8.6%）→ 缓解联储进一步加息的压力，压低长端收益率（10 年期从 4.93% 降至 4.88%）→ 对长久期成长股和消费股正面，对能源股负面（埃克森、雪佛龙跌超 5%，拖累道指）。停摆风险解除消除了一个短期尾部风险，但临时拨款只延至 3 月 19 日。",
+          "magnitude": "若 WTI 维持在 $80 以下，汽油价格下降将在 1–2 个月内传导至整体 CPI（分析推断）；但核心通胀与服务通胀不受直接影响，联储的加息判断更依赖核心数据。",
+          "priced_in": "油价已反映较大幅度的降温预期；但众议院决议不具约束力，伊朗局势仍可能反复（海上封锁升级风险），若局势逆转，油价存在反弹风险。",
+          "guidance": "油价回落是当前“通胀顽固 + 加息”环境中为数不多的正面变量，可视为对长端国债和成长股的边际支撑；但不宜据此判断联储转向——1 月 FOMC 的判断仍取决于核心通胀。若参议院也通过战争权力决议或出现停火谈判，油价可能进一步下行；若封锁导致冲突升级，则需重新评估。",
+          "watch": "参议院对战争权力决议的表决；伊朗局势与霍尔木兹海峡航运；12 月零售销售与 PCE；1 月 CPI；3 月 19 日拨款到期。",
+          "sources": [
+            {"title": "Al Jazeera：Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu", "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"},
+            {"title": "Quartz：House passes Iran war powers resolution directing Trump to end hostilities", "url": "https://qz.com/house-passes-iran-war-powers-resolution-trump-121126"},
+            {"title": "MarineLink：Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted", "url": "https://www.marinelink.com/news/oil-prices-tumble-us-moves-curb-iran-war-544981"},
+            {"title": "CNBC：U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue", "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"},
+            {"title": "Axios：Senate clears key hurdle to avert government shutdown", "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"},
+            {"title": "Reuters：Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["QQQ", "GLD"]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK +1.21%、SMH +3.27%：AVGO +8.72%（财报后利好消化，Barron's 称其正成为华尔街新宠 AI 芯片股）、META +5.85%（JPMorgan 列为 2027 年互联网首选之一）、AMD +3.15%、TSM +2.07%、NVDA +1.56%、AMZN +1.00%、ORCL +0.43%；GOOGL −1.15%、AAPL −0.81%、MSFT −0.38%。甲骨文、美光下周公布财报。",
+      "events": [
+        {
+          "title": "英伟达对海外云厂商改为“只租不卖”并保留所有权，以控制芯片去向；分析师估算 FY2028 约 4.2% 收入从一次性销售转为租金",
+          "tickers": ["NVDA"],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "据 Bloomberg 和 Reuters，黄仁勋在 12 月 10 日的众议院情报委员会问询中提出：英伟达将停止向海外中间商出售芯片，改为由中间商只负责组装英伟达超级计算机，再由英伟达租给海外云厂商，英伟达保留所有权，云厂商不能转售；框架还包括定期实地检查和验证芯片身份与位置的技术。量产中的 Vera Rubin 将适用新规则。Reuters 指出英伟达约 40% 的收入来自海外客户。MarketWatch（12 月 11 日）报道分析师预计 FY2028 收入将小幅下降：StoneX 的 Cody Acree 估算 FY2028 约 4.2% 的收入将“从一次性销售转为租金”，租金收入到 FY2033 达约 530 亿美元；Gene Munster 认为短期会给客户带来摩擦，但方向正确；Seaport 的 Jay Goldberg 称这只是“迟来的合规收紧”。Reuters 分析指出，英伟达因此需承担硬件折旧与老化风险。众议员 Gottheimer 批评黄仁勋“只关心现金而非国家”。NVDA 收涨 1.56% 至 $127.53，跑输半导体板块。",
+          "impact_path": "一次性销售转为租赁 → 收入确认延后（短期收入与 EPS 增速下降），资产负债表上增加大量自有硬件 → 资本开支、折旧上升，ROIC 和自由现金流率下降 → 商业模式向“算力租赁商”靠拢，估值倍数可能承压；正面是芯片去向可控，降低违规转运导致的监管与法律风险，有助于缓解国会和商务部压力。",
+          "magnitude": "按 StoneX 估算，FY2028 约 4% 的收入受影响（可控）；但若租赁比例扩大，英伟达的资本密集度与资产风险将显著上升，属于结构性变化。",
+          "priced_in": "NVDA 当日仅涨 1.56%，明显跑输 SMH（+3.27%），说明市场对治理事件与模式变化仍有折价；具体条款与会计处理尚不明确。",
+          "guidance": "关注两点：一是租赁模式的会计处理与规模（在下一份财报中查看收入确认方式、自有资产与折旧变化）；二是这一举措能否换来监管层的认可（12 月 17 日 Lutnick 听证、S&P 评级结论）。若监管压力因此缓和，治理折价有望收窄；若租赁比例持续扩大并拖累自由现金流，需下调对其长期利润率和估值倍数的预期。",
+          "watch": "12 月 17 日 Lutnick 公开听证；S&P 评级结论；下一季财报对租赁收入的披露；海外云厂商客户的反应。",
+          "sources": [
+            {"title": "Bloomberg：Nvidia Says It Will Control Where Chips Are Used, Keep Ownership", "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"},
+            {"title": "Reuters（转载）：Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware", "url": "https://whtc.com/2026/12/11/analysis-nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware/"},
+            {"title": "MarketWatch：Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.", "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"}
+          ]
+        }
+      ],
+      "institutions": [
+        {"firm": "JPMorgan", "ticker": "META", "action": "将 Meta 列为 2027 年互联网板块三大首选之一", "detail": "预计 AI 变现加速推动收入增长 23%，同时提示高资本开支与负自由现金流可能持续数年；META 当日收涨 5.85% 至 $687.34。据 TipRanks 报道。", "url": "https://www.tipranks.com/news/meta-stock-jumps-as-jpmorgan-names-it-a-top-internet-pick-for-2027-heres-why"}
+      ],
+      "quiet": ["MSFT", "AAPL", "GOOGL", "AMZN", "META", "AVGO", "TSM", "AMD", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "events": [],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW", "COIN"]
+    },
+    {
+      "key": "autonomy",
+      "overview": "BOTZ +1.54%：MBLY +7.34%、TER +6.78%、PONY +6.25%、WRD +3.25%、AUR +2.40%（随芯片股反弹，未见公司层面消息）；TSLA +0.37%、UBER −0.30%、SYM −1.53%、GOOGL −1.15%。Swiss Re 研究显示 Waymo 的人身伤害理赔比人类司机少 95%。",
+      "events": [
+        {
+          "title": "富国银行以 Waymo 与特斯拉 Robotaxi 冲击为由将 Uber 下调至“持股观望”（目标价 $87→$64），为本周第三家下调的机构",
+          "tickers": ["UBER", "TSLA", "GOOGL"],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "富国银行 12 月 11 日将 Uber 评级从“增持”下调至“持股观望”（Equal Weight），目标价从 $87 降至 $64；将 Lyft 下调至“减持”，目标价从 $17 降至 $14。该行预计到 2028 年 Waymo 和特斯拉将占美国网约车出行量的 13%，Uber 与 Lyft 合计份额降至 87%；将 Uber 和 Lyft 2028 年 EBITDA 预测分别下调 8% 和 31%；认为 Uber 股价已部分反映影响。该行预计 2028 年底 Waymo 与特斯拉车队规模分别达 4.4 万辆和 8.6 万辆。据 Bloomberg，本周 MoffettNathanson 已将 Uber 下调至中性，Arete Research 也将 Uber 和 Lyft 下调至卖出。（背景：特斯拉 12 月 10 日在迈阿密开始无人驾驶 Cybercab 载客，这是其在得州以外的首个 Cybercab 城市；Waymo 12 月 8 日宣布在 5 个城市新增逾 230 平方英里服务区。）UBER 当日收跌 0.30% 至 $60.37，TSLA +0.37%。",
+          "impact_path": "Robotaxi 规模化 → 在核心城市分流网约车订单，并压低单价 → Uber 美国出行业务的增长与利润率预期下调 → 估值倍数从“平台型垄断”向“竞争性市场”重估；对特斯拉和 Alphabet（Waymo）而言，卖方开始把 Robotaxi 份额写入模型，提升其自动驾驶业务的估值可信度。Uber 的对冲在于与多家自动驾驶公司合作（如 Rivian 发布专为 Uber 无人驾驶设计的 D2 车型）。",
+          "magnitude": "按富国银行估算，Uber 2028 年 EBITDA 受影响约 8%，属于中期结构性压力，而非短期业绩冲击；Lyft 受影响程度远大于 Uber。",
+          "priced_in": "Uber 当日仅微跌，且已较高点回落，本周三家机构下调后，悲观预期已较多反映；短期再大幅下跌需要新的份额数据验证。",
+          "guidance": "将 Uber 视为“自动驾驶的聚合平台”还是“被颠覆者”是关键分歧：若 Uber 能把 Waymo 等合作方车辆接入平台并保持需求入口地位，份额流失可部分转化为平台抽成；若 Waymo 与特斯拉主要通过自有 App 获客，Uber 的估值倍数将持续承压。可跟踪 Waymo/特斯拉的城市扩张速度与单量披露，以及 Uber 自动驾驶合作订单在总订单中的占比。",
+          "watch": "Waymo、特斯拉的新城市上线与付费单量；Uber 四季度财报（2 月）对自动驾驶合作的披露；加州等地的监管进展。",
+          "sources": [
+            {"title": "Investing.com：Wells Fargo cuts Uber, Lyft on Tesla, Waymo robotaxi threat to U.S. rideshare", "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcEhUekNycXFGWDNEdGtVU3dTdi0zbG5xQ0pyX2RrWlVSQjU4MHVqSXVUc3JERGFibl9hUTNSNTdaVWlwSnpNQVhUd05KWlBvdGRwaWlJNXJ4eWNkaTVqYmZ2aGZOS0x0V1p0Vl9YU1FFS05DUFUzVFVNbHd5ZC00czU3VWJyTzRhNDJkak5HZHV5OVNDYnlkcDF2S1dQZzdPTTFsZkh1cll1RVRMWDBqdDJNYkNtU1hIczJtbmZUWldSOHJWLVNtYV9n?oc=5"},
+            {"title": "Bloomberg：Uber ‘Uninvestable,’ Lyft ‘a Short,’ Analysts Warn on Rideshares", "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkpwdFQ1NFNPLUVBZVJsa0stVEhsVEdTN0xVNkxSRUh5enhHdU1jR3hUbXBKOFkxZy1GYXJJcWxzcHpsUjB5OURLb1lxb1IxaXRveHUxSHFFOXVjd3d5LUtkcUJGQlZyN3F6REpBcklCVkR6eDFQLXNJczhPX25NZHZZRTBtSU53dmY2QXZMSm1tRWhWVUZQMm5sOW5DMk1yQXF3RzF0NGdPcmRCOHc?oc=5"},
+            {"title": "CBS Miami：Tesla launches driverless Cybercab rides in Miami, marking its first expansion outside Texas", "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["NVDA", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "联储：多位官员继续释放鹰派信号，市场押注 1 月再加息",
+    "伊朗：众议院决议不具约束力，海上封锁可能导致冲突升级、油价反弹",
+    "NVDA：租赁模式改变收入确认与资本密集度，国会压力未消",
+    "AI 融资：Nscale 事件后新云与 OpenAI/Anthropic 链条的融资风险仍在",
+    "UBER：卖方集中下调，Robotaxi 份额侵蚀进入模型"
+  ],
+  "opportunities": [
+    "油价下跌缓解整体通胀，对长端国债与成长股形成边际支撑",
+    "AVGO、META：大型云厂商与广告现金流支撑，在 AI 融资担忧中获得资金青睐",
+    "TSLA、GOOGL：Robotaxi 份额开始被卖方写入模型"
+  ],
+  "calendar": [
+    {"date": "2026-12-14", "event": "甲骨文 FY26 Q2 财报（盘后，据单一来源）", "tickers": ["ORCL"]},
+    {"date": "2026-12-15", "event": "欧盟就特斯拉 FSD（监督版）召开投票会议", "tickers": ["TSLA"]},
+    {"date": "2026-12-17", "event": "Lutnick 就英伟达对华芯片销售出席参议院银行委员会公开听证", "tickers": ["NVDA"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "60 只股票均已对照当日涨跌和新闻线索核查。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "AVGO（+8.7%）与 META（+5.9%）在概览和机构观点中说明；MBLY、TER、PONY 涨 6%–7% 未找到公司层面消息，判断为随芯片股反弹。洛克希德获 39 亿美元 F-35 维护合同修改（行使已有期权，未增加订单），影响有限，未收录。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "JPMorgan 对 META 的观点来自 TipRanks 转述；有报道称 JPMorgan 上调博通目标价，但数字与股价明显不符，未采用。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": false, "note": "英伟达租赁模式由黄仁勋在 12 月 10 日问询中提出（上一报告窗口内），本报告依据 12 月 11 日的分析师评估收录；以色列信任投票发生于 12 月 10 日，油价反应在 12 月 11 日；特斯拉迈阿密 Cybercab 于 12 月 10 日上午上线，仅作背景。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": "油价对 CPI 的传导时间为分析推断；临时拨款最终投票与签署截至撰写时未见确认报道；Brent 跌幅各来源不一，仅引用 WTI 收盘数据。"}
+  ]
+}
