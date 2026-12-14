@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-14",
+  "window": "2026-12-11 16:00 ET 收盘后 → 2026-12-14 收盘及盘后（含周末）",
+  "headline": "标普跌破 7,000 点：高盛下调 2027 年增长预测，参议员要求吊销英伟达对华及东南亚出口许可；甲骨文盘后财报超预期但自由现金流缺口扩大",
+  "summary": "美股早盘上涨后转跌：标普 −1.15% 至 6,984.58（跌破 7,000 点），纳指 −1.18%，道指 −1.01%（−494 点），罗素 2000 −0.97%，VIX 升至 24.6；银行股（JPM −2.91%）与芯片股（SMH −2.85%）领跌。高盛将 2027 年美国 GDP 增长预测从 2.3% 下调至 2.0%，衰退概率上调至 20%，理由是 AI 融资成本上升和金融条件收紧；国债收益率曲线利差收窄至两年低点。科技方面，两党参议员致信商务部长 Lutnick，要求立即吊销英伟达对中国和东南亚的芯片出口许可，NVDA −3.07%；甲骨文盘后公布 FQ2：收入 220.9 亿美元、调整后 EPS $2.04 均超预期，但季度资本开支 308 亿美元、自由现金流 −244 亿美元，RPO 环比降至 6,380 亿美元。国防方面，沙特签署购买最多 48 架 F-35 的报价与接受函；波音因 777X 发动机修复方案测试失败跌 5.44%。特斯拉宣布 FSD（监督版）即将进入南美四国，股价 +3.84%，欧盟 FSD 投票会议在明日。周末特朗普已签署临时拨款法案，政府资金延至 2027 年 3 月 19 日。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY −1.11%、QQQ −1.37%、IWM −0.89%、TLT +0.68%（10 年期 4.859%）、UUP +0.43%、GLD −1.59%（金价 −1.5%，Reuters 归因于美元走强和鹰派加息押注）；WTI 基本持平于 $77.31，比特币 −4.9% 至约 $45,238。摩根士丹利的 Ellen Zentner 称市场已为联储再加息两次定价。周末特朗普签署临时拨款法案（参议院 82 比 14、众议院 344 比 74），大部分机构资金延至 2027 年 3 月 19 日，停摆风险解除。",
+      "events": [
+        {
+          "title": "高盛将 2027 年美国 GDP 增长预测从 2.3% 下调至 2.0%、衰退概率升至 20%；收益率曲线利差收窄至两年低点，标普跌破 7,000 点",
+          "tickers": [
+            "SPY",
+            "IWM",
+            "TLT"
+          ],
+          "importance": 3,
+          "view": "利空",
+          "facts": "据 Bloomberg 等报道，高盛 12 月 14 日将 2027 年美国实际 GDP（四季度同比）增长预测下调 0.3 个百分点至 2.0%，并将未来 12 个月衰退概率从 15% 上调至 20%（高盛仍称这一概率较低）。下调理由包括 AI 融资成本上升、项目延期与投资回报疑问，以及加息导致的金融条件收紧；高盛基准情景假设 2027 年 AI 支出增加 5,000 亿美元、贡献 0.2 个百分点的 GDP 增长，在严重的 AI 下行情景中（无政策对冲），GDP 增速可能比基准低至多 1.6 个百分点。这距离高盛发布 2027 年展望仅约一个月。WSJ 报道美债收益率曲线利差因市场预期联储进一步加息收窄至两年低点。标普收跌 1.15% 至 6,984.58，MarketWatch 称分析师看不到近期反弹的迹象。",
+          "impact_path": "增长预测下调 + 加息预期 → 收益率曲线趋平（短端受加息支撑、长端反映增长放缓）→ 对盈利周期敏感的小盘股、银行股（净息差受曲线趋平压制）不利，对长久期国债相对有利（TLT +0.68%）。AI 投资是 2027 年增长的重要支柱，一旦 AI 融资收缩，增长与科技股盈利预期会同时下调，形成负反馈。",
+          "magnitude": "0.3 个百分点的下调幅度不大，但方向上标志着主流机构开始将“AI 投资放缓 + 加息”纳入基准情景；若其他大行跟进下调，标普 2027 年盈利预期也可能被调低（分析推断）。",
+          "priced_in": "标普已较高点明显回落，银行股多数已进入熊市，市场对增长放缓有一定反映；但卖方 2027 年盈利预期尚未大幅下调，仍有下修空间。",
+          "guidance": "在“加息 + 增长放缓”组合中，防御性配置（长久期国债、必选消费、现金流稳定的龙头）相对占优；若后续数据显示核心通胀回落而增长继续放缓，市场将开始交易“加息结束”，长端国债与成长股有望先受益。若 AI 资本开支出现实质性削减（关注大型云厂商指引），需进一步下调对增长与科技盈利的预期。",
+          "watch": "本周零售销售与通胀数据；12 月 PCE；1 月 FOMC；大型云厂商 2027 年资本开支指引；其他大行的 2027 年增长预测调整。",
+          "sources": [
+            {
+              "title": "Bloomberg：Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkxQVVIyUC0tNDRfTmZZcVdDd1Fxb2pidDZfbi12bkd2SE1mQVkwUGpnaC1yVmRfOUVJbHlGRjM4bFVnMnJsZDM3dHpfVVlzQUx6bzAxbUdHUW9XTTlidnlTcmZFWHA5bm5zVlVKS053cEtZeUYwbUQzbUgwU0JLbFRDYzNsRTAxV0RNdzNMNTBja25RLUdaa1I3U095QVlMQzJrRFpJWkd3bVV5Ujl3RU55UjE?oc=5"
+            },
+            {
+              "title": "investingLive：Goldman Sachs trims 2027 US GDP forecast to 2.0% from 2.3%",
+              "url": "https://investinglive.com/news/goldman-sachs-trims-2027-us-gdp-forecast-to-2-0-from-2-3/"
+            },
+            {
+              "title": "WSJ：U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5"
+            },
+            {
+              "title": "CNBC：Trump signs funding bill to avoid government shutdown",
+              "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "QQQ",
+        "GLD",
+        "UUP"
+      ]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK −1.85%、SMH −2.85%：META −4.10%（周末 Instagram、Facebook、WhatsApp 故障，富国银行下调目标价）、NVDA −3.07%、AMD −2.80%、MSFT −2.66%、TSM −2.35%、AAPL −1.77%、GOOGL −0.84%、AVGO −0.76%；ORCL +1.46%、AMZN +0.35%。Anthropic 股价因 IPO 禁售期到期及 OpenAI 发布新模型下跌（Bloomberg）。",
+      "events": [
+        {
+          "title": "甲骨文 FY27 Q2：收入 220.9 亿美元（+38%）、调整后 EPS $2.04 超预期，OCI 收入 +146%；但季度资本开支 308 亿美元，自由现金流 −244 亿美元，RPO 环比降至 6,380 亿美元",
+          "tickers": [
+            "ORCL"
+          ],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "甲骨文 12 月 14 日盘后公布截至 11 月 30 日的 FY27 Q2：收入 220.9 亿美元（同比 +38%），调整后 EPS $2.04，均高于预期（$21.32B / $1.89）；云基础设施（OCI）收入约 100 亿美元，同比 +146%。剩余履约义务（RPO）6,380 亿美元，同比增加 1,150 亿美元，本季度与谷歌、Meta 等客户新签约 420 亿美元的 OCI 合同，但较上季度的 6,640 亿美元下降约 260 亿美元。季度资本开支 308.25 亿美元（Q1 为 285 亿美元），自由现金流 −244.18 亿美元。公司维持 FY27 收入超 900 亿美元，调整后 EPS 指引至少 $8.10；维持 FY27 资本开支 900–950 亿美元（净现金资本开支约 700 亿美元），预计下半年自由现金流约 −50 亿美元；Q3 调整后 EPS 指引 $2.03–$2.11。MarketWatch 报道股价盘后上涨，各来源给出的盘后涨幅从约 0.6% 到约 4.5% 不等。ORCL 常规交易收涨 1.46% 至 $98.60（财报前已较高点大幅下跌）。",
+          "impact_path": "OCI 收入高速增长、谷歌和 Meta 新合同 → 证明 AI 云需求来自现金流充沛的大型客户，缓解市场对其 OpenAI 集中度的担忧；但资本开支远超经营现金流 → 持续依赖债务融资，在利率上行与 AI 融资收紧的环境中，信用风险与稀释风险上升。RPO 环比下降说明新签约放缓或部分合同被调整，削弱了“积压订单持续扩张”的叙事。",
+          "magnitude": "FY27 资本开支 900–950 亿美元约相当于全年收入，自由现金流深度为负是结构性问题；若下半年自由现金流如指引改善至约 −50 亿美元，融资压力将明显缓解。",
+          "priced_in": "股价财报前已较高点大幅回落，市场对现金流和融资风险已有较多折价；盘后反应温和偏正面，说明业绩超预期与新客户合同部分抵消了 RPO 下降与现金流的担忧。",
+          "guidance": "判断甲骨文的关键在于“收入增长能否追上资本开支”：若下半年自由现金流按指引大幅改善，且 RPO 中来自谷歌、Meta 等大型云厂商的占比上升，可视为风险溢价下降的信号；若 RPO 继续环比下滑或需要更多高成本债务融资，需警惕信用评级下调与股权稀释风险。持有者应关注 OpenAI 相关合同的履约进展。",
+          "watch": "FQ3 财报（3 月）中的 RPO 与自由现金流；信用评级机构的评估；OpenAI、Anthropic 等客户的融资进展；债券发行规模。",
+          "sources": [
+            {
+              "title": "MarketWatch：Oracle’s shares jump after earnings beat and new cloud deals",
+              "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
+            },
+            {
+              "title": "GuruFocus：Oracle Q2 FY2027 Earnings: Revenue of $22,089 Million Beats Estimates",
+              "url": "https://www.gurufocus.com/news/9255553/oracle-q2-fy2027-earnings-revenue-of-22089-million-beats-estimates-gaap-eps-of-158-tops-153-forecast"
+            },
+            {
+              "title": "Stock Titan：Oracle Grows Cloud Infrastructure Revenue 146% in Its Fiscal Second Quarter",
+              "url": "https://www.stocktitan.net/articles/oracle-q2-fiscal-2027-earnings-cloud-growth-capex-cash-flow"
+            },
+            {
+              "title": "Crypto Briefing：Oracle sticks to $90 billion to $95 billion capex plan",
+              "url": "https://cryptobriefing.com/oracle-capex-guidance-fiscal-2027/"
+            },
+            {
+              "title": "Investing.com：Oracle stock climbs as Q2 earnings and revenue top estimates",
+              "url": "https://www.investing.com/news/stock-market-news/oracle-stock-climbs-as-q2-earnings-and-revenue-top-estimates-5085911"
+            }
+          ]
+        },
+        {
+          "title": "两党参议员致信 Lutnick，要求立即吊销英伟达对中国及东南亚的出口许可；多家机构下调英伟达目标价，NVDA 跌 3.07%",
+          "tickers": [
+            "NVDA",
+            "AMD"
+          ],
+          "importance": 3,
+          "view": "利空",
+          "facts": "据 Washington Post 获得的信件草稿（MarketWatch 等转述），一组两党参议员要求商务部长 Lutnick 立即吊销英伟达向中国以及马来西亚、泰国、越南、新加坡等东南亚国家销售硬件的许可，并提出另外九项针对英伟达和先进技术出口的措施，信中称商务部在处理“已记录的国家安全风险”方面一再拖延。此前在 3 月，参议员 Banks 和 Warren 曾要求暂停并审查相关许可。Lutnick 将于 12 月 17 日出席参议院银行委员会听证。同日，有分析师在 CNBC 表示英伟达应主动下调指引，因为同业正在削减盈利预测；MarketWatch 报道有分析师认为在新云融资困难下英伟达风险更高。据 TipRanks，Evercore ISI 将英伟达目标价从 $184 下调至 $151。NVDA 收跌 3.07% 至 $123.62，创近期新低。",
+          "impact_path": "若东南亚许可被吊销 → 英伟达不仅失去中国，还将失去东南亚数据中心市场（该地区是新云和中转需求的重要来源）→ 2027 年收入预期下调；即便不被吊销，政治压力也会推高合规成本并拉长交付周期。叠加新云融资困难与机构下调目标价，股价面临需求与政策双重压力。AMD 若被纳入同类管控也会受影响。",
+          "magnitude": "英伟达约 40% 收入来自海外客户（Reuters），东南亚占比未见可靠披露；在许可被实际吊销前，影响主要体现在估值折价与预期下调（分析推断）。",
+          "priced_in": "NVDA 已跌至年内低位附近，治理与政策风险已有较大折价；但若 Lutnick 在听证中表态采取行动，仍可能引发进一步下跌。",
+          "guidance": "12 月 17 日 Lutnick 听证是关键节点：若商务部只要求加强核查（与英伟达提出的租赁 + 实地检查方案相符），风险可视为可控；若宣布吊销东南亚许可，需下调对英伟达 2027 年收入的预期，并关注 AMD 是否受到同类限制。在政策落地前，不宜仅凭估值回落加仓。",
+          "watch": "12 月 17 日 Lutnick 参议院银行委员会听证；商务部对出口许可的决定；S&P 评级结论；参议院 NDAA 进展。",
+          "sources": [
+            {
+              "title": "MarketWatch：Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+              "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
+            },
+            {
+              "title": "CNBC：Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pkSnBNY2x0M09xSEZieDRMdjFrcXBOME0zNjBWelhtWm9pZG5Iclk3VlIwTFdnbF9YWUNYODNMRUx2b210VHNzNnhzNFhCWGRTcmNaUEdqTGhlSzdoN0tHY2t3MUExSUY3dnJQTkgtNThKODF4RVE3Nmg1MjBTVWI2R3ZkeFJxVXlFOVJLYmlLM1NPTUs4b21weFZFYlFTVlRhNkQ5cnRjd9IBrwFBVV95cUxPSUpwM3lYWkpvVHJDZ29WanpQS29TTjkweDR6a00xcWUzRU5OMlJ4Tm5kck5YbXVNdGE5emdZVmZxZUpUeXI2MHhGZUgwVE1MWHBlaEZJVW1uQndmaU95bHhOandMZHdXaE9KLU4wWkI1bGJoWldPWjZFRWdjcDF3aVZYZ2F4MTE0LWx2S0d2Q2pHUzNDaUNHSk5kd2xCc0I5Y1VWel8zdVJESERhRG9N?oc=5"
+            },
+            {
+              "title": "MarketWatch：Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM0xWME50N1R6WG0wSmtTdFAzbHBxcVlBSkE1RGlNZUs0bngzZDVMRGlaeFJXSmtLdW9vd0trc2lrSEhsd1BKbklCRnVXcU5RYlpERzhkVU9PbFd0d0xsSUVCVVVsTTg3SGJVQmI1VktNNlpBT2dWam10TS12dVdqVW1pa3hXYjZSc0pUdDdoVl9rclhmdFowRm1CWm5jNTFiOWJ0N2RNZkdjUWpFbXFWck1GdFFBQ1p4VnpTZEhNR0w1ZVZk?oc=5"
+            }
+          ]
+        }
+      ],
+      "institutions": [
+        {
+          "firm": "Wells Fargo",
+          "ticker": "META",
+          "action": "维持“增持”，目标价从 $995 下调至 $900",
+          "detail": "同日 Meta 旗下 Instagram、Facebook、WhatsApp 周末出现故障，公司称系内部系统技术问题、并非网络攻击；META 收跌 4.10% 至 $659.14。据 Benzinga 报道。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64134010/meta-stock-slides-after-weekend-outages-wells-fargo-target-cut"
+        },
+        {
+          "firm": "Evercore ISI",
+          "ticker": "NVDA",
+          "action": "目标价从 $184 下调至 $151",
+          "detail": "据 TipRanks 新闻流；未见评级调整及理由的详细报道。",
+          "url": "https://www.tipranks.com/stocks/nvda/stock-news"
+        }
+      ],
+      "quiet": [
+        "MSFT",
+        "AAPL",
+        "GOOGL",
+        "AMZN",
+        "META",
+        "AVGO",
+        "TSM"
+      ]
+    },
+    {
+      "key": "defense",
+      "overview": "ITA −0.80%：BA −5.44%、AVAV −4.12%、PLTR −2.19%、LDOS −1.07%、HII −0.88%、RTX −0.44%；NOC +1.06%、RKLB +1.93%、KTOS +0.56%、LMT 持平。周末签署的临时拨款法案对国防开支的影响各来源说法不一（Defense News 称含 270 亿美元军费增加，Roll Call 称五角大楼追加资金未纳入），暂不作判断。",
+      "events": [
+        {
+          "title": "沙特签署购买最多 48 架 F-35 的报价与接受函（LOA），潜在价值 243 亿美元，将与洛克希德、RTX 展开合同谈判",
+          "tickers": [
+            "LMT",
+            "RTX"
+          ],
+          "importance": 3,
+          "view": "利好",
+          "facts": "据 Bloomberg 12 月 14 日报道，沙特官员已签署美国政府的报价与接受函（Letter of Offer and Acceptance），这是正式与洛克希德·马丁（机体）和 RTX 旗下普惠（F135 发动机）展开合同谈判前的最后一个程序步骤；交易涵盖最多 48 架 F-35，潜在价值 243 亿美元。沙特政府和洛克希德拒绝置评，尚未有合同签署时间表。若最终完成并获国会批准，沙特将成为首个装备 F-35 的阿拉伯国家。LMT 当日收平，RTX −0.44%。",
+          "impact_path": "新增海外订单 → 提升洛克希德 F-35 积压订单与 2028 年以后的生产可见度，缓解美军采购量下降的风险；RTX 获得 F135 发动机及后续维护收入。风险在于：国会审批（涉及以色列质量军事优势）、交付排期与 F-35 Lot 20 成本超支问题。",
+          "magnitude": "243 亿美元的潜在订单将分多年交付，对洛克希德年度收入的增量有限，主要意义在于延长 F-35 生产线的可见度；对 RTX 的影响更小。",
+          "priced_in": "市场反应平淡（LMT 收平），因该交易已讨论多年，且签署 LOA 并不等于合同落地；国会审批不确定性仍在。",
+          "guidance": "将其视为洛克希德 F-35 长期需求的支撑，而非短期催化剂：若合同在 2027 年上半年签署并获国会通过，可提升对 2028–2032 年产量的信心；若国会以维护以色列军事优势为由设置障碍或拖延，影响有限。洛克希德的核心风险仍是机密项目成本超支与 F-35 生产批次定价。",
+          "watch": "国会对军售的审查与表决；洛克希德与五角大楼的 F-35 Lot 20 合同进展；1 月下旬洛克希德四季度财报中的积压订单。",
+          "sources": [
+            {
+              "title": "Bloomberg：Saudis Ink Final Step Toward Massive F-35 Contract With Lockheed",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVEFkOXZFb3JzQ0hHd2lRbmI0cjJzYktQUDdMVEM0QUM4ZjRjem4tcUdueUhJVWxkTGFXekdGR0Q5RVFBdmwzb0VvcDlCeTNvaHNnbDcyYkd2QXZLckNZWGs4ZFNKbUNyRVp0dGlheTVJelF2THpObTV1ZzRzLUVhYVlaTUNqRGxhSy01SkF6TnNHR3paSzlIMWt2X3NlaWJzMVpQR1VLbzNQVWgxSEh5UDc5NGE4UQ?oc=5"
+            },
+            {
+              "title": "Investing.com：Saudi Arabia takes final step toward $24.3 billion Lockheed F-35 deal - Bloomberg",
+              "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-takes-final-step-toward-243-billion-lockheed-f35-deal--bloomberg-5085676"
+            }
+          ]
+        },
+        {
+          "title": "GE 告知波音 777X 的 GE9X 发动机密封件修复方案未通过测试，认证与首批交付可能再推迟；BA 跌 5.44%",
+          "tickers": [
+            "BA"
+          ],
+          "importance": 3,
+          "view": "利空",
+          "facts": "波音表示：“GE Aerospace 最近通知我们，新的测试结果未能验证 GE 针对中段密封件耐久性问题的设计方案。”GE 表示正在改变解决 GE9X 发动机问题的方法，这可能进一步推迟 777-9 的认证，Yahoo Finance 称首批交付可能面临风险。同日有一起证券集体诉讼指控波音在 Renton 工厂 737 MAX 产能问题上误导投资者；另有报道称美国航空考虑将一笔宽体机订单拆分给波音和空客。BA 收跌 5.44% 至 $151.17，年初至今下跌近 30%。",
+          "impact_path": "777X 认证推迟 → 交付时间再后移 → 已累计的 777X 项目亏损可能扩大（存在再次计提的风险），现金流回收推迟 → 进一步压制波音的自由现金流修复与去杠杆进度；宽体机订单流失给空客会削弱其长期份额。",
+          "magnitude": "777X 是波音宽体机的核心增长项目，进一步推迟可能导致额外计提（具体金额未披露）；此事属于结构性问题，而非一次性事件。",
+          "priced_in": "当日 5% 以上的跌幅反映了延期风险，但计提规模尚不明确；年初至今已跌近 30%，估值中已包含较多执行风险。",
+          "guidance": "关注波音与 GE 给出的新时间表：若在 2027 年 1 月四季度财报中确认推迟并计提，短期股价可能再受压；若修复方案很快通过测试，则属于暂时性延误。在 737 产能提升和 777X 认证两大问题明朗之前，波音仍是高执行风险标的，仓位应与风险承受能力相匹配。",
+          "watch": "GE 新修复方案的测试结果；波音四季度财报（1 月下旬）中的 777X 计提与交付时间表；737 月产量；美国航空宽体机订单的最终分配。",
+          "sources": [
+            {
+              "title": "Yahoo Finance：Boeing stock down on 777X engine setback, as first deliveries may be at risk",
+              "url": "https://finance.yahoo.com/markets/stocks/article/boeing-stock-down-on-777x-engine-setback-as-first-deliveries-may-be-at-risk-171214296.html"
+            },
+            {
+              "title": "The Motley Fool：Why Boeing Stock Dropped on Monday",
+              "url": "https://www.fool.com/investing/2026/12/14/why-boeing-stock-dropped-on-monday/"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "NOC",
+        "GD",
+        "LHX",
+        "HII",
+        "LDOS",
+        "PLTR",
+        "AVAV",
+        "KTOS",
+        "RKLB"
+      ]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": [
+        "WMT",
+        "COST",
+        "HD",
+        "MCD",
+        "KO",
+        "PG",
+        "NKE",
+        "SBUX",
+        "TGT",
+        "TJX"
+      ]
+    },
+    {
+      "key": "financials",
+      "events": [],
+      "institutions": [],
+      "quiet": [
+        "JPM",
+        "BAC",
+        "GS",
+        "MS",
+        "WFC",
+        "C",
+        "BRK-B",
+        "BLK",
+        "V",
+        "MA",
+        "SCHW",
+        "COIN"
+      ]
+    },
+    {
+      "key": "autonomy",
+      "overview": "BOTZ −0.74%：TSLA +3.84%、MBLY +2.39%、AUR +1.46%；NVDA −3.07%、TER −2.54%、SYM −2.38%、PONY −1.96%、WRD −1.26%、GOOGL −0.84%、UBER −0.23%。",
+      "events": [
+        {
+          "title": "特斯拉宣布 FSD（监督版）即将进入智利、哥伦比亚、乌拉圭、阿根廷，欧盟 12 月 15 日或就 FSD 投票；TSLA 涨 3.84%",
+          "tickers": [
+            "TSLA"
+          ],
+          "importance": 3,
+          "view": "利好",
+          "facts": "特斯拉拉美 12 月 11 日晚表示，FSD（监督版）将“很快”在智利、哥伦比亚、乌拉圭和阿根廷上线，未给出具体日期或适用车型；当地官网已显示月订阅价格（阿根廷 $119、乌拉圭 $129、智利约 $109、哥伦比亚约 $110）。关于推送是否已开始，各来源说法不一（Tesla North 称首个包含该功能的软件版本已开始出现，Not a Tesla App 称尚未开始）。马斯克称 AI4 硬件车辆“有能力成为 Robotaxi”。欧盟机动车技术委员会 12 月 15 日会议议程列有 FSD 事项“可能投票”，需要特定多数（至少 15 个成员国、代表 65% 人口）通过；法国表示支持，德国交通部长称达成协议的“机会很大”，但欧盟委员会称仍需技术修改，且前两次会议均未投票；若被否决，现有的国家级批准将在六个月内被撤销。TSLA 收涨 3.84% 至 $362.57，远期市盈率约 164 倍。",
+          "impact_path": "FSD 进入新市场 → 扩大高毛利软件订阅收入的覆盖范围 → 提升“软件/自动驾驶”估值叙事的可信度；欧盟批准将打开特斯拉第二大市场的 FSD 收入，同时为 Robotaxi 在欧洲落地铺路。南美四国汽车市场规模较小，直接收入贡献有限。",
+          "magnitude": "南美四国的直接收入影响很小；欧盟批准的影响更大，但订阅渗透率与定价未知，短期对 EPS 影响有限，主要体现在估值层面。",
+          "priced_in": "股价在投票前上涨，已部分反映对欧盟批准的乐观预期；若投票推迟或否决，存在回落风险。",
+          "guidance": "将欧盟投票视为二元事件：若通过，可视为 FSD 全球化的重要里程碑，关注欧洲订阅率与价格；若再次推迟，影响主要是情绪性的；若被否决并导致现有国家批准被撤销，则需下调对 FSD 海外收入的预期。考虑到约 164 倍的远期市盈率，估值对执行偏差的容错空间很小。",
+          "watch": "12 月 15 日欧盟技术委员会会议结果；南美四国实际推送与适用车型；特斯拉四季度交付数据（1 月初）；Robotaxi 新城市上线。",
+          "sources": [
+            {
+              "title": "Yahoo Finance：Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUVVOUkhfQ2ZoTVVxaF9GN2dPVHB3VTNOb2xlRElZZmxJRmpCbFpDVURtdm9hTjZaNnFmN3Y1MzRGc09IM29tZTYzbzAzSThFdmF2NnEwdG9nYjE4TURhOWo5TTR5U1I3bkpuR296ZDRDVVc5R25DNmRveE1kQkw0V2JKYWpFWno4R0h6Rzg0OXhGeGJ1dFFB?oc=5"
+            },
+            {
+              "title": "Not a Tesla App：Tesla Announces Its Launching FSD in Four South American Countries",
+              "url": "https://www.notateslaapp.com/news/5179/tesla-announces-its-launching-fsd-in-four-south-american-countries"
+            },
+            {
+              "title": "Yahoo Finance：Musk: “Tesla Has Superhuman Vision.” The EU Is Expected to Vote on Approving FSD December 15",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/musk-tesla-superhuman-vision-eu-153315410.html"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "GOOGL",
+        "NVDA",
+        "UBER",
+        "MBLY",
+        "AUR",
+        "PONY",
+        "WRD",
+        "TER",
+        "SYM"
+      ]
+    }
+  ],
+  "risks": [
+    "增长：高盛下调 2027 年增长预测，收益率曲线趋平，衰退概率上升",
+    "NVDA：参议员要求吊销对华及东南亚出口许可，12 月 17 日 Lutnick 听证",
+    "ORCL：资本开支远超现金流，依赖债务融资，RPO 环比下降",
+    "BA：777X 发动机问题可能导致认证与交付再推迟、额外计提",
+    "银行：大型银行股持续下跌，有报道称存在网络攻击担忧（未证实）"
+  ],
+  "opportunities": [
+    "ORCL：OCI 收入 +146%，谷歌、Meta 等大型客户新合同降低客户集中度风险",
+    "LMT、RTX：沙特 F-35 交易推进，提升长期订单可见度",
+    "TSLA：FSD 进入新市场，欧盟投票若通过将是重要里程碑",
+    "TLT：增长放缓预期下长端国债相对受益"
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-15",
+      "event": "欧盟机动车技术委员会会议，FSD（监督版）事项可能投票",
+      "tickers": [
+        "TSLA"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Lutnick 出席参议院银行委员会听证，涉及英伟达出口许可",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "event": "临时拨款到期",
+      "tickers": [
+        "SPY",
+        "LMT",
+        "GD"
+      ]
+    }
+  ],
+  "self_check": [
+    {
+      "item": "是否逐一核查覆盖清单中每只股票？",
+      "ok": true,
+      "note": "60 只股票均已对照当日涨跌和新闻线索核查。"
+    },
+    {
+      "item": "是否覆盖当日市值较大或波动显著的公司？",
+      "ok": true,
+      "note": "ORCL、NVDA、BA、TSLA、LMT/RTX 已收录，META 在概览和机构观点中说明。大型银行普跌（JPM −2.91%），有报道称涉及黑客数据泄露声明与网络攻击担忧，但未证实，未单独成事件；AVAV −4.1% 未找到公司层面消息。"
+    },
+    {
+      "item": "机构观点是否引用权威来源？",
+      "ok": true,
+      "note": "Evercore ISI 目标价下调来自 TipRanks 新闻流，未见原始研报，可信度一般。"
+    },
+    {
+      "item": "是否严格限定在报告时间窗口内？",
+      "ok": true,
+      "note": "特斯拉南美公告发布于 12 月 11 日晚（窗口内）；临时拨款法案于 12 月 12 日签署（窗口内）。"
+    },
+    {
+      "item": "是否把事实与分析判断清楚分开？",
+      "ok": false,
+      "note": "甲骨文盘后涨幅各来源从约 0.6% 到 4.5% 不等；参议员名单各来源不一，未列出；临时拨款法案对国防开支的影响各来源矛盾，未作判断。"
+    }
+  ]
+}
