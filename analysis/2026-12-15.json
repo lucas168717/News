@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-15",
+  "window": "2026-12-14 16:00 ET 收盘后 → 2026-12-15 收盘及盘后",
+  "headline": "道指转为年内下跌：核心 PPI 超预期，英伟达暂停对华合规芯片出货、给予亚马逊一年账期，股价跌至 52 周新低；欧盟批准特斯拉辅助驾驶",
+  "summary": "甲骨文财报带动的早盘上涨消退，美股收跌：道指 −1.62% 至 47,713.51（六个月低点，转为 2026 年下跌），标普 −1.30% 至 6,893.46，纳指 −0.87%，罗素 2000 −1.34%，VIX 25.4。11 月核心 PPI 环比 +0.4%（预期 +0.2%），AI 硬件相关的电路元件价格大涨，通胀压力未消；JPMorgan 将 2027 年标普目标下调至华尔街最低的 7,700 点，Jefferies 下调至 8,200 点。英伟达跌 3.56% 至 $119.22，较 10 月高点市值腰斩：Reuters 报道其暂停向中国出货多款符合美国出口规定的芯片，FT 报道其给予亚马逊最长 364 天账期。甲骨文财报后大涨 9.86%。欧盟成员国投票支持特斯拉“辅助驾驶”（原 FSD）全欧型式认证，TSLA +1.00%；Uber 因特斯拉 Cybercab 低价竞争担忧跌 4.35% 至 52 周新低。国防股普跌（ITA −2.12%，LMT −3.62%），未找到可靠的单一原因。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY −1.27%、QQQ −0.83%、IWM −1.67%、TLT −0.01%（10 年期 4.839%）、GLD +1.12%、UUP −0.13%；WTI −1.7% 至 $76.17，比特币 −1.9%。中国 11 月零售与工业产出不及预期，固定资产投资下降 8.9%。",
+      "events": [
+        {
+          "title": "11 月核心 PPI 环比 +0.4%，是预期的两倍（同比 4.9%）；JPMorgan、Jefferies 下调 2027 年标普目标至 7,700 和 8,200 点，道指转为年内下跌",
+          "tickers": [
+            "SPY",
+            "IWM",
+            "QQQ"
+          ],
+          "importance": 3,
+          "view": "利空",
+          "facts": "BLS：11 月 PPI 环比 −0.1%（符合预期），汽油价格下跌 15.6%，占商品价格降幅的八成以上；核心 PPI（剔除食品和能源）环比 +0.4%，高于预期的 +0.2%，同比 4.9%（10 月 4.8%）。印刷电路元件价格大涨 31.2%，推高核心指数，MarketWatch 称 AI 热潮正加剧美国通胀的顽固性。同日 JPMorgan 将 2027 年底标普 500 目标下调至 7,700 点（此前 8,200 点），为华尔街最低，策略主管 Dubravko Lakos-Bujas 警告联储在 Warsh 领导下可能把控通胀置于支持增长之前，并称不能排除 2028 年出现温和的盈利衰退；Jefferies 将目标从 9,000 点下调至 8,200 点，认为 AI 相关投资是主要风险。两家都预计 2027 年标普 EPS 增长约 13% 至 $415。标普较 10 月 6 日的历史高点已下跌约 10.7%（进入回调区间），道指收于六个月低点并转为年内下跌。",
+          "impact_path": "核心 PPI 超预期 → 生产端价格压力可能传导至核心 PCE → 联储继续加息的理由更充分 → 压制估值倍数；AI 硬件需求推高元件价格，说明 AI 投资本身也在加剧通胀，与“AI 带来生产率提升、压低通胀”的叙事相反。卖方开始下调指数目标，意味着估值与盈利预期都在被重新评估。",
+          "magnitude": "PPI 对 PCE 的传导通常有限且滞后；但在市场已担忧加息的背景下，单月超预期对情绪的影响较大。卖方普遍仍预计 2027 年 EPS 增长约 13%，若盈利预期也开始下调，指数下行空间将进一步打开（分析推断）。",
+          "priced_in": "标普已回调约 10%，银行股多数进入熊市，市场对加息与 AI 风险已有较大反映；但卖方 2027 年 EPS 预期尚未下调，盈利端的风险仍未定价。",
+          "guidance": "当前阶段宜关注两条线索：一是核心通胀（12 月 PCE 与 1 月 CPI）是否回落到环比 0.2% 附近，这是联储停止加息的前提；二是 2027 年 EPS 预期是否开始下修。两者若同时恶化，应进一步降低高估值成长股敞口；若通胀回落而盈利预期稳定，回调后的指数可视为逐步布局的窗口。",
+          "watch": "12 月下旬 PCE；1 月 CPI；1 月下旬 FOMC；1 月中旬开始的四季度财报季与 2027 年指引。",
+          "sources": [
+            {
+              "title": "CNBC：PPI November 2026: Wholesale prices fell 0.1%, but core excluding food and energy rose 0.4%",
+              "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+            },
+            {
+              "title": "Babypips：U.S. PPI Nov. 2026: Core Rises 0.4% as Headline Falls 0.1%",
+              "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls"
+            },
+            {
+              "title": "MarketWatch：JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWHJtZ2dRd09jRGN2ZEVCdkYydFFoWHhMMUhDMXU5cUJUTjdoVjRhWEFJMHFoeEVPS1p0REx6VTM2UmltTVFjV3hrbkh2VTlEbkpGRVM1NXplSnNnc25INnI2aFdQaF9VRmhSMEJVTU5VNHlrUUxMamk4RktPeHVGMmJPRzJ4Yk5QQ240dk9rYVJTaVRJNUd0dFMzczQ3NHp5RWZEVDZZSzlZdlZ1ZTdDTzV4QVNGOWtZb0MzLUNieGRweWVSUzJ0azVsVQ?oc=5"
+            },
+            {
+              "title": "Reuters（Investing.com）：Jefferies cuts 2027 S&P 500 target as market risks mount",
+              "url": "https://www.investing.com/news/economy-news/jefferies-cuts-2027-sp-500-target-as-market-risks-mount-5086496"
+            },
+            {
+              "title": "Investing.com：U.S. stocks lower at close of trade; Dow Jones Industrial Average down 1.62%",
+              "url": "https://investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "TLT",
+        "GLD",
+        "UUP"
+      ]
+    },
+    {
+      "key": "tech",
+      "overview": "XLK −0.78%、SMH −1.28%：ORCL +9.86% 至 $108.32（财报后，因 OCI 增长与谷歌、Meta 新合同获分析师认可，但部分机构仍下调目标价）、AMD +1.78%、AVGO +0.53%；NVDA −3.56%、TSM −1.79%、GOOGL −1.51%、AAPL −1.50%、MSFT −1.38%、AMZN −0.95%、META −0.22%。英国竞争监管机构要求 Meta 允许第三方 AI 代理在 WhatsApp 上运行。",
+      "events": [
+        {
+          "title": "英伟达暂停向中国出货 L20、RTX Pro 6000D 等多款合规芯片（Reuters），并给予亚马逊最长 364 天、Meta 90 天账期（FT）；股价跌至 52 周新低，较 10 月高点市值腰斩",
+          "tickers": [
+            "NVDA",
+            "AMZN",
+            "META"
+          ],
+          "importance": 4,
+          "view": "利空",
+          "facts": "Reuters 12 月 15 日援引两位知情人士报道，英伟达已停止向中国客户发运多款符合美国出口规定的 AI 芯片，包括 L20、RTX Pro 5000、RTX Pro 6000D 等四款产品，并取消了原定 12 月的小批量 RTX Pro 5500 出货；暂停的原因与持续时间尚不清楚。这标志着英伟达自 2022 年以来依靠合规低性能产品维持中国业务的策略出现急剧转向。同日 FT 报道（多家媒体转述），英伟达允许亚马逊在提货后最长 364 天付款，Meta 为 90 天，涉及其最先进的 GPU，报道未披露具体芯片、金额、利息或折扣；英伟达 CFO 此前曾提到对“部分投资级客户的大型多季度协议”提供延长付款期限。据报道其应收账款周转天数已从 51 天升至 64 天。商务部长 Lutnick 将于 12 月 17 日出席参议院银行委员会听证。NVDA 收跌 3.56% 至 $119.22，为 2025 年 5 月以来最低收盘价，Yahoo Finance 称其市值较 10 月高点蒸发约一半。",
+          "impact_path": "（1）中国：主动暂停合规芯片出货 → 中国收入进一步趋近于零（此前 Q4 指引已假设中国数据中心收入为零，此次涉及工作站与推理卡等其他产品线），可能是为了在 Lutnick 听证前缓和政治压力，但也意味着中国市场长期流失；（2）账期：延长付款期限 → 应收账款上升、经营现金流转化率下降，相当于英伟达为大客户提供融资；这表明议价能力向自研芯片的大型云厂商转移，也引发市场对“需求需要靠信用支撑”的担忧。",
+          "magnitude": "受影响的中国产品线收入占比未披露，预计较小；账期变化不影响收入确认，但若扩大到更多客户，将显著拉低自由现金流与 ROIC，属于商业模式层面的变化（分析推断）。",
+          "priced_in": "股价已较高点下跌约一半，治理、政策与需求担忧已大量反映；但账期延长是新的信号，市场对其规模尚不清楚，短期仍可能继续施压。",
+          "guidance": "判断英伟达的核心已从“需求是否强劲”转为“需求的质量与政策风险”：关注下一份财报中的应收账款、经营现金流与客户集中度；若延长账期只限于亚马逊、Meta 等投资级客户且规模可控，影响有限；若扩展到新云或现金流较弱的客户，需显著下调估值。12 月 17 日听证若带来明确的政策框架（例如接受其租赁 + 核查方案），可能成为情绪拐点；在此之前不宜仅凭估值抄底。",
+          "watch": "12 月 17 日 Lutnick 听证；英伟达对暂停出货的官方说明；下一季财报的应收账款与现金流；S&P 评级结论。",
+          "sources": [
+            {
+              "title": "Reuters：EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5"
+            },
+            {
+              "title": "CNBC：Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+              "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+            },
+            {
+              "title": "CoinDesk：Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+              "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows"
+            },
+            {
+              "title": "TechSpot：Nvidia is offering Amazon and Meta \"buy now, pay later\" on tens of billions of dollars in AI chips",
+              "url": "https://www.techspot.com/news/114974-nvidia-offering-amazon-meta-buy-now-pay-later.html"
+            },
+            {
+              "title": "Yahoo Finance：Nvidia stock sinks further, erases 50% of its market cap value since October peak",
+              "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "MSFT",
+        "AAPL",
+        "GOOGL",
+        "AVGO",
+        "TSM",
+        "AMD",
+        "ORCL"
+      ]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": [
+        "LMT",
+        "RTX",
+        "NOC",
+        "GD",
+        "BA",
+        "LHX",
+        "HII",
+        "LDOS",
+        "PLTR",
+        "AVAV",
+        "KTOS",
+        "RKLB"
+      ]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": [
+        "WMT",
+        "COST",
+        "HD",
+        "MCD",
+        "KO",
+        "PG",
+        "NKE",
+        "SBUX",
+        "TGT",
+        "TJX"
+      ]
+    },
+    {
+      "key": "financials",
+      "events": [],
+      "institutions": [],
+      "quiet": [
+        "JPM",
+        "BAC",
+        "GS",
+        "MS",
+        "WFC",
+        "C",
+        "BRK-B",
+        "BLK",
+        "V",
+        "MA",
+        "SCHW",
+        "COIN"
+      ]
+    },
+    {
+      "key": "autonomy",
+      "overview": "BOTZ −0.20%：TSLA +1.00%、SYM +3.94%；PONY −7.67%、MBLY −5.83%、WRD −4.46%、UBER −4.35%、AUR −4.32%、NVDA −3.56%、GOOGL −1.51%、TER −0.96%。",
+      "events": [
+        {
+          "title": "欧盟成员国投票支持特斯拉“辅助驾驶”（原 FSD 监督版）全欧型式认证，欧委会预计 1 月正式通过；Uber 因 Cybercab 低价竞争担忧跌至 52 周新低",
+          "tickers": [
+            "TSLA",
+            "UBER"
+          ],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "欧盟机动车技术委员会 12 月 15 日以特定多数（至少 15 个成员国、代表至少 65% 人口）投票支持欧委会的决定草案，允许荷兰车辆管理局 RDW 授予特斯拉“辅助驾驶”（Tesla Assisted Driving，即欧洲版 FSD 监督版）欧盟范围的型式认证。特斯拉同意更名并接受限速相关条件（报道称 10% 的速度上限）。欧委会预计在 1 月正式通过决定，德国、法国、西班牙等国车主需等到那时；认证覆盖 HW4（AI4）及更新车型，HW3 车主仍被排除。特斯拉称将在欧委会公布批准后开始推送。TSLA 收涨 1.00% 至 $366.18。同日 Uber 收跌 4.35% 至 $57.61，创 52 周新低；Benzinga 等报道称社交媒体显示奥斯汀的特斯拉 Cybercab 报价明显低于 Uber，且欧盟批准可能扩大特斯拉在欧洲的影响力。Uber 此前已遭富国银行、MoffettNathanson、Arete 下调评级。",
+          "impact_path": "特斯拉：欧盟认证打开其第二大市场的 FSD 订阅收入（高毛利软件收入），并为未来在欧洲推出 Robotaxi 建立监管先例 → 提升软件收入预期与估值叙事；Uber：Robotaxi 以低价切入核心城市 → 单价与份额双重压力，且欧洲业务也可能受影响 → 估值从“平台垄断”向“竞争性市场”重估，Robotaxi 概念的小盘股（PONY、WRD、AUR）同步下跌，反映市场对“特斯拉一家独大”的担忧。",
+          "magnitude": "欧洲 FSD 订阅收入的规模取决于渗透率与定价（尚未公布），短期对特斯拉 EPS 影响有限，但属于结构性里程碑；对 Uber 而言，Cybercab 报价仅来自社交媒体，尚不能证明大规模价格战。",
+          "priced_in": "TSLA 在投票前一交易日已上涨 3.84%，当日仅涨 1%，利好已基本反映；Uber 已连续下跌，悲观预期较多反映，但新的竞争证据仍在积累。",
+          "guidance": "特斯拉：关注 1 月欧委会正式决定与推送后的订阅率，以及欧洲用户对限速条件的反应；其估值（远期市盈率约 160 倍）要求自动驾驶收入持续兑现。Uber：短期关键是验证 Cybercab 低价是否可持续（补贴还是成本优势），以及 Uber 能否接入更多自动驾驶合作方以保持需求入口地位；若 Waymo 与特斯拉的自有 App 单量快速增长，应继续下调对 Uber 美国出行业务的利润预期。",
+          "watch": "1 月欧委会正式决定与欧洲推送；特斯拉四季度交付数据（1 月初）；Cybercab 新城市上线与定价；Uber 四季度财报（2 月）中的出行单价与自动驾驶合作。",
+          "sources": [
+            {
+              "title": "CNBC：Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+              "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+            },
+            {
+              "title": "Electrek：Tesla wins EU-wide approval vote for Assisted Driving, formerly 'FSD'",
+              "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+            },
+            {
+              "title": "WSJ：Tesla Wins EU Approval for Assisted Driving Rollout",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2N5Q3JPamY4c3luS3hPNEdpRmdtamVINDNLb3ByREplMS1GNVczcGVjZlFFUXRmWHdCU0M4ZV9VVGtoN09Jbm1pNW1TT0s3amtuUzI1NzJVMjdRd1Faenl1X2dGR0VaYXV1d1VOOVB3RDVmY0c3M1FwSE44Z1JkTTRNYjRRVDFZM09xbDMwUWpNM3dOeTZHS2VMbVJOZ2hibXVTN2EyUEdnWjFa?oc=5"
+            },
+            {
+              "title": "Benzinga：Uber Stock Hits 52-Week Low Amid Tesla Cybercab Pricing Concerns",
+              "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64172923/uber-stock-hits-52-week-low-amid-tesla-cybercab-pricing-concerns"
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": [
+        "GOOGL",
+        "NVDA",
+        "MBLY",
+        "AUR",
+        "PONY",
+        "WRD",
+        "TER",
+        "SYM"
+      ]
+    }
+  ],
+  "risks": [
+    "通胀：核心 PPI 超预期，AI 硬件需求推高元件价格",
+    "估值与盈利：卖方开始下调 2027 年指数目标，JPMorgan 提示 2028 年可能出现温和盈利衰退",
+    "NVDA：暂停对华合规芯片出货、延长大客户账期，12 月 17 日 Lutnick 听证",
+    "UBER：Robotaxi 低价竞争证据增多，股价创 52 周新低",
+    "国防：板块普跌原因不明（有单一来源称 F-35 交付计划可能重新调整，未证实）"
+  ],
+  "opportunities": [
+    "TSLA：欧盟辅助驾驶认证落地，打开欧洲软件订阅收入",
+    "ORCL：财报后获重新定价，大型云客户合同降低集中度风险",
+    "指数回调约 10%：若核心通胀回落、盈利预期稳定，可视为逐步布局窗口"
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-17",
+      "event": "Lutnick 出席参议院银行委员会听证，涉及英伟达出口许可",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ]
+    }
+  ],
+  "self_check": [
+    {
+      "item": "是否逐一核查覆盖清单中每只股票？",
+      "ok": true,
+      "note": "60 只股票均已对照当日收盘涨跌和新闻线索核查。新闻数据最初在美东上午 11 点生成（定时任务延迟触发），已强制重建为收盘数据。"
+    },
+    {
+      "item": "是否覆盖当日市值较大或波动显著的公司？",
+      "ok": true,
+      "note": "国防股普跌（LMT −3.62%、LDOS −3.72%、NOC −2.80%、RTX −2.67%），仅有单一来源称 F-35 交付计划可能重新调整，未证实，未单独成事件；V −2.71%、MA −2.55%、COIN −4.64%、PONY −7.67%、MBLY −5.83% 未找到公司层面消息。甲骨文财报后上涨已在概览说明（财报事件见 12 月 14 日报告）。"
+    },
+    {
+      "item": "机构观点是否引用权威来源？",
+      "ok": true,
+      "note": "JPMorgan 与 Jefferies 的指数目标来自 Reuters/MarketWatch。"
+    },
+    {
+      "item": "是否严格限定在报告时间窗口内？",
+      "ok": true,
+      "note": "Reuters 与 FT 报道均发布于 12 月 15 日。"
+    },
+    {
+      "item": "是否把事实与分析判断清楚分开？",
+      "ok": false,
+      "note": "英伟达延长账期涉及的金额、利息未披露；Cybercab 报价低于 Uber 的说法来自社交媒体；欧洲辅助驾驶的限速条件细节以媒体报道为准。"
+    }
+  ]
+}
