@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-17",
+  "window": "2026-12-16 16:00 ET 收盘后 → 2026-12-17 收盘及盘后",
+  "headline": "芯片股史诗级反弹：英伟达 +11.8%、纳指 +4.1%；美光盘后超预期仍跌；欧洲央行跟进加息",
+  "summary": "美股全面大涨：标普 +3.19% 至 7,196.60，纳指 +4.14%，道指 +2.21%，VIX 跌 14% 至 20.4。英伟达涨 11.75%，创下 11 月黄仁勋复职以来最大单日涨幅，SMH +8.33%、AMD +11.6%、博通 +7.9%、台积电 +7.1%；驱动因素是“特朗普愿向中国出口更多芯片”的预期延续，以及 Anthropic 约 170 亿美元购芯融资的后续发酵，而非 Lutnick 的听证。Lutnick 在参议院称英伟达已向中国出售 12.7 万颗 H200，并预计前 Megaspeed 高管将很快被起诉。美光盘后公布营收 636 亿美元、指引 680 亿美元，均超预期，但股价盘后跌逾 5%，说明 AI 硬件已进入“好于预期仍不够”的阶段。利率方面，欧洲央行加息至 2.75%、英国央行 5:4 意外按兵不动，克利夫兰联储 Hammack 称 2027 年还需“再加几次”，10 年期收益率升至 4.97%，TLT −1.3%。国防股跑输（ITA +1.97%），众议院否决 2027 财年 NDAA；耐克盘后公布营收下滑 11%、大中华区 −29%。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "风险资产全面反弹：SPY +3.30%、QQQ +4.45%、IWM +2.47%；但长端利率同步上行，10 年期收益率升至 4.97%，TLT −1.30%。美元指数回落 0.53% 至 106.06（UUP −0.52%），黄金 +2.07%（GLD +1.22%）。今天的上涨由芯片股贡献，并非利率环境改善：全球央行仍在加息，1 月 FOMC 加息概率维持在八成以上。",
+      "events": [
+        {
+          "title": "欧洲央行加息至 2.75%、英国央行 5:4 意外按兵不动；Hammack 称 2027 年还需“再加几次”，初请失业金降至 18.1 万",
+          "tickers": ["TLT", "SPY", "QQQ", "IWM", "GLD", "UUP"],
+          "importance": 4,
+          "view": "利空",
+          "facts": "欧洲央行将存款利率上调 25 个基点至 2.75%，是 2026 年第三次加息，与预期一致。英国央行以 5:4 维持 4% 不变，四名委员主张加息；此前市场计入超过 80% 的加息概率，声明称“最早 2 月”可能再加息。克利夫兰联储主席 Hammack 在 LinkedIn 发文称，委员会“需要在 2027 年再加息几次”才能及时实现目标，她倾向于小幅、渐进的加息。美国截至 12 月 12 日当周首次申领失业金降至 18.1 万（预期约 19.5 万），持续申领增加 3 万至 168.3 万；分析人士提示，近期网络攻击可能导致数据申报不完整。费城联储制造业现状指数降至 2.3，连续第四个月下降，但新订单升至 21.5。10 年期美债收益率升至 4.97%。",
+          "impact_path": "全球同步加息 → 海外利率上行，削弱美债的相对吸引力 → 美国长端利率难以回落，压制成长股估值倍数，对 TLT 直接利空。英国央行推迟加息、欧洲央行如期加息，使美元相对欧元的利差优势收窄，美元走弱，利好黄金。初请数据偏强，但受网络攻击干扰，可信度打折扣，市场对 1 月加息的定价并未松动。",
+          "magnitude": "结构性：联储点阵图显示 18 位官员中 17 位预计 2027 年至少再加息 50 个基点，Hammack 的表态与此一致。若 2027 年至少再加 50 个基点，政策利率区间将从目前的 4.00–4.25% 升至 4.50–4.75% 或更高。对股市而言，这是估值倍数的天花板，而非盈利的直接冲击。",
+          "priced_in": "债市已基本反映：10 年期升至 4.97%、TLT 跌 1.3%，与加息预期一致。股市则明显忽视了利率：标普大涨 3.2% 的同时收益率上行，说明当天是空头回补和芯片情绪推动的反弹。若收益率继续逼近 5%，这种背离难以持续。",
+          "guidance": "把今天的反弹视为超跌后的情绪修复，而非宏观拐点。若 10 年期收益率站稳 5% 以上，且 1 月加息被确认，SPY/QQQ 的估值倍数仍会承压，反弹更适合用来调整仓位结构而非追高；若下一次 PCE 等通胀数据明显降温，加息预期回落，才是利率敏感资产（TLT、IWM）重新评估的窗口。初请数据受网络攻击干扰，未来两周的劳动力数据应打折看待。",
+          "watch": "12 月 18 日日本央行议息结果；下一次 PCE 通胀数据；1 月 FOMC 会议前联储官员的表态；10 年期收益率能否守住 5% 以下。",
+          "sources": [
+            {"title": "CNBC：欧洲央行跟进加息，英国央行意外按兵不动", "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"},
+            {"title": "investingLive：Hammack 称 2027 年还需再加息几次", "url": "https://investinglive.com/central-banks/fed-s-hammack-sees-a-few-more-rate-hikes-in-2027-as-concerns-over-inflationary-mindset-grow/"},
+            {"title": "MLQ：初请失业金降至 18.1 万，费城联储指数降至 2.3", "url": "https://mlq.ai/news/us-jobless-claims-fall-to-181000-again-as-philly-fed-index-slips-to-23/"},
+            {"title": "CNBC：网络攻击干扰失业金申领与发放", "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": []
+    },
+    {
+      "key": "tech",
+      "overview": "科技股全面暴涨：XLK +5.71%、SMH +8.33%。英伟达 +11.75% 收 $137.77，AMD +11.60%，博通 +7.87%，台积电 +7.10%，甲骨文 +6.75%，Alphabet +5.23%，微软 +4.00%；苹果仅 +0.66%。驱动因素是芯片出口放宽的预期和 AI 融资需求的回暖。盘后美光财报超预期但股价下跌，给明天的芯片股情绪带来不确定性。",
+      "events": [
+        {
+          "title": "英伟达 +11.75%，创黄仁勋复职以来最大单日涨幅；Lutnick 听证称已向中国售出 12.7 万颗 H200，预计 Megaspeed 前高管将被起诉",
+          "tickers": ["NVDA", "AMD", "AVGO", "TSM"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "英伟达收涨 11.75% 至 $137.77，为 11 月 23 日黄仁勋复职以来最大单日涨幅；周二收盘时股价较 10 月历史高点低约 50%。分析人士认为涨势并非直接由 Lutnick 的证词引起，而是延续了中方关于“特朗普愿向中国出口更多芯片”的表态，以及 Anthropic 与高盛、Apollo、Blackstone 洽谈约 170 亿美元购芯融资的报道（报道称英伟达将为约 25% 的交易提供支持，Anthropic 未置评）。商务部长 Lutnick 在参议院银行委员会听证三个多小时：他表示中国在禁令解除后并未购买 H20，但英伟达已向中国出售 12.7 万颗 H200 用于社交媒体、电商等非军事用途；他称“我不认为”黄仁勋知道 Megaspeed 在走私芯片，并预计 Megaspeed 前高管 Alice Huang 将被起诉。参议员质问商务部为何直到上月才将 Megaspeed 列入实体清单，民主党首席议员沃伦指责其放松了出口管制。",
+          "impact_path": "中国市场预期改善 + AI 客户融资渠道打开 → 英伟达数据中心需求的下行风险下降 → 前期因治理丑闻和需求担忧被压缩的估值倍数修复。AMD、博通、台积电作为同一供应链共同受益。但听证会也显示，国会两党对出口管制放松高度不满：若立法收紧，H200 对华销售可能被叫停。",
+          "magnitude": "短期估值修复为主：英伟达较 10 月高点仍低约 40%。12.7 万颗 H200 按每颗数万美元估算，约为数十亿美元级别，相对英伟达的数据中心营收规模不大；对华政策的真正影响在于是否扩大到更先进的芯片，目前白宫未确认，Blackwell 和 Rubin 仍不在许可范围内。",
+          "priced_in": "反应偏充分甚至过度：两天累计涨幅超过 15%，而基本面上没有新的确定性信息。白宫未证实对华出口放宽，Anthropic 融资仍在洽谈，NY 总检察长调查与可能的起诉尚未落地。当天的涨幅更多来自空头回补。",
+          "guidance": "把这轮反弹视为对前期过度悲观的修正，而非新一轮上涨周期的开始。若白宫正式确认扩大对华出口许可，或 Anthropic 融资落地，英伟达的需求预期有望进一步上修；若国会推动立法收紧出口，或 Megaspeed 案牵涉英伟达本身，治理风险将重新压制估值。对 AMD、台积电而言，同样需要区分情绪反弹和订单兑现。",
+          "watch": "白宫对 Trump–习近平晚宴表态的正式说明；Megaspeed 相关起诉进展；Anthropic 约 170 亿美元融资是否落地；2027 年 1 月 10 日中美贸易休战到期。",
+          "sources": [
+            {"title": "NPR：Lutnick 参议院听证要点", "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"},
+            {"title": "PBS：Lutnick 听证实时更新", "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"},
+            {"title": "CNBC：Lutnick 证词实时更新", "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"},
+            {"title": "Quartz：英伟达创黄仁勋复职以来最大涨幅", "url": "https://qz.com/nvidia-stock-anthropic-chip-talks-huang-gain-121726"}
+          ]
+        },
+        {
+          "title": "美光 FQ1 营收 636 亿美元、指引 680 亿美元，均超预期，HBM 2027 年售罄，但盘后股价跌逾 5%",
+          "tickers": ["NVDA", "AMD"],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "美光 2027 财年第一季度营收约 636.1 亿美元（LSEG 预期约 621.2 亿美元），调整后每股收益 $39.93（预期约 $38.34），非 GAAP 毛利率 87.0%（指引 86.25%）。第二季度营收指引 680 亿美元 ±15 亿美元，毛利率约 87%。管理层称本季度是 2027 财年毛利率的低点，并预计 2027 年 HBM 行业市场规模约增长两倍，接近 2,000 亿美元；会议报道称其 HBM 2027 年已售罄。财报发布前，富国银行将美光评级下调至“平配”，目标价从 $1,400 降至 $860。美光盘后跌逾 5%。",
+          "impact_path": "HBM 售罄且毛利率高达 87% → 存储是 AI 加速器中议价能力最强的环节 → 英伟达、AMD 的 GPU 物料成本上升，供给受 HBM 约束。另一方面，美光对 2027 年 HBM 市场规模的判断，侧面证实了下游 AI 加速器需求的持续性。",
+          "magnitude": "对英伟达和 AMD 的影响是间接的：需求信号偏正面，但成本和供给约束偏负面。股价超预期仍下跌是市场情绪的重要信号：AI 硬件链已进入“好于预期不足以支撑上涨”的阶段，估值扩张空间有限。",
+          "priced_in": "美光财报前五个交易日已上涨约 20%、全年上涨约 200%，超预期幅度不足以支撑股价。对英伟达和 AMD 来说，美光盘后下跌可能拖累明天的芯片股情绪，抵消当天部分涨幅。",
+          "guidance": "把美光的需求判断（HBM 2027 年售罄、市场规模约增长两倍）作为 AI 加速器需求的领先指标，它对英伟达和 AMD 的中期需求是正面验证；但若 HBM 价格持续上涨，需关注英伟达和 AMD 的毛利率是否受到挤压。若明天芯片股因美光回落，可观察英伟达能否守住当天涨幅的一半，以判断反弹的持续性。",
+          "watch": "12 月 18 日芯片股开盘对美光的反应；英伟达和 AMD 下一季财报中的毛利率指引；HBM 合同价格走势。",
+          "sources": [
+            {"title": "CNBC：美光营收增长逾三倍，超预期但股价下跌", "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"},
+            {"title": "美光 FQ1 2027 财报会议预备发言稿", "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"}
+          ]
+        }
+      ],
+      "institutions": [
+        {"firm": "Wells Fargo", "ticker": "NVDA", "action": "目标价 $250 → $200，维持增持", "detail": "同时下调多只芯片股目标价，并在财报前将美光下调至“平配”（目标价 $1,400 → $860），将 AMD 和博通列入 2027 年首选芯片股。", "url": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html"},
+        {"firm": "Morgan Stanley", "ticker": "MSFT", "action": "列为 2027 年软件股首选", "detail": "理由是 Azure 增速加快和企业级 AI 的采用。", "url": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html"},
+        {"firm": "Goldman Sachs", "ticker": "ORCL", "action": "目标价 $206 → $184，维持买入", "detail": "仍看好甲骨文，但下调目标价。", "url": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html"}
+      ],
+      "quiet": ["MSFT", "AAPL", "GOOGL", "AMZN", "META", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "overview": "军工板块跑输大盘：ITA +1.97%，传统主承包商基本持平（LMT +0.75%、RTX −0.01%、NOC +0.43%、GD +0.08%），资金在风险偏好回升时流向芯片和成长股。高弹性品种走强：AVAV +8.47%、PLTR +6.47%、RKLB +5.50%。众议院否决 2027 财年 NDAA，但对 2027 年的拨款影响有限；欧洲（尤其是德国）的采购潮继续为美国防务公司提供订单。",
+      "events": [
+        {
+          "title": "雷神获德国 19 亿美元合同生产车载 Patriot 火力单元；德国议会批准约 207 亿欧元军购包",
+          "tickers": ["RTX"],
+          "importance": 3,
+          "view": "利好",
+          "facts": "RTX 旗下雷神公司宣布获得 19 亿美元合同，为德国生产新的车载 Patriot 火力单元，升级发射器、雷达和交战控制系统的供电，以提高机动性；欧洲制造商将参与系统设计、主要部件和最终集成。德国议会预算委员会批准了总额约 207 亿欧元（约 222 亿美元）的一揽子军购项目，其中包括 Patriot 系统的替换载具。此前，北约采购机构已向雷神与 MBDA 德国的合资公司 COMLOG 授予 24.2 亿欧元的 Patriot 拦截弹合同，覆盖德国、荷兰、西班牙和瑞典。",
+          "impact_path": "欧洲防空需求 → 雷神 Patriot 系统订单 → backlog 增加，国际订单的利润率通常高于美国国内合同 → 支撑 RTX 中期营收能见度。",
+          "magnitude": "19 亿美元约占 RTX 年营收的 2% 左右，单笔影响有限；重要性在于德国约 207 亿欧元的采购包和 Patriot 拦截弹合同，体现欧洲防空需求的持续性，属于结构性利好。",
+          "priced_in": "RTX 当天收平（−0.01%），市场几乎没有反应：一方面德国 Patriot 需求已被市场预期，另一方面资金当天流向芯片股。消息本身偏正面但不改变估值逻辑。",
+          "guidance": "若欧洲 Patriot 订单持续落地，且 RTX 在下季财报中确认导弹 backlog 增长，可视为对防务业务的进一步验证；若 Pratt 发动机（GTF）问题再次扩大，仍可能抵消防务业务的正面贡献。",
+          "watch": "RTX 2026 年第四季度财报中的导弹 backlog 与 book-to-bill；德国其他军购项目的合同授予。",
+          "sources": [
+            {"title": "Reuters（Investing.com 转载）：雷神获德国 19 亿美元 Patriot 合同", "url": "https://www.investing.com/news/stock-market-news/rtxs-raytheon-to-make-patriot-fire-units-for-germany-in-19-billion-deal-5093145"},
+            {"title": "The Defense Post：雷神为德国生产车载 Patriot 火力单元", "url": "https://thedefensepost.com/2026/12/17/raytheon-patriot-fire-units-germany/"}
+          ]
+        },
+        {
+          "title": "众议院以 205:216 否决 2027 财年 NDAA，民主党要求加入限制对伊朗战争的条款",
+          "tickers": ["LMT", "RTX", "NOC", "GD", "HII", "LHX"],
+          "importance": 3,
+          "view": "中性",
+          "facts": "众议院在暂停规则程序下以 205:216 否决 H.R. 11244（2027 财年国防授权法），该程序需三分之二多数且不允许修正案；此前一项让法案进入议程的程序规则也以 212:216 失败，四名共和党人与全体民主党人一同反对。主要分歧是法案未包含限制总统对伊朗战争的条款。众议院军事委员会主席 Rogers 表示，没有 NDAA，军人危险津贴等将无法上调。众议院议长约翰逊要求议员保持 72 小时内返回的准备；若本届国会未能通过，下届民主党多数可能在 1 月重写。",
+          "impact_path": "NDAA 是授权法，不直接拨款 → 短期国防支出由持续决议（到 2027 年 3 月 19 日）维持 → 对主承包商营收无直接冲击。但 NDAA 包含多年期采购授权（如潜艇、弹药多年期合同）和政策条款，推迟会影响新项目启动和多年期合同签订的节奏。",
+          "magnitude": "短期影响有限；若拖到新一届国会，民主党多数可能缩减或改写法案，对造船（GD、HII）和导弹多年期采购的不确定性上升。",
+          "priced_in": "市场基本没有反应：主承包商当天基本持平。市场已习惯 NDAA 年底拖延，且拨款路径由持续决议维持。",
+          "guidance": "把 NDAA 失败视为程序性风险而非预算削减信号。若年内参众两院就伊朗条款达成妥协并通过法案，不确定性消除；若拖到 1 月由民主党多数重写，需关注多年期采购授权（潜艇、弹药）是否被削减，这对 GD、HII 和导弹供应商的长期订单能见度更重要。",
+          "watch": "参议院和众议院是否在年内再次表决；2027 年 3 月 19 日持续决议到期前的全年拨款进展。",
+          "sources": [
+            {"title": "MeriTalk：众议院否决 2027 财年 NDAA", "url": "https://www.meritalk.com/articles/house-rejects-fy-2027-ndaa-senate-path-remains-uncertain/"},
+            {"title": "众议院军事委员会主席 Rogers 就 NDAA 投票失败的声明", "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6797"},
+            {"title": "众议员赵美心声明：H.R. 11244 以 205:216 未获通过", "url": "https://chu.house.gov/media-center/press-releases/rep-chu-votes-no-final-fy2027-ndaa"}
+          ]
+        },
+        {
+          "title": "Rocket Lab 完成对 Iridium 约 80 亿美元收购，比原计划提前约半年",
+          "tickers": ["RKLB"],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "Rocket Lab 宣布于 12 月 17 日完成对 Iridium 的收购，Iridium 股东每股获得 27 美元现金加 0.4 股 Rocket Lab 股票。FCC 于 12 月 15 日批准该交易；此前公司文件预计在 2027 年中完成交割。Iridium 成为 Rocket Lab 子公司，将从纳斯达克退市，约 17.75 亿美元的定期贷款仍未偿还。Rocket Lab 由此获得 Iridium 的 66 颗低轨卫星星座和超过 262 万活跃用户。RKLB 收涨 5.50%。",
+          "impact_path": "Rocket Lab 从“发射 + 卫星制造”扩展到“运营星座 + 订阅收入” → 获得稳定的经常性现金流，但承接债务并增发股票 → 每股收益稀释，资产负债表杠杆上升。",
+          "magnitude": "结构性：Iridium 的订阅收入将显著提高 Rocket Lab 收入中的经常性部分；稀释幅度取决于 Iridium 流通股数，约 17.75 亿美元的定期贷款将计入合并报表。",
+          "priced_in": "股价在交割前已因稀释担忧下跌（12 月 16 日 −5.66%），交割当天反弹 5.5%，说明不确定性消除带来的修复。整合风险和稀释已部分反映。",
+          "guidance": "若 Rocket Lab 在首份合并财报中给出清晰的协同效应目标和去杠杆路径，可视为估值重估的起点；若 Neutron 火箭进度延误叠加整合成本，杠杆上升可能压制估值。关注 Iridium 订阅收入的增长能否覆盖新增利息支出。",
+          "watch": "Rocket Lab 首份合并财报中的协同效应与杠杆指引；Neutron 火箭首飞进度。",
+          "sources": [
+            {"title": "Rocket Lab 新闻稿：完成 Iridium 收购", "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"},
+            {"title": "GlobeNewswire：Rocket Lab 完成 Iridium 收购", "url": "https://www.globenewswire.com/news-release/2026/12/17/3423577/0/en/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations.html"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["BA", "LDOS", "PLTR", "AVAV", "KTOS"]
+    },
+    {
+      "key": "consumer",
+      "overview": "消费板块跑输：XLY +1.79%、XLP +0.34%，必选消费股（KO −0.38%、PG −0.51%）在风险偏好回升时被卖出。耐克盘后公布财报，营收和每股收益均不及预期，大中华区大幅下滑，但维持全年指引。",
+      "events": [
+        {
+          "title": "耐克 FQ2 营收 110.2 亿美元、同比 −11%，大中华区 −29%，营收与每股收益均不及预期，维持全年指引",
+          "tickers": ["NKE"],
+          "importance": 4,
+          "view": "利空",
+          "facts": "耐克 2027 财年第二季度（截至 11 月 30 日）营收 110.2 亿美元，同比下降 11%（预期约 111 亿美元），每股收益 $0.37（预期约 $0.38–0.39）。大中华区营收下降 29% 至 10.1 亿美元，剔除汇率影响下降 32%，对零售商的批发销售下降 39%。北美和 EMEA 也下滑。毛利率提升 20 个基点至 40.8%，营业利润下降 18% 至 8.2 亿美元。库存 75 亿美元，同比下降 3%。中国税率从 20.7% 升至 31.5%，部分因为中国递延所得税资产计提估值准备。耐克维持全年指引：营收高个位数下滑。CEO Elliott Hill 表示，产品创新和消费者触达的进展需要时间才能体现在整体业绩上，公司优先考虑收入质量而非规模。",
+          "impact_path": "大中华区持续大幅下滑 + 北美、EMEA 同时下滑 → 营收下降，营业利润降幅大于营收 → 转型时间线延长，估值倍数难以修复。毛利率小幅改善和库存下降显示清库存接近尾声，是少数正面信号。",
+          "magnitude": "结构性：大中华区营收约占总营收的 9%，下降 29% 说明本土品牌竞争压力加剧，难以在短期内逆转。维持全年指引避免了更坏情形，但转型时间表已被市场推迟到 2028 财年。",
+          "priced_in": "盘后反应温和（跌幅约 0.2%–2.4%），说明低预期已基本反映：耐克今年股价已下跌约一半，期权市场预期财报后波动约 8%。维持全年指引是避免股价进一步下跌的关键。",
+          "guidance": "把本季度视为“没有更坏”，而非拐点。若下一季度北美营收转正、批发订单回升，可视为转型初步见效；若大中华区继续以 20% 以上的速度下滑，且毛利率因促销再度承压，需进一步下调对 2028 财年利润恢复的预期。估值便宜本身不构成买入理由，需等待营收增速的拐点信号。",
+          "watch": "2027 年 3 月耐克 FQ3 财报中的北美营收增速和大中华区降幅；春季订货会的批发订单情况。",
+          "sources": [
+            {"title": "耐克新闻稿：2027 财年第二季度业绩", "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"},
+            {"title": "CNBC：耐克营收与每股收益不及预期，所有主要市场下滑", "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"},
+            {"title": "StockAnalysis：耐克营收下降 11%，大中华区下降 29%", "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "overview": "金融股跟随大盘反弹：XLF +2.03%，MS +3.99%、WFC +3.65%、JPM +3.04%、BAC +2.97%，COIN +7.28%（比特币回升 3.4% 至约 4.55 万美元）。银行股此前已连续 11 个交易日下跌并进入熊市，摩根大通策略师称银行股的定价“像是衰退即将来临”。今天的反弹属于超跌修复，没有基本面新信息。",
+      "events": [],
+      "institutions": [
+        {"firm": "JPMorgan", "ticker": "WFC", "action": "上调至增持，目标价 $92", "detail": "认为富国银行是银行板块困难时期的最佳选择。", "url": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html"}
+      ],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW", "COIN"]
+    },
+    {
+      "key": "autonomy",
+      "overview": "自动驾驶与机器人板块跟随风险偏好反弹：BOTZ +3.89%，特斯拉 +3.43%，泰瑞达 +7.37%，Aurora +6.98%。特斯拉 Robotaxi 在 Round Rock 发生事故后暂停服务，但股价未受影响。",
+      "events": [
+        {
+          "title": "特斯拉 Cybercab 撞上高速护栏后暂停 Round Rock Robotaxi 服务，上线仅两周",
+          "tickers": ["TSLA", "GOOGL"],
+          "importance": 2,
+          "view": "利空",
+          "facts": "据 Electrek 报道，一辆特斯拉 Cybercab 于 12 月 15 日撞上高速公路护栏端头，特斯拉随后暂停了德州 Round Rock 和 Pflugerville 的 Robotaxi 服务，App 显示这些区域“服务受阻”；特斯拉未发布正式说明，也未公布恢复时间。另据 Electrek 分析，特斯拉称其 Robotaxi 车队 310 万英里零伤亡，但按 Waymo 的统计口径应计入两起伤亡事故，每百万英里 0.64 起，接近 Waymo 的 0.63 起；不过 Waymo 的数据基于 3.39 亿英里无人驾驶里程，样本量远大于特斯拉。特斯拉股价当天上涨 3.43%。",
+          "impact_path": "安全事故 → 服务暂停，扩张节奏放缓 → 监管审查风险上升（特斯拉正在申请加州无人驾驶测试许可） → Robotaxi 商业化时间表可能推迟，而 Robotaxi 是特斯拉估值的核心支撑。对 Alphabet（Waymo）而言，竞争对手扩张受阻相对有利。",
+          "magnitude": "单次事故影响有限，属于一次性事件；但若安全数据争议引发监管关注，可能延缓特斯拉在加州等地的审批进度，影响是结构性的。",
+          "priced_in": "市场基本忽略：特斯拉当天上涨 3.43%，跟随大盘反弹。若后续出现更多事故或监管调查，可能补跌。",
+          "guidance": "把这次事故作为特斯拉 Robotaxi 安全记录的观察点。若服务短期内恢复且没有新的事故，影响可以忽略；若 NHTSA 或德州监管部门介入调查，或加州 DMV 审批因此放缓，需下调对特斯拉 Robotaxi 规模化时间表的预期。对 Waymo，竞争对手受阻相对有利，但影响不足以改变 Alphabet 的估值逻辑。",
+          "watch": "Round Rock 服务何时恢复；NHTSA 或德州监管部门是否介入；加州 DMV 对特斯拉无人驾驶测试许可申请的审批进度。",
+          "sources": [
+            {"title": "Electrek：特斯拉 Robotaxi 在 Round Rock 事故后暂停服务", "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"},
+            {"title": "Electrek：按 Waymo 口径，特斯拉 Robotaxi 应计入两起伤亡事故", "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "芯片股：两天大涨缺乏确定性支撑，白宫尚未证实对华出口放宽；若国会立法收紧，或 Megaspeed 案牵涉英伟达本身，NVDA、AMD 可能回吐涨幅。美光超预期仍下跌，也提示 AI 硬件链估值扩张空间有限。",
+    "利率：全球央行同步加息，10 年期收益率逼近 5%；若 1 月 FOMC 加息被确认，成长股和小盘股（QQQ、IWM）的估值倍数承压。",
+    "国防：NDAA 若拖到新一届国会由民主党多数改写，多年期采购授权（潜艇、弹药）存在被削减风险，影响 GD、HII。",
+    "消费：耐克大中华区下滑 29%，转型时间表推迟；若北美营收未见拐点，估值修复无从谈起。",
+    "Robotaxi：特斯拉安全事故和数据统计争议可能引发监管审查，延缓加州审批。"
+  ],
+  "opportunities": [
+    "若白宫正式确认扩大对华芯片出口许可，或 Anthropic 约 170 亿美元融资落地，英伟达需求预期有望进一步上修。",
+    "若欧洲防空订单持续落地，RTX 的导弹业务 backlog 能见度提升，当前股价尚未反映德国采购潮的增量。",
+    "若下一次 PCE 等通胀数据降温，加息预期回落，TLT 和 IWM 等利率敏感资产将迎来重新评估的窗口。"
+  ],
+  "calendar": [
+    {"date": "2026-12-18", "event": "日本央行议息结果", "tickers": ["UUP", "TLT"]},
+    {"date": "2026-12-18", "event": "芯片股对美光财报的开盘反应", "tickers": ["NVDA", "AMD"]},
+    {"date": "2027-01-10", "event": "中美贸易休战协议到期", "tickers": ["NVDA", "AMD", "AAPL", "TSM"]},
+    {"date": "2027-03-19", "event": "持续决议到期，国防拨款需要全年法案", "tickers": ["LMT", "RTX", "NOC", "GD", "HII"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "对 AVAV（+8.47%）、PLTR（+6.47%）等大涨个股未找到窗口内的公司级新信息，Hegseth 的无人机扩张计划于 12 月 15 日宣布，不属本报告窗口。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": "英伟达、AMD、博通、台积电已覆盖；美光、耐克财报已覆盖。"},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "均来自 CNBC 汇总的分析师观点。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "众议院 NDAA 表决发生在 12 月 16 日晚间，Round Rock 事故报道发布于 12 月 16 日收盘后，均在窗口内。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": ""}
+  ]
+}
