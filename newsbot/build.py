@@ -13,7 +13,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import config, fetch, market, summarize, translate
-from .trading_calendar import ET, is_trading_day, latest_trading_day, news_window
+from .trading_calendar import ET, is_trading_day, latest_trading_day, news_window, session_closed
 
 log = logging.getLogger("newsbot")
 WEB_DIR = Path(__file__).resolve().parent.parent / "web"
@@ -95,6 +95,9 @@ def main(argv=None) -> int:
     day = args.date or latest_trading_day(datetime.now(ET))
     if not is_trading_day(day):
         log.error("%s is not an NYSE trading day", day)
+        return 2
+    if not session_closed(day, datetime.now(ET)):
+        log.error("%s has not closed yet; building now would record intraday prices", day)
         return 2
 
     site = Site(args.site_dir)

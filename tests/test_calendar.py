@@ -22,6 +22,10 @@ def test_latest_trading_day():
     assert latest_trading_day(datetime(2026, 10, 27, 8, 0, tzinfo=ET)) == date(2026, 10, 26)
     assert latest_trading_day(datetime(2026, 11, 1, 12, 0, tzinfo=ET)) == date(2026, 10, 30)  # Sunday
     assert latest_trading_day(datetime(2026, 11, 26, 18, 0, tzinfo=ET)) == date(2026, 11, 25)  # Thanksgiving
+    # Mid-session (a delayed scheduled run) must not pick today: prices would be intraday.
+    assert latest_trading_day(datetime(2026, 12, 15, 11, 1, tzinfo=ET)) == date(2026, 12, 14)
+    assert latest_trading_day(datetime(2026, 12, 15, 16, 10, tzinfo=ET)) == date(2026, 12, 14)
+    assert latest_trading_day(datetime(2026, 12, 15, 16, 30, tzinfo=ET)) == date(2026, 12, 15)
 
 
 def test_window_spans_weekend():

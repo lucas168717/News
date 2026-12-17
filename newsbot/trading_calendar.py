@@ -77,11 +77,24 @@ def previous_trading_day(d: date) -> date:
     return d
 
 
+# Regular close is 16:00 ET; wait a little longer so closing prices have settled.
+# Early-close days (13:00) are covered too, since this is later.
+CLOSE_SETTLED = time(16, 30)
+
+
+def session_closed(day: date, now: datetime) -> bool:
+    """True once `day`'s session is over and its closing prices are final."""
+    return now.astimezone(ET) >= datetime.combine(day, CLOSE_SETTLED, ET)
+
+
 def latest_trading_day(now: datetime) -> date:
-    """Most recent trading day whose regular session has started by `now`."""
-    now_et = now.astimezone(ET)
-    d = now_et.date()
-    if is_trading_day(d) and now_et.time() >= time(9, 30):
+    """Most recent trading day whose session has closed by `now`.
+
+    A day still in session is never returned: data built mid-session would show
+    intraday prices, and a built day is not rebuilt automatically.
+    """
+    d = now.astimezone(ET).date()
+    if is_trading_day(d) and session_closed(d, now):
         return d
     return previous_trading_day(d)
 
