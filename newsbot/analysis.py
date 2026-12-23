@@ -40,7 +40,8 @@ def context(day: str) -> str:
         lines.append(f"新闻窗口（美东）：{report['window']['start']} → {report['window']['end']}")
         lines.append("\n## 指数与板块")
         for q in report["market"] + report["sectors"]:
-            lines.append(f"- {q['name']} ({q['symbol']}): {q['close']} ({q['change_pct']:+.2f}%)")
+            chg = f"{q['change_pct']:+.2f}%" if q.get("change_pct") is not None else "涨跌缺失"
+            lines.append(f"- {q['name']} ({q['symbol']}): {q['close']} ({chg})")
     else:
         lines.append("（未找到当日新闻数据，需全部依靠检索）")
     for cat in config.CATEGORIES:

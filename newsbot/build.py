@@ -13,7 +13,9 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import config, fetch, market, summarize, translate
-from .trading_calendar import ET, is_trading_day, latest_trading_day, news_window, session_closed
+from .trading_calendar import (
+    ET, is_trading_day, latest_trading_day, news_window, previous_trading_day, session_closed,
+)
 
 log = logging.getLogger("newsbot")
 WEB_DIR = Path(__file__).resolve().parent.parent / "web"
@@ -59,14 +61,14 @@ class Site:
             shutil.copy(path, out / path.name)
 
 
-def build_report(day: date) -> dict:
+def build_report(day: date, prev_closes: dict[str, float] | None = None) -> dict:
     start, end = news_window(day)
     log.info("trading day %s, window %s -> %s", day, start.isoformat(), end.isoformat())
     buckets = fetch.collect(start, end)
-    quotes = market.snapshot(config.MARKET_SYMBOLS, day)
-    sectors = market.snapshot(config.SECTOR_SYMBOLS, day)
+    quotes = market.snapshot(config.MARKET_SYMBOLS, day, prev_closes)
+    sectors = market.snapshot(config.SECTOR_SYMBOLS, day, prev_closes)
     tickers = sorted({t for stocks in config.COVERAGE.values() for t, _, _ in stocks})
-    coverage_quotes = {q["symbol"]: q for q in market.snapshot([(t, t) for t in tickers], day)}
+    coverage_quotes = {q["symbol"]: q for q in market.snapshot([(t, t) for t in tickers], day, prev_closes)}
     sections, digest = summarize.summarize(day.isoformat(), buckets, quotes + sectors)
     translated = translate.translate_sections(sections)
     return {
@@ -107,7 +109,8 @@ def main(argv=None) -> int:
         return 0
     if not summarize.enabled():
         log.info("ANTHROPIC_API_KEY not set: using machine-translated headlines instead of Claude summaries")
-    report = build_report(day)
+    prev_closes = market.recorded_closes(site._read(f"{previous_trading_day(day).isoformat()}.json"))
+    report = build_report(day, prev_closes)
     if not any(s["items"] for s in report["sections"]):
         log.error("no news fetched for %s; keeping the site unchanged", day)
         return 1
