@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-23",
+  "window": "2026-12-22 16:00 ET 收盘后 → 2026-12-23 收盘及盘后",
+  "headline": "核心 PCE 升至 3.4% 的三年高位，1 月加息概率约 85%；中美贸易休战延长至 2027 年 7 月，芯片股反弹",
+  "summary": "标普 500 +0.82% 至 7,378.44，纳指 +1.14%，道指 +0.65% 收于 50,106，首次站上 5 万点；VIX 跌至 15.68。11 月核心 PCE 同比 3.4%，为三年来最高，略高于 3.3% 的预期；但多数报道称核心环比 +0.2%，低于预期的 +0.3%。CME FedWatch 显示 1 月加息概率约 85%，10 年期收益率维持在 5.03%。美国贸易代表格里尔和财长贝森特宣布，中美贸易休战延长六个月至 2027 年 7 月 10 日。不过路透报道，中国正考虑以更大范围的稀土出口限制回应芯片出口管制法案。特朗普对《华尔街日报》表示，该法案可能让芯片股“大幅下跌”，并“很可能引发大规模贸易战”，但仍未表态是否签署。芯片股反弹，SMH +1.76%：英伟达 +4.36%，博通 +2.75%，AMD +2.52%。据《纽约时报》报道，SpaceX 明年将采购约 2,500 亿美元英伟达芯片。WTI 原油跌 3.8% 至约 $81，起因是特朗普称“没有立即”对伊朗采取新军事行动的计划。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "风险偏好回升：SPY +0.79%、QQQ +1.21%、IWM +0.45%、VIX −9.6%。10 年期收益率 5.03%（+0.3%），TLT 基本持平（+0.01%）；美元指数 +0.21%（UUP +0.24%）；GLD +0.49%。WTI −3.8% 至约 $81。三季度 GDP 终值维持年化 4.3% 不变；11 月新屋销售降至四年多来的低点。明天提前收盘，周五圣诞节休市。",
+      "events": [
+        {
+          "title": "11 月核心 PCE 同比升至 3.4%，为三年来最高，环比则低于预期；1 月加息概率升至约 85%",
+          "tickers": ["TLT", "SPY", "QQQ", "IWM", "GLD", "UUP"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "商务部数据显示，11 月核心 PCE 物价指数同比上涨 3.4%，高于 10 月的 3.3% 和道琼斯调查的 3.3% 预期，为三年来最高；整体 PCE 同比 3.8%，高于 3.7% 的预期，10 月数据上修至 3.9%。多数报道称核心 PCE 环比 +0.2%（预期 +0.3%），整体环比 +0.1%，汽油价格下跌拉低了整体通胀。三季度 GDP 终值维持年化 4.3% 不变。数据公布后，CME FedWatch 显示 1 月加息 25 个基点的概率约为 85%，前一天为 82.7%，一个月前为 63.2%。美联储 12 月 9 日已将利率上调至 4.00%–4.25%，下次会议为 1 月 26–27 日。Pantheon Macroeconomics 认为这一读数仍太高，美联储 1 月不会暂停，但其判断 11 月可能是核心 PCE 的峰值。",
+          "impact_path": "同比读数创新高 → 巩固 1 月加息预期 → 短端利率和美元获得支撑，10 年期维持在 5% 以上，长久期资产（TLT）和高估值成长股承压。另一面，环比低于预期 + 汽油下跌 → 通胀动能可能见顶，若后续几个月环比持续在 0.2% 左右，市场会开始押注“加息一次后暂停”。",
+          "magnitude": "影响中等：结果与预期大体一致，没有改变市场对 1 月加息的定价（概率仅上升约 2 个百分点）。真正的分歧在于 2027 年加息的次数：若环比回落趋势确立，1 月很可能是本轮最后一次加息。",
+          "priced_in": "基本已反映：数据公布后 10 年期收益率仅从 5.024% 小幅升至约 5.036%，股市全天上涨，说明市场更看重环比放缓而非同比创新高。",
+          "guidance": "把“同比走高、环比放缓”视为通胀可能见顶的早期信号，但不足以改变 1 月加息的判断。若 1 月中旬公布的 12 月 CPI 环比仍在 0.2% 左右，TLT 和小盘股（IWM）可能迎来修复；若环比重新加速至 0.3% 以上，市场将开始押注多次加息，10 年期可能继续上行，高估值科技股的估值压力会加大。在 1 月 FOMC 之前，保持久期中性，避免押注降息。",
+          "watch": "1 月初 12 月非农就业；1 月中旬 12 月 CPI；1 月 26–27 日 FOMC 会议及会后声明的措辞。",
+          "sources": [
+            {"title": "CNBC：美联储偏好的通胀指标显示核心通胀升至三年高位", "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"},
+            {"title": "Startup Fortune：核心 PCE 升至 3.4%，1 月加息概率上升", "url": "https://startupfortune.com/core-pce-inflation-hits-34-in-november-a-three-year-high-and-january-hike-odds-climb/"},
+            {"title": "路透：美国三季度 GDP 增速维持 4.3% 不变", "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0h5ODBlNHNoQWJOcnNlYTU3OUEyek05SHhVQ3JQQkRVcC1ENFVwSU16dGxUdmQwak1FTUVrUHZadVlwbjJIYmpvcWp1ekhLX0tqQm5mbTR0Wk5IYnIxRVptd1IzMHc0cGhlQ2lLdkNhMnJ4SFg4b2hjS2liMURpLXg2V2d3MXhSa3hFSVhB?oc=5"}
+          ]
+        },
+        {
+          "title": "中美贸易休战延长六个月至 2027 年 7 月 10 日，但中国据报考虑以稀土出口限制回应芯片法案",
+          "tickers": ["SPY", "QQQ", "IWM"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "美国贸易代表格里尔和财长贝森特发表联合声明，宣布中美同意将 2025 年 10 月达成的釜山协议（贸易休战）延长六个月，从原定的 2027 年 1 月 10 日延至 7 月 10 日，称此举“避免对经济造成不必要的冲击”。休战期间双方维持较低的关税水平，并放宽包括中国稀土产品在内的出口限制。同一天，路透援引知情人士报道，中国正考虑实施更大范围的稀土出口限制，甚至可能全面禁止出口，以回应国会通过的芯片出口管制法案；选项之一是将管制扩大到含有中国稀土的外国半导体设备。报道称北京尚未作出决定。中国目前仅对 17 种稀土元素中的 7 种实行出口许可管理。特朗普仍未表态是否签署该法案。",
+          "impact_path": "休战延长 → 2027 年上半年关税大幅上升的尾部风险下降，有利于对华供应链敞口较大的硬件、零售和工业公司。但稀土报道显示，芯片法案可能成为休战的破坏因素：若特朗普签署法案、中国以稀土限制反制，休战的实际价值会被削弱，受影响的将是依赖稀土的半导体设备、国防和电动车供应链。",
+          "magnitude": "休战延长消除了一个确定的 1 月风险节点，属于实质性利好；稀土反制仍是“考虑中”，但一旦落地，影响范围可能超过 2025 年那一轮（当时曾冲击汽车和国防供应链）。两者的净效果取决于特朗普对法案的决定。",
+          "priced_in": "市场更看重休战延长：标普和纳指当天上涨，稀土矿商股票大涨（Critical Metals 涨约 16%），说明市场开始为稀土风险定价，但主要指数尚未反映反制的可能性。",
+          "guidance": "把特朗普是否签署芯片法案作为未来几周最关键的政策变量。若特朗普否决或拖延，中美关系有望在休战框架下维持稳定，可适当降低对华敞口相关的风险折价；若特朗普签署且中国宣布稀土限制，需重新评估半导体设备、国防（导弹、电子）和电动车供应链的风险，届时休战延长的意义会大打折扣。跟踪中国商务部对稀土的具体表态。",
+          "watch": "特朗普对芯片出口管制法案的签署或否决；中国商务部对稀土出口管制的正式公告；ASML 等盟友厂商的游说进展。",
+          "sources": [
+            {"title": "CNBC：中美在特朗普考虑 AI 芯片出口法案之际将贸易休战延长六个月", "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"},
+            {"title": "CNBC：AI 芯片管制等待特朗普决定，中国据报考虑报复", "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjJPLU51d3JfTFRWa1J3STRhNFVDelFwdENJcXBSbjljVHAzRXRXV2F2UEFoR2NmU1ZIeVd5bkNFWEVpcUw4blZFdTA4TWlWVGthQkJNMm81RlAySjNKdmhTVUE0enVPZ0tmRHR4cm1jT1lRbmN4ck0tMmNGMnlGdGxXT1U3eDTSAYwBQVVfeXFMUEs5TkNfb3JYNEh4TmxzTjhDWDhuV2l3Yi1zLTRJSVlUVkJrc0VwZjVYS2RXVFJzOFNyVGVORFNlZEpKQ2NnN0lReFpNLVkxQ29YVmsyNlI1NU9ZaWFJREpaR2tVZWxRc1drX1NscVpyQllTNUNSdll5SHpGdm9zOEZ3SjF2ckJtTDdsMjc?oc=5"},
+            {"title": "Forbes：中国据报考虑禁止稀土出口，特朗普对 AI 芯片法案表示怀疑", "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": []
+    },
+    {
+      "key": "tech",
+      "overview": "科技股反弹：XLK +1.26%、SMH +1.76%。英伟达 +4.36% 收 $140.81，博通 +2.75%，AMD +2.52%，台积电 +0.80%；微软、苹果、亚马逊小幅上涨，Alphabet、Meta、甲骨文小幅下跌。Anthropic 涨约 10.9%，Jefferies 和花旗重申买入。",
+      "events": [
+        {
+          "title": "特朗普称芯片出口法案可能让芯片股“大幅下跌”、“很可能引发大规模贸易战”，市场解读为可能不签署，芯片股反弹",
+          "tickers": ["NVDA", "AMD", "AVGO", "TSM"],
+          "importance": 4,
+          "view": "分歧",
+          "facts": "特朗普 12 月 22 日接受《华尔街日报》采访时表示，芯片法案“可能让这些股票大幅下跌，这对我们不利，因为我们在制造芯片”；被问及是否签署时只说“再看看”。周三凌晨 2 点后，他又给《华尔街日报》发短信称，该法案会伤害经济，“很可能引发大规模贸易战，甚至更糟”。该法案在参议院以一致同意、在众议院以 331 比 0 通过。另据 CNBC，ASML 计划游说反对该法案中要求盟友设备商对齐美国管制的条款。英伟达 +4.36%、博通 +2.75%、AMD +2.52%，部分收复前一天的跌幅。",
+          "impact_path": "特朗普公开表达反对 → 否决或拖延签署的概率上升 → Blackwell 对华禁售写入法律的风险下降 → 前一天被定价的下行风险部分回吐。但两院的投票结果均远超推翻否决所需的三分之二；新一届国会 1 月 3 日开幕，若特朗普在本届国会休会期间不签署，法案可能因“搁置否决”失效，需在新国会重新提交。",
+          "magnitude": "影响较大但方向未定：特朗普的表态是迄今对法案最明确的负面信号，但白宫并未正式宣布否决。如果法案生效，英伟达和 AMD 的中国市场选择权将被法律封死；如果被否决，国会与白宫的对抗可能在新国会延续。",
+          "priced_in": "部分反映：费城半导体指数前一天下跌 4.57%，当天只收复了一部分。英伟达 $140.81 仍低于法案通过前的水平。",
+          "guidance": "在特朗普作出决定前，把芯片股的波动视为政策二元事件，避免在单一方向上重仓。若特朗普否决或不签署（搁置否决），英伟达和 AMD 可能进一步收复失地，届时关注新一届国会是否重新提交；若特朗普签署，前一天的下跌逻辑重新成立，并叠加中国稀土反制的风险。博通的中国敞口相对较小，定制芯片需求更多来自美国云厂商，受法案的直接影响小于英伟达和 AMD。",
+          "watch": "特朗普的签署期限与正式表态；中国稀土反制的进展；ASML 游说的结果；新一届国会对芯片法案的处理。",
+          "sources": [
+            {"title": "CNBC：特朗普据报警告 AI 芯片出口管制可能引发“大规模贸易战”", "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"},
+            {"title": "The Hill：特朗普警告芯片出口法案可能让股票“大幅”下跌", "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"},
+            {"title": "CNBC：ASML 计划游说反对针对英伟达的美国 AI 芯片法案", "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"}
+          ]
+        },
+        {
+          "title": "《纽约时报》：SpaceX 明年将采购约 2,500 亿美元英伟达芯片，约占英伟达预计营收的三分之一，并享受远超其他客户的返利",
+          "tickers": ["NVDA"],
+          "importance": 3,
+          "view": "分歧",
+          "facts": "《纽约时报》报道，SpaceX 预计 2027 年采购约 2,500 亿美元的英伟达芯片，约为英伟达预计约 7,000 亿美元营收的三分之一。报道称，在最近某些季度，英伟达给予 SpaceX 的返利超过其他所有客户的总和，SpaceX 的部分采购价格低于标准价格，且获得更快的交付和维修服务。英伟达发言人对报道的部分内容提出异议，称公司并未对马斯克替换其芯片的尝试表达担忧，并表示已建成数据中心的公司会获得优先供货。报道还称，马斯克在测试 AMD、Groq 和 Cerebras 的芯片，并探索自研 AI 芯片。2,500 亿美元的数字来自单一消息来源，报道未披露返利的具体规模。",
+          "impact_path": "两个方向：（1）需求面：单一客户 2,500 亿美元的采购规模支撑英伟达 2027 年营收预期，降低市场对 AI 资本开支见顶的担忧；（2）质量面：客户集中度过高，且返利条款意味着这部分营收的毛利率低于平均水平；马斯克同时测试替代芯片，议价能力强。叠加此前关于英伟达为客户提供融资担保的报道，市场会更关注英伟达营收的“质量”。",
+          "magnitude": "若数字属实，影响显著：一个客户占三分之一营收在大型科技公司中极为罕见，任何订单变动都会直接影响英伟达的业绩。但数字来自单一信源，且英伟达未确认。",
+          "priced_in": "当天股价上涨 4.36%，主要由芯片法案的政策预期驱动，难以分离 SpaceX 报道的单独影响。",
+          "guidance": "把这则报道视为英伟达营收集中度风险的提示，而不是单纯的需求利好。若英伟达下一季财报披露的单一客户占比显著上升，或毛利率因返利下降，需要下调对盈利质量的评估；若 SpaceX 的订单得到确认且毛利率保持稳定，则支撑 2027 年的营收预期。关注 SpaceX 测试 AMD 芯片的进展，这可能成为 AMD 的潜在增量。",
+          "watch": "英伟达下一季财报中的客户集中度和毛利率；SpaceX 对 AMD 等替代芯片的采购动向；英伟达对报道的进一步回应。",
+          "sources": [
+            {"title": "Seeking Alpha：据报 SpaceX 明年将采购 2,500 亿美元英伟达芯片", "url": "https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year?feed_item_type=news"},
+            {"title": "The Next Web：《纽约时报》称英伟达给 SpaceX 的返利超过其他所有客户的总和", "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"}
+          ]
+        }
+      ],
+      "institutions": [
+        {"firm": "UBS", "ticker": "NVDA", "action": "重申买入", "detail": "认为英伟达股价在 2027 年将“稳步走高”。", "url": "https://www.cnbc.com/2026/12/23/wednesdays-biggest-street-analyst-calls.html"},
+        {"firm": "Erste Group", "ticker": "AVGO", "action": "从持有上调至买入", "detail": "认为博通增速快于同行，估值却低于行业平均水平。", "url": "https://finance.yahoo.com/technology/ai/articles/erste-upgrades-broadcom-stock-buy-202253067.html"}
+      ],
+      "quiet": ["MSFT", "AAPL", "GOOGL", "AMZN", "META", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "events": [],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW", "COIN"]
+    },
+    {
+      "key": "autonomy",
+      "events": [],
+      "institutions": [],
+      "quiet": ["TSLA", "GOOGL", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "芯片：若特朗普签署出口管制法案，而中国以稀土限制反制，半导体设备、国防和电动车供应链将同时承压，休战延长的意义会大打折扣。",
+    "宏观：核心 PCE 同比创三年新高，若 12 月 CPI 环比重新加速，市场可能开始押注多次加息，10 年期收益率进一步上行。",
+    "英伟达：SpaceX 单一客户可能占营收约三分之一，且享受大额返利，营收集中度和毛利率存在风险。"
+  ],
+  "opportunities": [
+    "若特朗普否决或不签署芯片法案，英伟达、AMD 可能进一步收复失地。",
+    "若后续通胀数据确认环比放缓，市场可能押注美联储“加息一次后暂停”，TLT 和小盘股可能迎来修复。"
+  ],
+  "calendar": [
+    {"date": "2026-12-24", "event": "美股提前收盘（12 月 25 日圣诞节休市）", "tickers": ["SPY"]},
+    {"date": "2027-01-03", "event": "民主党控制的新一届国会开幕；芯片法案若未签署可能需重新提交，NDAA 待重新处理", "tickers": ["NVDA", "AMD", "GD", "HII"]},
+    {"date": "2027-01-26", "event": "FOMC 会议（1 月 26–27 日），加息概率约 85%", "tickers": ["TLT", "SPY", "QQQ", "IWM"]},
+    {"date": "2027-03-19", "event": "临时拨款法案到期", "tickers": ["LMT", "RTX", "GD"]},
+    {"date": "2027-07-10", "event": "延长后的中美贸易休战到期", "tickers": ["NVDA", "AMD", "AAPL", "TSM"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "国防、消费、金融、自动驾驶板块未找到达到事件标准的新闻。Waymo 在加州面临 250 万美元的拟议罚款（涉及未成年人乘车），对 Alphabet 影响很小；特斯拉遭遇一起致命事故诉讼，属于持续存在的诉讼风险；均未列为事件。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": ""},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": ""},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "特朗普接受《华尔街日报》采访是在 12 月 22 日，报道和后续短信在本窗口内；上一份报告未涉及。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": "核心 PCE 环比读数各家报道不一（多数为 +0.2%，Quartz 报道为 +0.3%）。2,500 亿美元的 SpaceX 采购数字来自单一信源。"}
+  ]
+}
