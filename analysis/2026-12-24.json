@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-24",
+  "window": "2026-12-23 16:00 ET 收盘后 → 2026-12-24 收盘（13:00 ET 提前收盘）",
+  "headline": "特朗普改口称将签署芯片出口管制法案，芯片股走弱；平安夜半日交易美股普涨",
+  "summary": "平安夜半日交易，标普 500 +0.71% 至 7,430.93，11 个板块全部上涨；道指 +0.86% 至 50,539，纳指 +0.63%，VIX 降至 14.82。10 年期收益率持平于 5.03%，美元指数 −0.29%，比特币 +4.5%，Coinbase +3.55%。当天唯一重要的事件是：特朗普对 NBC 表示不会否决国会一致通过的芯片出口管制法案，“法案送到我这里就签”，扭转了他前一天“可能引发大规模贸易战”的说法。芯片股随之走弱：SMH −0.67%、AMD −1.34%、泰瑞达 −2.67%、台积电 −0.50%、博通 −0.32%；英伟达收窄早盘涨幅，收涨 0.72%，ASML 收跌约 1.5%。周五圣诞节休市。",
+  "sectors": [
+    {
+      "key": "macro",
+      "events": [],
+      "institutions": [],
+      "quiet": ["SPY", "QQQ", "IWM", "TLT", "GLD", "UUP"]
+    },
+    {
+      "key": "tech",
+      "overview": "平台型科技股上涨：微软 +1.40%、Alphabet +1.21%、苹果 +0.95%、Meta +0.91%、甲骨文 +1.88%。芯片股走弱：AMD −1.34%、台积电 −0.50%、博通 −0.32%，英伟达 +0.72%（收窄早盘涨幅），SMH −0.67%。",
+      "events": [
+        {
+          "title": "特朗普表示将签署芯片出口管制法案、不会否决，扭转前一天的“贸易战”警告；中国外交部重申将“坚决反制”",
+          "tickers": ["NVDA", "AMD", "TSM", "AVGO"],
+          "importance": 4,
+          "view": "利空",
+          "facts": "特朗普 12 月 24 日在佛罗里达通过电话对 NBC 新闻表示：“我认为这是一项可能带来很多问题的法案，但我会签署它，我不会否决。”他说法案“一送到我这里”就会签署，并称“我认为没有必要，但我不会否决，我们可以接受”，同时表示“我们和中国的关系很好，我和习主席的关系很好”。就在前一天，他还对《华尔街日报》表示，该法案“很可能引发大规模贸易战”。法案此前在参议院以一致同意、在众议院以 331 比 0 通过，截至收盘尚未签署。中国外交部称，该法案严重背离两国元首达成的共识，若美方继续推进，中方将“采取坚决反制措施”。据 NBC 报道，ASML 收跌约 1.5%，Marvell、英特尔、应用材料、Arm、美光和 AMD 均收跌，英伟达收窄早盘涨幅后小幅收涨。巴伦周刊报道，稀土类股票在特朗普表态后反弹。",
+          "impact_path": "特朗普承诺签署 → 前一天“可能否决或搁置”的市场预期被推翻 → 法案生效的确定性大幅提高：Blackwell 对华禁售写入法律，ASML、东京电子等盟友设备商须对齐美国管制 → 中国反制（包括此前报道的稀土出口限制）的概率上升，刚刚延长至 2027 年 7 月的贸易休战面临考验。直接受影响的是中国敞口较大的 AMD 和半导体设备链；英伟达的业绩指引已不含中国大陆数据中心营收，直接影响相对有限。",
+          "magnitude": "政策层面的不确定性基本消除，剩下的变量是中国的反制。前一天芯片股的反弹建立在“可能不签署”的预期上，这一预期已被推翻；但半日交易、成交清淡，市场的完整反应可能要到下周才会显现。若中国以稀土限制反制，影响将波及半导体设备、国防和电动车供应链。",
+          "priced_in": "尚未充分反映：半日交易成交清淡，SMH 仅跌 0.67%，英伟达仍收涨；12 月 22 日法案细节公布时，费城半导体指数曾跌 4.57%。稀土股反弹说明市场开始重新为中国反制的风险定价。",
+          "guidance": "把法案生效作为基准情景，下一个关键变量是中国的反制。若中国的反制局限于外交表态或针对个别公司的调查，芯片股可能在消化后企稳；若中国宣布稀土出口限制（尤其是涉及含中国稀土的外国半导体设备），需重新评估 AMD、台积电和设备链的风险，并关注贸易休战是否会因此动摇。英伟达的直接营收影响有限，但估值仍受治理折价和监管风险压制。下周第一个完整交易日是检验市场真实反应的窗口。",
+          "watch": "特朗普正式签署法案的时间；中国商务部、外交部的具体反制措施（尤其是稀土）；ASML、东京电子的回应；下周一（12 月 28 日）芯片股的表现。",
+          "sources": [
+            {"title": "NBC News：特朗普将签署出口管制法案，尽管有所保留", "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"},
+            {"title": "Axios：特朗普称将签署打击芯片出口的法案", "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"},
+            {"title": "The Hill：特朗普称将签署芯片出口法案，尽管有贸易战风险的警告", "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"},
+            {"title": "巴伦周刊：特朗普承诺签署芯片出口法案后稀土股反弹", "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUlFsbW9aTmttaUY4dTR4X0JHbFV3N24zSDlicUN5enNBMTNfdW5CYWRFOXV2UFZUd3hmWHRnSDVOZWM0MjZJYkR6R2FncGJiNDFSRWNOWWNVRzhyOGhGWFZsOG43Z2c3Q3RBM1BkdzFaR2ROcHVGSFhZTkllZUlDTjRoYlVXWWJpZ2c?oc=5"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["MSFT", "AAPL", "GOOGL", "AMZN", "META", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "events": [],
+      "institutions": [],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW", "COIN"]
+    },
+    {
+      "key": "autonomy",
+      "events": [],
+      "institutions": [],
+      "quiet": ["TSLA", "GOOGL", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "芯片：法案生效基本确定，中国的反制（尤其是稀土出口限制）是下一个风险点，可能波及半导体设备、国防和电动车供应链，并考验刚延长的贸易休战。",
+    "宏观：10 年期收益率维持在 5% 以上，市场预计美联储 1 月加息，假期后若数据偏强，估值压力可能重新出现。"
+  ],
+  "opportunities": [
+    "若中国的反制局限于外交表态，芯片股在政策不确定性消除后可能企稳。"
+  ],
+  "calendar": [
+    {"date": "2026-12-25", "event": "圣诞节休市", "tickers": ["SPY"]},
+    {"date": "2027-01-03", "event": "民主党控制的新一届国会开幕，NDAA 待重新处理", "tickers": ["GD", "HII", "LMT"]},
+    {"date": "2027-01-26", "event": "FOMC 会议（1 月 26–27 日）", "tickers": ["TLT", "SPY", "QQQ", "IWM"]},
+    {"date": "2027-03-19", "event": "临时拨款法案到期", "tickers": ["LMT", "RTX", "GD"]},
+    {"date": "2027-07-10", "event": "延长后的中美贸易休战到期", "tickers": ["NVDA", "AMD", "AAPL", "TSM"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "平安夜半日交易，除芯片法案外未找到达到事件标准的新闻。Coinbase（+3.55%）随比特币上涨；伯克希尔将达美航空持股增至 10% 以上，对 BRK-B 影响很小。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": ""},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": "当日无重要的评级变动。"},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "12 月 23 日公布的初请失业金数据早于本窗口起点，未纳入。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": "截至收盘法案尚未签署；稀土股当天的涨跌各家报道不一，正文只引用巴伦周刊“反弹”的说法。"}
+  ]
+}
