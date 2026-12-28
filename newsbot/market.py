@@ -17,7 +17,7 @@ def quote(symbol: str, name: str, day: date, prev_closes: dict[str, float] | Non
     """Latest close on or before `day` and its change from the previous trading day's close.
 
     Yahoo sometimes returns a null daily close for a session. When the bar before the
-    latest one is not the previous trading day, the change is taken from `prev_closes`
+    latest one is older than the previous trading day, the change is taken from `prev_closes`
     (closes recorded when that day was built) or left out, never measured across the gap.
     """
     try:
@@ -34,7 +34,7 @@ def quote(symbol: str, name: str, day: date, prev_closes: dict[str, float] | Non
     if len(bars) < 2:
         return None
     (bar_day, close), (prev_day, prev) = bars[-1], bars[-2]
-    if prev_day != previous_trading_day(bar_day):
+    if prev_day < previous_trading_day(bar_day):  # a missing session; weekend bars (crypto) are fine
         prev = (prev_closes or {}).get(symbol)
         log.warning("quote %s: no %s close from Yahoo; %s", symbol, previous_trading_day(bar_day),
                     "using the recorded close" if prev else "change left out")

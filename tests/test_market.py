@@ -44,3 +44,10 @@ def test_recorded_closes_only_takes_that_days_closes():
     }
     assert market.recorded_closes(report) == {"^GSPC": 7318.07, "NVDA": 134.93}
     assert market.recorded_closes(None) == {}
+
+
+def test_symbols_that_trade_on_weekends_use_the_prior_bar(monkeypatch):
+    # Bitcoin has a Sunday bar; Monday's change is from Sunday, not a "missing" Friday.
+    _patch(monkeypatch, [(date(2026, 12, 24), 90.0), (date(2026, 12, 27), 100.0), (date(2026, 12, 28), 95.0)])
+    q = market.quote("BTC-USD", "BTC", date(2026, 12, 28))
+    assert q["change_pct"] == -5.0
