@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-29",
+  "window": "2026-12-28 16:00 ET 收盘后 → 2026-12-29 收盘及盘后",
+  "headline": "全球债市抛售、7 年期美债拍卖创三年来最弱，10 年期收益率盘中触及 5.10%；Google 披露 Gemini 模型代码被盗",
+  "summary": "标普 500 −0.34% 至 7,393.40，连续第二天下跌；纳指 −0.61%，道指基本持平。MarketWatch 指出道指和标普出现 2025 年 4 月以来首次“死亡交叉”。全球债市遭抛售，德国、法国、英国、日本国债收益率同步上升；美国 10 年期收益率盘中升至 5.10%，收于约 5.06%。440 亿美元 7 年期国债拍卖需求疲弱：尾差为三年来最大，投标倍数 2.30 为 2021 年以来最低。美元指数 +0.36%，黄金 −1.30%，WTI −1.4% 至约 $79。芯片股再度走弱，SMH −1.74%：美光跌约 4.5%，因五角大楼将中国存储芯片厂商长鑫存储移出“中国军事企业”清单；英伟达 −1.23%，台积电 −1.56%，博通 −1.52%。Google 向 SEC 披露，攻击者在圣诞期间盗取了两个 Gemini 4 模型的代码，Alphabet −1.59%，网络安全股上涨。纽约联邦法官叫停 Coinbase、Kalshi 的单只股票永续合约交易，BTIG 将 Coinbase 目标价下调 29%。周三公布 12 月 FOMC 会议纪要。",
+  "sectors": [
+    {
+      "key": "macro",
+      "overview": "SPY −0.31%、QQQ −0.58%、IWM −0.24%；TLT −0.28%；UUP +0.47%；GLD −1.45%。10 年期收益率收于约 5.06%，盘中最高 5.10%。日元走弱至约 162.75 兑 1 美元。",
+      "events": [
+        {
+          "title": "全球债市抛售，7 年期美债拍卖创三年来最弱，10 年期收益率盘中升至 5.10%",
+          "tickers": ["TLT", "SPY", "QQQ", "IWM", "GLD", "UUP"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "12 月 29 日，美国 10 年期国债收益率盘中最多上升 8 个基点至 5.10%，为三周多来最高，此前一天收于约 5.02%；德国 10 年期升至 3.316%，法国升至 4.768%，英国约 5.12%，日本国债收益率也大幅上升，日元走弱至约 162.75 兑 1 美元。报道将抛售归因于周一 2 年期和 5 年期国债拍卖需求疲弱，以及市场对 2027 年各国创纪录发债规模的担忧；分析师认为这是全球实际利率的普遍上升，而非美国特有的通胀问题。当天下午，财政部 440 亿美元 7 年期国债拍卖的中标收益率为 4.985%，较发行前收益率 4.970% 高出 1.5 个基点，为 2023 年 12 月以来最大的尾差；投标倍数约 2.30，为 2021 年 12 月以来最低；间接投标人仅获配 50.5%，为 2021 年 2 月以来最低。这是今年最后一次附息国债拍卖。12 月 FOMC 会议纪要将于周三公布。",
+          "impact_path": "国债拍卖需求疲弱 → 投资者要求更高的期限溢价才肯持有长债 → 长端收益率上行，与美联储加息预期叠加，压低股票估值，尤其是高估值科技股和小盘股。美元走强、黄金下跌，说明市场把这次抛售视为利率上升而非避险。",
+          "magnitude": "中等：单日 8 个基点的盘中波动不算极端，但三次拍卖（2 年期、5 年期、7 年期）连续疲弱，加上全球债市同步走弱，说明长债的买盘正在变薄。若 2027 年初的再融资和新发债继续遇冷，10 年期可能有效突破 5.10%。",
+          "priced_in": "部分反映：股市只是温和下跌，10 年期收益率收盘时回落到 5.06% 左右。但期限溢价的上升往往是渐进的，单日价格不足以反映结构性的需求变化。",
+          "guidance": "把拍卖结果作为长端利率的领先信号。若 1 月的新发债拍卖继续出现大幅尾差，或 10 年期收盘有效站上 5.10%，需要降低长久期资产（TLT）和高估值成长股的配置；若拍卖需求恢复，且 FOMC 纪要显示美联储倾向“加息一次后观望”，长端利率可能回落。周三的会议纪要是短期关键：关注美联储官员对 2027 年加息次数的讨论。",
+          "watch": "12 月 30 日 FOMC 会议纪要；1 月初的国债拍卖结果；10 年期能否守住 5.10%；日本、欧洲的长端利率走势。",
+          "sources": [
+            {"title": "CNBC：长端国债收益率上升，标普 500 连续两天下跌", "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"},
+            {"title": "Financialmarkets.com：美联储纪要公布前 10 年期美债收益率接近 5.1%，德法英国债收益率同步上升", "url": "https://www.financialmarkets.com/article/the-10-year-treasury-yield-neared-51-ahead-of-the-feds-minutes-german-french-and"},
+            {"title": "Longbridge：440 亿美元 7 年期美债拍卖需求疲弱，尾差创三年新高", "url": "https://longbridge.com/en/news/310007578"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": []
+    },
+    {
+      "key": "tech",
+      "overview": "科技股普跌：XLK −0.62%、SMH −1.74%。甲骨文 −2.08%、Alphabet −1.59%、台积电 −1.56%、博通 −1.52%、AMD −1.48%、英伟达 −1.23%、Meta −0.97%；苹果、亚马逊基本持平。美光跌约 4.5%，因五角大楼将长鑫存储移出“中国军事企业”清单，市场担心存储芯片价格竞争加剧。",
+      "events": [
+        {
+          "title": "Google 向 SEC 披露：攻击者利用员工凭证在圣诞期间盗取了两个 Gemini 4 模型的代码",
+          "tickers": ["GOOGL"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "Alphabet 在提交给 SEC 的文件中披露，攻击者利用一名员工的凭证进入云测试环境，并于 12 月 24 日和 25 日复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个模型版本的代码，安全团队随后封锁了访问。文件没有估计对业务的影响，也没有说明被盗代码的数量，但称“没有发现模型被篡改、内部人员参与，或客户、用户、训练数据遭未授权访问的迹象”。Google 还表示，已观察到多起试图访问、蒸馏或窃取 Google 及其他 AI 公司模型代码的行为。路透称，这是硅谷大型公司首次公开披露 AI 技术被盗。SentinelOne 的 Juan Andres Guerrero-Saade 表示，若“模型代码”指的是推理系统，问题不算严重；若是模型权重，则令人担忧。Alphabet 盘中跌近 2%，收跌 1.59%；Okta、Akamai、Fortinet 等网络安全股上涨。",
+          "impact_path": "两个层面：（1）竞争层面：若被盗的是模型权重或关键训练代码，竞争对手可能借此缩小与 Gemini 的差距，削弱 Google 在模型层的领先优势；（2）信任层面：Google Cloud 向企业客户销售 AI 和安全服务，自身发生泄露会影响企业客户对其安全能力的信任。另外，此事可能促使监管机构和国会加强对前沿 AI 模型安全的要求，提高所有大模型公司的合规成本。",
+          "magnitude": "目前难以评估：关键在于被盗的是推理代码还是模型权重，Google 尚未说明。Google 强调客户和训练数据未受影响，短期财务影响可能有限；若后续披露被盗内容涉及模型权重，或被盗模型在外部出现，影响会显著扩大。",
+          "priced_in": "部分反映：Alphabet 跌 1.59%，跌幅略大于纳指，市场在等待更多细节。",
+          "guidance": "关注 Google 是否进一步披露被盗内容的性质。若确认只涉及推理代码，可视为一次性的安全事件；若涉及模型权重，需重新评估 Gemini 的竞争优势和 Google Cloud 企业 AI 业务的风险。对整个行业而言，此事可能加快前沿模型安全立法，House 民主党已要求马斯克、Amodei、Altman、扎克伯格 2 月出席听证。",
+          "watch": "Google 对被盗内容的进一步披露；是否有执法机构介入及攻击者身份；国会对 AI 模型安全的立法动向；Google Cloud 的企业客户反应。",
+          "sources": [
+            {"title": "CNBC：Google 称攻击者在网络入侵中盗取了 Gemini AI 模型的代码", "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"},
+            {"title": "NBC News：Google 称黑客在数据泄露中盗取了两个 Gemini AI 模型的代码", "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960"}
+          ]
+        }
+      ],
+      "institutions": [],
+      "quiet": ["NVDA", "MSFT", "AAPL", "AMZN", "META", "AVGO", "TSM", "AMD", "ORCL"]
+    },
+    {
+      "key": "defense",
+      "events": [],
+      "institutions": [],
+      "quiet": ["LMT", "RTX", "NOC", "GD", "BA", "LHX", "HII", "LDOS", "PLTR", "AVAV", "KTOS", "RKLB"]
+    },
+    {
+      "key": "consumer",
+      "events": [],
+      "institutions": [],
+      "quiet": ["WMT", "COST", "HD", "MCD", "KO", "PG", "NKE", "SBUX", "TGT", "TJX"]
+    },
+    {
+      "key": "financials",
+      "overview": "金融股基本持平：XLF −0.02%。Coinbase −1.71%，摩根士丹利 −0.69%，高盛 −0.46%。",
+      "events": [
+        {
+          "title": "纽约联邦法官暂停 CFTC 对单只股票永续合约的批准，Coinbase、Kalshi 须在七天内停止相关交易",
+          "tickers": ["COIN"],
+          "importance": 3,
+          "view": "利空",
+          "facts": "纽约联邦地区法官 Lorna Schofield 12 月 29 日暂停了 CFTC 11 月 3 日对单只股票永续合约的批准，涉及 Kalshi、Coinbase 和 Kraken 旗下的 Bitnomial，三家平台须在七天内停止提供这类合约。法官认为，这类合约更像“基于证券的互换”而非证券期货，CFTC 很可能无权批准：根据《商品交易法》，证券期货必须有固定交割日，而永续合约没有到期日。起诉方是资本市场联盟协会（CMAA），成员包括 Cboe 和 Citadel Securities。命令仅针对单只股票永续合约，未提及 ETF，也没有说明已有头寸如何处理。这类合约上线仅数周。Coinbase 股价在裁决后下跌约 2%，收跌 1.71%；同日 BTIG 将其目标价下调 29%。",
+          "impact_path": "裁决切断了 Coinbase 将业务从加密资产扩展到美股衍生品的一条重要路径 → 短期失去一个新的交易收入来源 → 更重要的是，法院对 CFTC 权限的质疑意味着，同类产品今后可能需要 SEC 监管，监管路径更长、成本更高。这与 Coinbase 近期的黑客事件、加密资产价格疲软叠加，进一步压制市场情绪。",
+          "magnitude": "对短期营收影响较小：产品上线仅数周，贡献有限。影响主要在于增长预期：单只股票永续合约是 Coinbase“万能交易所”战略的一部分，若最终被认定为需由 SEC 监管的互换，这条增长路径可能长期受阻。",
+          "priced_in": "部分反映：股价当天下跌 1.71%，叠加圣诞黑客事件，Coinbase 已连续四个月下跌，接近 52 周低点。",
+          "guidance": "关注 Coinbase 和 Kalshi 是否上诉，以及 CFTC 和 SEC 的回应。若上诉成功或 SEC 为同类产品提供合规路径，可视为暂时性挫折；若裁决维持，需下调对 Coinbase 新业务线增长的预期。短期内，Coinbase 的股价更多取决于比特币走势和黑客事件的后续披露。",
+          "watch": "Coinbase、Kalshi 是否上诉；CFTC、SEC 对单只股票永续合约监管归属的表态；七天期限内已有头寸的处理方式。",
+          "sources": [
+            {"title": "路透：美国法官叫停 Kalshi、Coinbase 的单只股票永续合约", "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZm9Uckp3ZUFKVmw1WkR3OWo0RGZpdUktdEJlR2NSMDVSSi1MSG1ZeTJsak5mNHN2OUJ6OWFWOVNQYWRiREVnaDhHR1d4anJJdmg5WFkwb0Y5cTNJUEtubzNUeGd4UEt3cXllbjFKVmplWktfbmd3VTJ5Q2RBSlhldmt6Rmc0ZWc1LWg4di1SU3FqMUJPYkZ1VDlMdXhJNnNLd2dBNw?oc=5"},
+            {"title": "雅虎财经：纽约法官暂停 CFTC 对单只股票永续合约的批准，Coinbase、Kalshi 受挫", "url": "https://finance.yahoo.com/markets/options/articles/york-judge-blocks-cftc-nod-213247991.html"}
+          ]
+        }
+      ],
+      "institutions": [
+        {"firm": "BTIG", "ticker": "COIN", "action": "维持买入，目标价从 $240 下调至 $170", "detail": "理由包括加密资产价格疲软、量子计算担忧对情绪的影响以及近期的安全事件；将估值倍数从 20 倍下调至 15 倍，并下调 2027、2028 年盈利预测；同时指出第四季度现货交易量环比增长 17%，远超 6% 的市场预期。", "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html"}
+      ],
+      "quiet": ["JPM", "BAC", "GS", "MS", "WFC", "C", "BRK-B", "BLK", "V", "MA", "SCHW"]
+    },
+    {
+      "key": "autonomy",
+      "events": [],
+      "institutions": [],
+      "quiet": ["TSLA", "GOOGL", "NVDA", "UBER", "MBLY", "AUR", "PONY", "WRD", "TER", "SYM"]
+    }
+  ],
+  "risks": [
+    "利率：三次国债拍卖连续疲弱，若 1 月新发债继续遇冷，10 年期可能有效突破 5.10%，压制高估值科技股和小盘股。",
+    "AI 安全：若 Google 被盗的 Gemini 代码涉及模型权重，可能削弱其竞争优势，并加快前沿模型的安全监管。",
+    "芯片：五角大楼将长鑫存储移出清单，叠加出口管制法案生效和中国可能的稀土反制，芯片股的不确定性仍高。"
+  ],
+  "opportunities": [
+    "若 FOMC 纪要显示美联储倾向“加息一次后观望”，且 1 月拍卖需求恢复，长端利率可能回落，TLT 和成长股有望修复。"
+  ],
+  "calendar": [
+    {"date": "2026-12-30", "event": "12 月 FOMC 会议纪要", "tickers": ["TLT", "SPY", "QQQ", "IWM"]},
+    {"date": "2027-01-01", "event": "新年休市；芯片出口管制法案预计于 1 月 1 日或 2 日生效", "tickers": ["NVDA", "AMD", "TSM"]},
+    {"date": "2027-01-03", "event": "民主党控制的新一届国会开幕", "tickers": ["GD", "HII", "LMT"]},
+    {"date": "2027-01-26", "event": "FOMC 会议（1 月 26–27 日）", "tickers": ["TLT", "SPY", "QQQ", "IWM"]},
+    {"date": "2027-07-10", "event": "延长后的中美贸易休战到期", "tickers": ["NVDA", "AMD", "AAPL", "TSM"]}
+  ],
+  "self_check": [
+    {"item": "是否逐一核查覆盖清单中每只股票？", "ok": true, "note": "芯片股随美光和出口管制情绪走弱，英伟达、台积电、博通、AMD 没有公司级新闻；Uber（−3.29%）没有找到当天的明确原因，有报道提到沙特王国控股出售部分持股，但日期不明，未纳入；泰瑞达（−3.40%）随芯片股下跌。"},
+    {"item": "是否覆盖当日市值较大或波动显著的公司？", "ok": true, "note": ""},
+    {"item": "机构观点是否引用权威来源？", "ok": true, "note": ""},
+    {"item": "是否严格限定在报告时间窗口内？", "ok": true, "note": "Google 的入侵发生在 12 月 24–25 日，但于 12 月 29 日首次披露。"},
+    {"item": "是否把事实与分析判断清楚分开？", "ok": true, "note": "7 年期拍卖尾差的“三年来最大”与“2023 年 12 月以来最大”为同一口径；被盗 Gemini 代码的性质尚未确认。"}
+  ]
+}
